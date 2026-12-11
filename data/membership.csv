@@ -1,0 +1,98 @@
+membership_id,first_name,last_name,city,email,phone,email_consent,sms_consent,membership_type,start_date,renewal_date,status,amount
+MB-000001,Marcos,Torres,Fuenlabrada, marcos.torres171@example.org ,658240020,false,false,Basic,2026-08-14,2027-08-14,active,60
+MB-000002,Noelia,Martín,Barcelona,noelia.martin172@example.com,623 36 01 67,true,true,VIP,2026-10-08,2027-10-08,active,400
+MB-000003,Óscar,Santos,Madrid,oscar.santos173@example.net,+34620458756,true,false,VIP,2026-05-30,2027-05-30,active,400
+MB-000004,Marta,Sanz,Getafe,marta.sanz174@example.net,601775354,true,false,Basic,2025-06-22,2026-06-22,expired,60
+MB-000005,Marta,Sanz,Getafe,marta.sanz174@example.net,+34 601 775 354,true,false,Basic,2026-06-22,2027-06-22,active,60
+MB-000006,ÓSCAR,MOLINA,Madrid,oscar.molina175@example.org,+34 685 998 326,false,false,Basic,2026-05-08,2027-05-08,active,60
+MB-000007,Marcos,García,Madrid,marcos.garcia176@example.org,600-531-858,false,,Premium,2025-06-22,2026-06-22,expired,150
+MB-000008,Marcos,García,Madrid,marcos.garcia176@example.org,+34 600 531 858,,,VIP,2026-06-22,2027-06-22,active,400
+MB-000009,Andrés,Marín,Madrid,andres.marin177@example.com,0034697052439,false,true,VIP,2026-03-12,2027-03-12,active,400
+MB-000010,Ana,Garrido,Getafe,ana.garrido178@example.com,,true,false,VIP,2025-05-15,2026-05-15,expired,400
+MB-000011,Ana,Garrido,Getafe,ana.garrido178@example.com,,true,false,Premium,2026-05-15,2027-05-15,active,150
+MB-000012,Ana,Lozano,Madrid,ana.lozano179@example.org,+34660275662,false,true,Premium,2026-01-11,2027-01-11,active,150
+MB-000013,Iván,Jiménez,Madrid,ivan.jimenez180@example.com,+34 661 835 531,true,false,Premium,2026-09-23,2027-09-23,active,150
+MB-000014,Diego,Ortega,Madrid,diego.ortega181@example.com,606170026,true,false,Premium,2026-07-02,2027-07-02,active,150
+MB-000015,David,Ruiz,Madrid,david.ruiz182@example.net,695-423-847,false,false,Basic,2025-05-21,2026-05-21,expired,60
+MB-000016,David,Ruiz,Madrid,David.ruiz182@example.net,+34695423847,false,false,VIP,2026-05-21,2027-05-21,active,400
+MB-000017,Silvia,Martínez,Móstoles,silvia.martinez183@example.net,+34 621 158 707,true,true,Basic,2025-12-26,2026-12-26,active,60
+MB-000018,Raquel,Guerrero,Alcalá de Henares,raquel.guerrero184@example.org,608-985-154,true,false,Basic,2026-08-18,2027-08-18,active,60
+MB-000019,Sara,Núñez,Fuenlabrada,sara.nunez185@example.org,0034679896178,false,true,Premium,2026-11-06,2027-11-06,active,150
+MB-000020,Cristina,Álvarez,Valencia,cristina.alvarez186@example.com,+34695497886,true,true,Premium,2026-03-30,2027-03-30,active,150
+MB-000021,Adrián,Rodríguez,Alcalá de Henares,adrian.rodriguez187@example.net,+34696243368,true,,VIP,2025-08-02,2026-08-02,expired,400
+MB-000022,Adrián,Rodríguez,Alcalá de Henares,adrian.rodriguez187@example.net,696 24 33 68,true,false,VIP,2026-08-02,2027-08-02,active,400
+MB-000023,Miguel,Gil,Getafe,miguel.gil188@example.org,,true,false,Basic,2026-08-06,2027-08-06,active,60
+MB-000024,Marcos,Sánchez,Madrid,marcos.sanchez189@example.org,653323091,false,true,VIP,2025-10-18,2026-10-18,expired,400
+MB-000025,Marcos,Sánchez,Madrid,MARCOS.SANCHEZ189@EXAMPLE.ORG,0034653323091,false,,VIP,2026-10-18,2027-10-18,active,400
+MB-000026, Adrián ,sanz,Madrid,adrian.sanz190@example.net,621-873-821,true,false,Basic,2025-03-15,2026-03-15,expired,60
+MB-000027,Adrián,Sanz,Madrid,adrian.sanz190@example.net,+34621873821,true,,Basic,2026-03-15,2027-03-15,active,60
+MB-000028,Marcos,Ramos,Móstoles,marcos.ramos191@example.org,643-806-263,,true,Basic,2026-08-18,2027-08-18,active,60
+MB-000029,David,Pérez,Leganés,DAVID.PEREZ192@EXAMPLE.NET,,true,true,Basic,2026-04-25,2027-04-25,active,60
+MB-000030,Adrián,Medina,Madrid,adrian.medina193@example.net,655-360-065,true,true,Basic,2026-04-23,2027-04-23,active,60
+MB-000031,Silvia,Hernández,Madrid,silvia.hernandez194@example.com,,true,,Basic,2026-07-30,2027-07-30,active,60
+MB-000032,Raquel,Ortega,Getafe,raquel.ortega195@example.org,699 16 73 53,true,true,VIP,2026-09-16,2027-09-16,active,400
+MB-000033,Javier,Guerrero,Madrid,javier.guerrero196@example.org,625 60 18 90,true,false,Basic,2026-10-05,2027-10-05,active,60
+MB-000034,Maria,Sanz,Madrid,,631 09 00 99,false,true,Basic,2024-12-16,2025-12-16,expired,60
+MB-000035,María,Sanz,Madrid,Maria.sanz197@example.com,631090099,false,true,Basic,2025-12-16,2026-12-16,active,60
+MB-000036,Pilar,Molina,Fuenlabrada,pilar.molina198@example.com,604 11 58 48,true,false,Premium,2025-02-10,2026-02-10,expired,150
+MB-000037,Pilar,Molina,Fuenlabrada,pilar.molina198@example.com,604 11 58 48,true,false,Basic,2026-02-10,2027-02-10,active,60
+MB-000038,Rocío,Sánchez,Madrid,rocio.sanchez199@example.org,,true,true,Basic,2025-12-14,2026-12-14,active,60
+MB-000039,Victor,Torres,Leganés,victor.torres200@example.org,601953458,true,,Premium,2025-02-02,2026-02-02,expired,150
+MB-000040,Víctor,Torres,Leganés,victor.torres200@example.org,601953458,true,true,Basic,2026-02-02,2027-02-02,active,60
+MB-000041,Carmen,Castro,Madrid,CARMEN.CASTRO201@EXAMPLE.COM,612432052,true,false,Basic,2026-01-20,2027-01-20,active,60
+MB-000042, Lucía ,serrano,Madrid,lucia.serrano202@example.net,616-788-842,true,,Premium,2026-02-11,2027-02-11,active,150
+MB-000043,Cristina,Sánchez,Madrid,cristina.sanchez203@example.org,+34691418732,false,,Basic,2026-05-27,2027-05-27,active,60
+MB-000044,Carmen,Núñez,Móstoles,carmen.nunez204@example.net,+34 623 554 219,true,false,Basic,2026-05-16,2027-05-16,active,60
+MB-000045,María,Prieto,Alcalá de Henares,maria.prieto205@example.net,0034659244231,true,false,Premium,2026-08-29,2027-08-29,active,150
+MB-000046,Pablo,Ruiz,Madrid,pablo.ruiz206@example.org,+34 692 370 761,false,false,Basic,2025-12-26,2026-12-26,active,60
+MB-000047,Andrés,Rodríguez,Madrid,andres.rodriguez207@example.net,0034655950418,true,true,Basic,2025-09-03,2026-09-03,expired,60
+MB-000048,Andrés,Rodríguez,Madrid,andres.rodriguez207@example.net,+34 655 950 418,,true,Premium,2026-09-03,2027-09-03,active,150
+MB-000049,Alba,Pérez,Madrid,alba.perez208@example.org,+34673107632,true,true,Basic,2026-04-05,2027-04-05,active,60
+MB-000050,Sara,Gómez,Madrid,sara.gomez209@example.com,,true,false,VIP,2026-04-28,2027-04-28,active,400
+MB-000051,Víctor,Garrido,Madrid,victor.garrido210@example.org,0034674117480,true,true,Basic,2026-03-13,2027-03-13,active,60
+MB-000052,Laura,Jiménez,Leganés, laura.jimenez211@example.com ,0034620177203,true,true,Basic,2025-05-28,2026-05-28,expired,60
+MB-000053,Laura,Jiménez,Leganés,laura.jimenez211@example.com,620-177-203,true,true,Basic,2026-05-28,2027-05-28,active,60
+MB-000054,Irene,Castro,Madrid,irene.castro212@example.com,+34 604 082 839,true,,Basic,2025-04-01,2026-04-01,expired,60
+MB-000055,Irene,Castro,Madrid,irene.castro212@example.com,604-082-839,true,true,Basic,2026-04-01,2027-04-01,active,60
+MB-000056,Adrián,Cano,Alcorcón,adrian.cano213@example.net,+34 609 148 291,true,false,Premium,2026-01-29,2027-01-29,active,150
+MB-000057,María,Medina,Madrid,maria.medina214@example.net,620 34 41 51,true,true,Basic,2025-12-17,2026-12-17,active,60
+MB-000058,Miguel,Sanz,Leganés,miguel.sanz215@example.org,691956576,true,false,VIP,2025-09-01,2026-09-01,expired,400
+MB-000059,Miguel,Sanz,Leganés,miguel.sanz215@example.org,,true,false,Basic,2026-09-01,2027-09-01,active,60
+MB-000060,Laura,Ortiz,Madrid,laura.ortiz216@example.org,0034696886768,true,false,Basic,2025-10-27,2026-10-27,expired,60
+MB-000061,Laura,Ortiz,Madrid, laura.ortiz216@example.org ,696-886-768,true,false,VIP,2026-10-27,2027-10-27,active,400
+MB-000062,Claudia,Marín,Móstoles,claudia.marin217@example.net,,true,false,Basic,2026-07-04,2027-07-04,active,60
+MB-000063,Miguel,Ortiz,Getafe,miguel.ortiz218@example.org,654-514-116,true,false,Premium,2026-02-28,2027-02-28,active,150
+MB-000064,Álvaro,Ramírez,Madrid,alvaro.ramirez219@example.com,,true,false,Premium,2026-08-09,2027-08-09,active,150
+MB-000065,Rocío,Vázquez,Alcalá de Henares,rocio.vazquez220@example.com,0034633719386,true,false,Premium,2026-11-24,2027-11-24,active,150
+MB-000066,Víctor,Guerrero,Alcalá de Henares,victor.guerrero221@example.org,636-754-438,true,true,Basic,2025-12-24,2026-12-24,active,60
+MB-000067, Miguel ,blanco,Fuenlabrada,MIGUEL.BLANCO222@EXAMPLE.ORG,+34 609 735 130,false,true,Basic,2026-03-15,2027-03-15,active,60
+MB-000068,Alba,Molina,Madrid,alba.molina223@example.com,0034673429107,true,false,Premium,2025-08-15,2026-08-15,expired,150
+MB-000069,Alba,Molina,Madrid,Alba.molina223@example.com,+34 673 429 107,true,false,Basic,2026-08-15,2027-08-15,active,60
+MB-000070,David,Medina,Madrid,david.medina224@example.com,0034619200062,true,false,Premium,2025-11-29,2026-11-29,expired,150
+MB-000071,David,Medina,Madrid,,+34619200062,true,,Basic,2026-11-29,2027-11-29,active,60
+MB-000072,Cristina,Prieto,Getafe,cristina.prieto225@example.com,,true,true,Premium,2026-04-08,2027-04-08,active,150
+MB-000073,Carlos,Núñez,Barcelona,carlos.nunez226@example.org,+34 601 123 055,,true,VIP,2025-03-12,2026-03-12,expired,400
+MB-000074,Noelia,Molina,Getafe,noelia.molina227@example.com,+34690315321,true,true,VIP,2025-05-18,2026-05-18,expired,400
+MB-000075,Sergio,Domínguez,Madrid,sergio.dominguez228@example.com,,true,false,VIP,2024-09-24,2025-09-24,expired,400
+MB-000076,Pilar,Torres,Fuenlabrada,pilar.torres229@example.net,+34 611 220 768,true,true,Basic,2025-06-29,2026-06-29,expired,60
+MB-000077,Alejandro,Delgado,Madrid,alejandro.delgado230@example.com,0034696009469,false,false,Basic,2025-02-06,2026-02-06,expired,60
+MB-000078,Noelia,Rubio,Madrid,noelia.rubio231@example.net,,true,false,Premium,2025-01-04,2026-01-04,expired,150
+MB-000079,Alba,Díaz,Madrid,alba.diaz232@example.com,+34 626 927 937,true,false,Basic,2025-03-30,2026-03-30,expired,60
+MB-000080,Cristina,Ortiz,Leganés,cristina.ortiz233@example.org,617421868,true,true,Basic,2025-03-26,2026-03-26,expired,60
+MB-000081,Óscar,García,Fuenlabrada,oscar.garcia234@example.net,0034675370132,true,false,VIP,2024-11-07,2025-11-07,expired,400
+MB-000082,Jorge,Medina,Barcelona,jorge.medina235@example.org,669513916,true,false,Basic,2024-11-06,2025-11-06,expired,60
+MB-000083,Sergio,Alonso,Madrid, sergio.alonso236@example.com ,,true,false,Basic,2024-10-19,2025-10-19,expired,60
+MB-000084,Carmen,Gutiérrez,Madrid,carmen.gutierrez237@example.com,+34618973733,true,false,VIP,2024-10-31,2025-10-31,expired,400
+MB-000085,Raquel,Vázquez,Alcalá de Henares,raquel.vazquez238@example.com,,true,false,VIP,2025-04-02,2026-04-02,expired,400
+MB-000086,Ivan,Hernandez,Alcalá de Henares,ivan.hernandez239@example.net,,true,false,Basic,2024-10-09,2025-10-09,expired,60
+MB-000087,PILAR,CASTRO,Valencia,Pilar.castro240@example.org,649962006,false,,VIP,2024-09-07,2025-09-07,expired,400
+MB-000088,Óscar,Gil,Barcelona,oscar.gil391@example.net,640-008-539,false,false,Basic,2026-11-21,2027-11-21,active,60
+MB-000089,Javier,López,Alcalá de Henares,JAVIER.LOPEZ392@EXAMPLE.NET,693-743-104,true,false,Basic,2026-11-21,2027-11-21,active,60
+MB-000090,Marcos,Garrido,Barcelona,marcos.garrido393@example.org,651617729,false,true,VIP,2026-11-21,2027-11-21,active,400
+MB-000091,Paula,Cortés,Madrid,,+34655379228,true,true,Premium,2026-11-21,2027-11-21,active,150
+MB-000092,RUBÉN,BLANCO,Madrid,ruben.blanco395@example.net,,true,true,Basic,2026-11-21,2027-11-21,active,60
+MB-000093,Víctor,Suárez,Alcalá de Henares,vsuarez533@example.org,662 25 23 63,true,false,Premium,2026-06-20,2027-06-20,active,150
+MB-000094,Diego,Sánchez,Madrid,dsanchez534@example.org,673-619-531,true,false,Basic,2026-05-17,2027-05-17,active,60
+MB-000095,Rubén,García,Madrid,rgarcia535@example.net,+34687737816,true,false,VIP,2026-03-10,2027-03-10,active,400
+MB-000096,Óscar,Domínguez,Madrid,odominguez536@example.net,614 13 23 39,true,false,Basic,2026-02-03,2027-02-03,active,60
+MB-000097,Ana,Pérez,Alcorcón,aperez537@example.net,644-207-125,true,true,VIP,2026-02-01,2027-02-01,active,400

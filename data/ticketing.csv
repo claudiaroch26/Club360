@@ -1,0 +1,1158 @@
+ticket_id,first_name,last_name,city,email,phone,email_consent,sms_consent,purchase_date,match_name,match_date,ticket_type,amount,status,attendance_status
+TK-000001,Teresa,Gutiérrez,Madrid,teresa.gutierrez1@example.net,+34 612 709 288,true,true,2026-11-23,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,29.45,completed,attended
+TK-000002,Teresa,Gutiérrez,Madrid,teresa.gutierrez1@example.net,612-709-288,true,true,2026-08-12,Madrid Tigers vs Málaga Sharks,2026-08-23,single,69.58,completed,attended
+TK-000003,Teresa,Gutierrez,Madrid,teresa.gutierrez1@example.net,0034612709288,true,true,2026-08-27,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,25.16,completed,attended
+TK-000004,Teresa,Gutiérrez,Madrid,teresa.gutierrez1@example.net,0034612709288,true,true,2026-10-02,Madrid Tigers vs Granada Foxes,2026-10-04,single,35.38,completed,attended
+TK-000005,Teresa,Gutiérrez,Madrid,teresa.gutierrez1@example.net,+34 612 709 288,true,true,2026-08-01,Madrid Tigers vs Valencia Bulls,2026-08-09,single,29.77,completed,attended
+TK-000006,Teresa,Gutiérrez,Madrid,teresa.gutierrez1@example.net,,true,true,2026-10-28,Madrid Tigers vs Murcia Hawks,2026-11-01,single,34.58,completed,attended
+TK-000007,Víctor,Martín,Móstoles,victor.martin2@example.org,603 49 56 43,true,false,2026-09-20,Madrid Tigers vs Granada Foxes,2026-10-04,single,39.01,completed,attended
+TK-000008,Víctor,Martín,Móstoles, victor.martin2@example.org ,,true,false,2026-11-09,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,72.08,completed,attended
+TK-000009,Víctor,Martín,Móstoles,victor.martin2@example.org,603 49 56 43,true,false,2026-10-19,Madrid Tigers vs Murcia Hawks,2026-11-01,single,66.55,completed,attended
+TK-000010,Víctor,Martín,Móstoles, victor.martin2@example.org ,+34603495643,true,false,2026-09-10,Madrid Tigers vs Vigo Herons,2026-09-20,single,41.68,completed,attended
+TK-000011,Ana,Ramírez,Móstoles,ana.ramirez3@example.org,617547248,,true,2026-10-05,Madrid Tigers vs Gijón Bears,2026-10-18,single,53.72,completed,attended
+TK-000012,Ana,Ramírez,Móstoles,ana.ramirez3@example.org,617-547-248,true,true,2026-07-27,Madrid Tigers vs Valencia Bulls,2026-08-09,single,47.75,completed,attended
+TK-000013,Ana,Ramírez,Móstoles,ana.ramirez3@example.org,,true,true,2026-11-05,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,50.25,completed,attended
+TK-000014,Ana,Ramírez,Móstoles, ana.ramirez3@example.org ,617547248,true,true,2026-08-29,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,35.61,completed,attended
+TK-000015,Paula,Santos,Madrid,paula.santos4@example.org,0034637394762,true,true,2026-09-04,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,32.92,completed,attended
+TK-000016,Paula,Santos,Madrid,Paula.santos4@example.org,+34637394762,true,true,2026-07-29,Madrid Tigers vs Valencia Bulls,2026-08-09,single,45.36,completed,attended
+TK-000017,Paula,Santos,Madrid,paula.santos4@example.org,637-394-762,true,true,2026-08-16,Madrid Tigers vs Málaga Sharks,2026-08-23,single,62.05,completed,attended
+TK-000018,Paula,Santos,Madrid,paula.santos4@example.org,+34 637 394 762,,true,2026-09-23,Madrid Tigers vs Granada Foxes,2026-10-04,single,35,completed,attended
+TK-000019,Paula,Santos,Madrid,Paula.santos4@example.org,637 39 47 62,,true,2026-09-17,Madrid Tigers vs Vigo Herons,2026-09-20,single,47.38,completed,attended
+TK-000020,Paula,Santos,Madrid,,637394762,true,true,2026-11-20,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,50.24,completed,attended
+TK-000021, Marta ,guerrero,Madrid,marta.guerrero5@example.net,,true,true,2026-09-20,Madrid Tigers vs Granada Foxes,2026-10-04,single,40.41,completed,attended
+TK-000022,Marta,Guerrero,Madrid,marta.guerrero5@example.net,+34645212859,,true,2026-09-08,Madrid Tigers vs Vigo Herons,2026-09-20,single,49.26,completed,attended
+TK-000023,MARTA,GUERRERO,Madrid,MARTA.GUERRERO5@EXAMPLE.NET,645 21 28 59,true,true,2026-08-21,Madrid Tigers vs Málaga Sharks,2026-08-23,season,14.76,completed,attended
+TK-000024,MARTA,GUERRERO,Madrid,MARTA.GUERRERO5@EXAMPLE.NET,645 21 28 59,true,true,2026-11-07,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,69.52,completed,attended
+TK-000025,Marta,Guerrero,Madrid,marta.guerrero5@example.net,+34645212859,true,true,2026-09-01,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,68.39,completed,attended
+TK-000026,Jorge,Lozano,,Jorge.lozano6@example.org,649213934,true,,2026-08-29,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,31.34,completed,attended
+TK-000027,Jorge,Lozano,Leganés,jorge.lozano6@example.org,,true,true,2026-08-07,Madrid Tigers vs Valencia Bulls,2026-08-09,single,23.89,completed,attended
+TK-000028,Jorge,Lozano,Leganés,Jorge.lozano6@example.org,649213934,true,true,2026-09-18,Madrid Tigers vs Vigo Herons,2026-09-20,single,52.52,completed,attended
+TK-000029, Jorge ,lozano,,jorge.lozano6@example.org,+34 649 213 934,true,true,2026-01-01,Madrid Tigers vs Sevilla Falcons,2026-01-11,single,72.48,completed,attended
+TK-000030,Álvaro,Domínguez,Madrid,alvaro.dominguez7@example.org,606804793,true,true,2026-09-13,Madrid Tigers vs Vigo Herons,2026-09-20,single,41.66,completed,attended
+TK-000031,Álvaro,Domínguez,Madrid, alvaro.dominguez7@example.org ,606804793,true,true,2026-11-19,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,49.22,completed,attended
+TK-000032,Álvaro,Domínguez,Madrid,alvaro.dominguez7@example.org,+34606804793,true,true,2026-08-21,Madrid Tigers vs Málaga Sharks,2026-08-23,single,23.52,completed,attended
+TK-000033,Álvaro,Domínguez,Madrid,alvaro.dominguez7@example.org,0034606804793,true,true,2026-11-06,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,41.95,completed,attended
+TK-000034,Álvaro,Domínguez,,Alvaro.dominguez7@example.org,+34606804793,true,true,2026-09-30,Madrid Tigers vs Granada Foxes,2026-10-04,single,66.44,completed,attended
+TK-000035,Álvaro,Domínguez,Madrid,alvaro.dominguez7@example.org,0034606804793,true,true,2026-03-30,Madrid Tigers vs Gijón Bears,2026-04-05,single,50.97,completed,attended
+TK-000036,Álvaro,Domínguez,Madrid,alvaro.dominguez7@example.org,606 80 47 93,true,true,2026-01-01,Madrid Tigers vs Sevilla Falcons,2026-01-11,single,41.29,completed,attended
+TK-000037,Álvaro,Domínguez,Madrid,alvaro.dominguez7@example.org,606-804-793,true,true,2026-01-29,Madrid Tigers vs Málaga Sharks,2026-02-08,single,27.5,completed,attended
+TK-000038,Sara,Vázquez,Móstoles,sara.vazquez8@example.org,+34629554132,true,false,2026-07-31,Madrid Tigers vs Valencia Bulls,2026-08-09,single,35.3,completed,attended
+TK-000039,Sara,Vázquez,,sara.vazquez8@example.org,629554132,true,false,2026-10-07,Madrid Tigers vs Gijón Bears,2026-10-18,single,31.16,completed,attended
+TK-000040,Sara,Vázquez,Móstoles,Sara.vazquez8@example.org,+34 629 554 132,true,false,2026-11-27,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,38.27,completed,attended
+TK-000041,Sara,Vázquez,Móstoles,sara.vazquez8@example.org,629-554-132,true,false,2026-09-15,Madrid Tigers vs Vigo Herons,2026-09-20,single,50.69,completed,attended
+TK-000042,Sara,Vázquez,Móstoles,sara.vazquez8@example.org,,true,false,2026-11-05,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,32.18,completed,attended
+TK-000043,Sara,Vázquez,Móstoles,sara.vazquez8@example.org,629 55 41 32,true,false,2026-09-03,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,55.28,completed,attended
+TK-000044,Marta,Martínez,Madrid,marta.martinez9@example.net,682861622,false,false,2026-10-04,Madrid Tigers vs Gijón Bears,2026-10-18,single,64.35,completed,attended
+TK-000045,Marta,Martínez,Madrid,marta.martinez9@example.net,682 86 16 22,false,false,2026-09-02,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,52.37,completed,attended
+TK-000046,MARTA,MARTÍNEZ,Madrid,marta.martinez9@example.net,,false,false,2026-08-10,Madrid Tigers vs Málaga Sharks,2026-08-23,season,20,completed,attended
+TK-000047,Marta,Martínez,Madrid,marta.martinez9@example.net,682 86 16 22,false,false,2026-10-21,Madrid Tigers vs Murcia Hawks,2026-11-01,single,31.07,completed,attended
+TK-000048,Marta,Martínez,Madrid,marta.martinez9@example.net,,false,false,2026-11-25,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,28.27,completed,attended
+TK-000049,MARTA,MARTÍNEZ,Madrid,marta.martinez9@example.net,,false,false,2026-08-01,Madrid Tigers vs Valencia Bulls,2026-08-09,single,58.64,completed,attended
+TK-000050,Álvaro,Castro,Madrid,alvaro.castro10@example.net,,true,true,2026-10-24,Madrid Tigers vs Murcia Hawks,2026-11-01,single,53.25,completed,attended
+TK-000051,Álvaro,Castro,Madrid,alvaro.castro10@example.net,+34626904226,true,true,2026-08-25,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,30.05,completed,attended
+TK-000052,Álvaro,Castro,Madrid,Alvaro.castro10@example.net,+34 626 904 226,true,true,2026-09-29,Madrid Tigers vs Granada Foxes,2026-10-04,single,51.12,completed,attended
+TK-000053,Álvaro,Castro,Madrid,alvaro.castro10@example.net,,true,,2026-11-01,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,37.04,completed,attended
+TK-000054,PAULA,MARTÍNEZ,Madrid,paula.martinez11@example.net,0034632802463,true,true,2026-10-30,Madrid Tigers vs Murcia Hawks,2026-11-01,single,57.54,completed,attended
+TK-000055,Paula,Martínez,Madrid,paula.martinez11@example.net,,true,true,2026-09-08,Madrid Tigers vs Vigo Herons,2026-09-20,single,48.81,completed,attended
+TK-000056,PAULA,MARTÍNEZ,Madrid,paula.martinez11@example.net,632-802-463,true,true,2026-08-04,Madrid Tigers vs Valencia Bulls,2026-08-09,single,23.13,completed,attended
+TK-000057,Paula,Martínez,Madrid,paula.martinez11@example.net,632 80 24 63,true,true,2026-10-07,Madrid Tigers vs Gijón Bears,2026-10-18,single,67.41,completed,attended
+TK-000058,Paula,Martínez,Madrid,Paula.martinez11@example.net,+34 632 802 463,true,true,2026-09-23,Madrid Tigers vs Granada Foxes,2026-10-04,single,24.19,completed,attended
+TK-000059,Paula,Martínez,Madrid,paula.martinez11@example.net,632802463,true,true,2026-08-13,Madrid Tigers vs Málaga Sharks,2026-08-23,single,32.26,completed,attended
+TK-000060, Alejandro ,álvarez,Madrid,alejandro.alvarez12@example.net,+34 607 183 719,true,false,2026-09-25,Madrid Tigers vs Granada Foxes,2026-10-04,single,45.02,completed,attended
+TK-000061,Alejandro,Álvarez,Madrid,alejandro.alvarez12@example.net,607-183-719,true,false,2026-08-19,Madrid Tigers vs Málaga Sharks,2026-08-23,single,73.23,completed,attended
+TK-000062,Alejandro,Alvarez,Madrid, alejandro.alvarez12@example.net ,607 18 37 19,true,,2026-10-29,Madrid Tigers vs Murcia Hawks,2026-11-01,single,46.7,completed,attended
+TK-000063,ALEJANDRO,ÁLVAREZ,,alejandro.alvarez12@example.net,+34607183719,true,false,2026-09-14,Madrid Tigers vs Vigo Herons,2026-09-20,single,26.46,completed,attended
+TK-000064,Alejandro,Álvarez,Madrid,alejandro.alvarez12@example.net,,true,false,2026-08-05,Madrid Tigers vs Valencia Bulls,2026-08-09,single,42.28,completed,attended
+TK-000065,Raquel,Romero,,raquel.romero13@example.org,,,false,2026-10-30,Madrid Tigers vs Murcia Hawks,2026-11-01,single,55.71,completed,attended
+TK-000066,Raquel,Romero,Madrid,raquel.romero13@example.org,601 16 50 87,true,false,2026-08-20,Madrid Tigers vs Málaga Sharks,2026-08-23,single,50.01,completed,attended
+TK-000067,Raquel,Romero,Madrid,raquel.romero13@example.org,+34601165087,true,false,2026-11-11,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,39.24,completed,attended
+TK-000068,Raquel,Romero,Madrid,raquel.romero13@example.org,601-165-087,true,false,2026-01-05,Madrid Tigers vs Sevilla Falcons,2026-01-11,season,18.31,completed,attended
+TK-000069,Raquel,Romero,Madrid,raquel.romero13@example.org,601-165-087,true,false,2026-01-18,Madrid Tigers vs Valencia Bulls,2026-01-25,single,43.68,completed,attended
+TK-000070,Raquel,Romero,Madrid,raquel.romero13@example.org,,true,false,2025-11-22,Madrid Tigers vs Murcia Hawks,2025-11-30,single,62.68,completed,attended
+TK-000071,Laura,Castro,Madrid,laura.castro14@example.org,,,false,2026-11-16,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,55.11,completed,attended
+TK-000072,Laura,Castro,Madrid,laura.castro14@example.org,622 94 61 17,true,false,2026-08-06,Madrid Tigers vs Valencia Bulls,2026-08-09,single,74.03,completed,attended
+TK-000073,Laura,Castro,,laura.castro14@example.org,+34622946117,true,false,2026-09-01,Madrid Tigers vs Zaragoza Lynx,2026-09-06,season,17.62,completed,attended
+TK-000074,Laura,Castro,Madrid,laura.castro14@example.org,622 94 61 17,true,false,2026-11-13,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,25.74,completed,attended
+TK-000075,Iván,Santos,Madrid,ivan.santos15@example.com,657 26 74 63,true,,2026-08-19,Madrid Tigers vs Málaga Sharks,2026-08-23,single,36.56,completed,attended
+TK-000076,Iván,Santos,Madrid,ivan.santos15@example.com,657-267-463,true,true,2026-11-26,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,40.19,completed,attended
+TK-000077,Iván,Santos,Madrid,ivan.santos15@example.com,+34657267463,true,true,2026-10-26,Madrid Tigers vs Murcia Hawks,2026-11-01,single,46.85,completed,attended
+TK-000078, Iván ,santos,Madrid,Ivan.santos15@example.com,657267463,true,true,2026-09-30,Madrid Tigers vs Granada Foxes,2026-10-04,single,38.61,completed,attended
+TK-000079,Iván,Santos,Madrid,ivan.santos15@example.com,657267463,true,true,2026-11-04,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,37.02,completed,attended
+TK-000080,Iván,Santos,,IVAN.SANTOS15@EXAMPLE.COM,657-267-463,,true,2026-10-09,Madrid Tigers vs Gijón Bears,2026-10-18,single,39.84,completed,attended
+TK-000081,Iván,Santos,Madrid,,+34 657 267 463,true,true,2026-02-11,Madrid Tigers vs Zaragoza Lynx,2026-02-22,single,34.19,completed,attended
+TK-000082,Daniel,Hernández,Barcelona,daniel.hernandez16@example.org,691-130-694,true,true,2026-10-06,Madrid Tigers vs Gijón Bears,2026-10-18,single,37.43,completed,attended
+TK-000083,Daniel,Hernández,Barcelona,daniel.hernandez16@example.org,+34691130694,true,true,2026-09-03,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,70.57,completed,attended
+TK-000084,Daniel,Hernández,Barcelona,daniel.hernandez16@example.org,0034691130694,true,true,2026-09-17,Madrid Tigers vs Vigo Herons,2026-09-20,single,46.66,completed,attended
+TK-000085,Daniel,Hernández,Barcelona,daniel.hernandez16@example.org,691 13 06 94,true,true,2026-11-18,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,59.65,completed,attended
+TK-000086,Daniel,Hernández,Barcelona,daniel.hernandez16@example.org,0034691130694,true,true,2026-09-22,Madrid Tigers vs Granada Foxes,2026-10-04,single,74.46,completed,attended
+TK-000087,Daniel,Hernández,Barcelona,daniel.hernandez16@example.org,+34 691 130 694,true,true,2026-11-12,Madrid Tigers vs Cádiz Dolphins,2026-11-15,season,18.26,completed,attended
+TK-000088,ANA,PÉREZ,Alcalá de Henares,ana.perez17@example.org,615854308,false,false,2026-09-29,Madrid Tigers vs Granada Foxes,2026-10-04,single,60.89,completed,attended
+TK-000089,Ana,Pérez,Alcalá de Henares,ana.perez17@example.org,615854308,false,false,2026-09-15,Madrid Tigers vs Vigo Herons,2026-09-20,single,24.35,completed,attended
+TK-000090,Ana,Pérez,Alcalá de Henares,ANA.PEREZ17@EXAMPLE.ORG,615 85 43 08,false,,2026-08-03,Madrid Tigers vs Valencia Bulls,2026-08-09,single,49.37,completed,attended
+TK-000091,Ana,Pérez,Alcalá de Henares,ana.perez17@example.org,+34 615 854 308,false,false,2026-08-26,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,64.74,completed,attended
+TK-000092,David,Molina,Valencia,david.molina18@example.com,697 61 15 82,true,true,2026-11-25,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,40.4,completed,attended
+TK-000093,David,Molina,Valencia,david.molina18@example.com,+34697611582,true,true,2026-09-30,Madrid Tigers vs Granada Foxes,2026-10-04,single,49.43,completed,attended
+TK-000094,David,Molina,Valencia,david.molina18@example.com,697-611-582,true,true,2026-10-23,Madrid Tigers vs Murcia Hawks,2026-11-01,single,37.14,completed,attended
+TK-000095,David,Molina,,DAVID.MOLINA18@EXAMPLE.COM,+34697611582,true,true,2026-10-06,Madrid Tigers vs Gijón Bears,2026-10-18,single,28.65,completed,attended
+TK-000096,David,Molina,Valencia,DAVID.MOLINA18@EXAMPLE.COM,0034697611582,true,,2026-08-15,Madrid Tigers vs Málaga Sharks,2026-08-23,single,56.27,completed,attended
+TK-000097,Alba,Rubio,Madrid,alba.rubio19@example.com,0034608028886,false,true,2026-11-19,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,59.7,completed,attended
+TK-000098,Alba,Rubio,Madrid,alba.rubio19@example.com,608-028-886,false,true,2026-10-11,Madrid Tigers vs Gijón Bears,2026-10-18,single,57.53,completed,attended
+TK-000099,Alba,Rubio,Madrid,alba.rubio19@example.com,608-028-886,false,,2026-09-15,Madrid Tigers vs Vigo Herons,2026-09-20,single,35.77,completed,attended
+TK-000100,Alba,Rubio,Madrid,,608028886,false,true,2026-11-07,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,22.67,completed,attended
+TK-000101,Alba,Rubio,Madrid,ALBA.RUBIO19@EXAMPLE.COM,0034608028886,false,true,2026-08-21,Madrid Tigers vs Málaga Sharks,2026-08-23,season,15.01,completed,attended
+TK-000102,Alba,Rubio,Madrid,alba.rubio19@example.com,+34 608 028 886,false,true,2026-09-21,Madrid Tigers vs Granada Foxes,2026-10-04,single,49.57,completed,attended
+TK-000103,Paula,Ortiz,Madrid,PAULA.ORTIZ20@EXAMPLE.ORG,,true,true,2026-10-22,Madrid Tigers vs Murcia Hawks,2026-11-01,single,54.54,completed,attended
+TK-000104,Paula,Ortiz,Madrid,PAULA.ORTIZ20@EXAMPLE.ORG,0034613885252,,true,2026-09-30,Madrid Tigers vs Granada Foxes,2026-10-04,single,29.17,completed,attended
+TK-000105,PAULA,ORTIZ,Madrid,paula.ortiz20@example.org,+34613885252,true,true,2026-11-22,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,53.87,completed,attended
+TK-000106,Paula,Ortiz,, paula.ortiz20@example.org ,+34613885252,true,true,2026-07-31,Madrid Tigers vs Valencia Bulls,2026-08-09,single,31.01,completed,attended
+TK-000107,Paula,Ortiz,Madrid,paula.ortiz20@example.org,+34613885252,true,true,2026-11-09,Madrid Tigers vs Cádiz Dolphins,2026-11-15,season,16.3,completed,attended
+TK-000108,Paula,Ortiz,Madrid,paula.ortiz20@example.org,+34 613 885 252,true,true,2026-03-14,Madrid Tigers vs Granada Foxes,2026-03-22,single,74.6,completed,attended
+TK-000109,Paula,Ortiz,,paula.ortiz20@example.org,+34 613 885 252,true,true,2025-10-03,Madrid Tigers vs Zaragoza Lynx,2025-10-05,single,52.5,completed,attended
+TK-000110, Álvaro ,pérez,Madrid,alvaro.perez21@example.org,+34600522966,true,false,2026-11-19,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,27,completed,attended
+TK-000111,Álvaro,Pérez,Madrid,Alvaro.perez21@example.org,,true,false,2026-08-13,Madrid Tigers vs Málaga Sharks,2026-08-23,single,65.32,completed,attended
+TK-000112,Alvaro,Perez,,alvaro.perez21@example.org,600-522-966,true,false,2026-11-06,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,68.21,completed,attended
+TK-000113,Carlos,García,Madrid,carlos.garcia22@example.org,+34 688 088 618,,,2026-11-25,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,47.09,completed,attended
+TK-000114,Carlos,García,Madrid,carlos.garcia22@example.org,0034688088618,false,false,2026-09-12,Madrid Tigers vs Vigo Herons,2026-09-20,single,70.76,completed,attended
+TK-000115,Carlos,García,Madrid,carlos.garcia22@example.org,0034688088618,false,false,2026-08-13,Madrid Tigers vs Málaga Sharks,2026-08-23,single,32.12,completed,attended
+TK-000116,Carlos,García,Madrid,carlos.garcia22@example.org,+34688088618,false,false,2026-10-30,Madrid Tigers vs Murcia Hawks,2026-11-01,single,73.02,completed,attended
+TK-000117,Carlos,García,,carlos.garcia22@example.org,688 08 86 18,false,false,2025-10-16,Madrid Tigers vs Vigo Herons,2025-10-19,single,64.32,completed,attended
+TK-000118,Sara,Martínez,,sara.martinez23@example.net,+34 643 223 485,,true,2026-08-07,Madrid Tigers vs Valencia Bulls,2026-08-09,single,53.41,completed,attended
+TK-000119,Sara,Martínez,Madrid,sara.martinez23@example.net,+34643223485,true,,2026-10-05,Madrid Tigers vs Gijón Bears,2026-10-18,single,65.54,completed,attended
+TK-000120,Sara,Martínez,, sara.martinez23@example.net ,+34643223485,true,true,2026-11-20,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,69.75,completed,attended
+TK-000121,Sara,Martínez,,sara.martinez23@example.net,643223485,true,true,2026-11-03,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,33.34,completed,attended
+TK-000122,Alejandro,Vázquez,Madrid,alejandro.vazquez24@example.com,0034665837830,true,true,2026-08-13,Madrid Tigers vs Málaga Sharks,2026-08-23,single,45.17,completed,attended
+TK-000123,Alejandro,Vázquez,Madrid,alejandro.vazquez24@example.com,0034665837830,true,true,2026-08-25,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,62.16,completed,attended
+TK-000124,Alejandro,Vázquez,Madrid,alejandro.vazquez24@example.com,+34 665 837 830,true,true,2026-10-19,Madrid Tigers vs Murcia Hawks,2026-11-01,single,60.92,completed,attended
+TK-000125,ALEJANDRO,VÁZQUEZ,Madrid,alejandro.vazquez24@example.com,665 83 78 30,true,true,2026-11-01,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,47.54,completed,attended
+TK-000126,Alejandro,Vázquez,Madrid,Alejandro.vazquez24@example.com,+34 665 837 830,true,true,2026-10-04,Madrid Tigers vs Gijón Bears,2026-10-18,single,32.62,completed,attended
+TK-000127,Adrián,Rodríguez,Leganés,adrian.rodriguez25@example.net,+34674547776,true,false,2026-07-29,Madrid Tigers vs Valencia Bulls,2026-08-09,single,35.3,completed,attended
+TK-000128, Adrián ,rodríguez,Leganés,adrian.rodriguez25@example.net,,true,false,2026-08-10,Madrid Tigers vs Málaga Sharks,2026-08-23,single,58.06,completed,attended
+TK-000129,ADRIÁN,RODRÍGUEZ,,adrian.rodriguez25@example.net,+34 674 547 776,true,false,2026-09-26,Madrid Tigers vs Granada Foxes,2026-10-04,single,27.91,completed,attended
+TK-000130,Adrián,Rodríguez,Leganés,adrian.rodriguez25@example.net,674 54 77 76,true,false,2026-10-13,Madrid Tigers vs Gijón Bears,2026-10-18,single,42.68,completed,attended
+TK-000131,Adrián,Rodríguez,Leganés,adrian.rodriguez25@example.net,674547776,true,false,2026-11-05,Madrid Tigers vs Cádiz Dolphins,2026-11-15,season,17.77,completed,attended
+TK-000132,Adrián,Rodríguez,Leganés,adrian.rodriguez25@example.net,+34674547776,true,false,2026-05-03,Madrid Tigers vs Bilbao Wolves,2026-05-17,single,39.71,completed,attended
+TK-000133,Marcos,Ruiz,Madrid,marcos.ruiz26@example.org,+34 688 764 563,true,false,2026-09-08,Madrid Tigers vs Vigo Herons,2026-09-20,single,54.72,completed,attended
+TK-000134,Marcos,Ruiz,Madrid,marcos.ruiz26@example.org,+34 688 764 563,true,false,2026-10-14,Madrid Tigers vs Gijón Bears,2026-10-18,single,63.12,completed,attended
+TK-000135,Marcos,Ruiz,Madrid,marcos.ruiz26@example.org,+34688764563,true,false,2026-08-30,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,59.09,completed,attended
+TK-000136,Marcos,Ruiz,Madrid,marcos.ruiz26@example.org,688764563,true,false,2026-09-27,Madrid Tigers vs Granada Foxes,2026-10-04,single,27.68,completed,attended
+TK-000137,Marcos,Ruiz,,marcos.ruiz26@example.org,688 76 45 63,true,false,2026-08-16,Madrid Tigers vs Málaga Sharks,2026-08-23,single,66.05,completed,attended
+TK-000138,Pablo,Pérez,Fuenlabrada,pablo.perez27@example.com,+34662205665,true,,2026-08-19,Madrid Tigers vs Málaga Sharks,2026-08-23,single,73.32,completed,attended
+TK-000139,Pablo,Pérez,,,662-205-665,true,false,2026-11-25,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,60.15,completed,attended
+TK-000140,Pablo,Pérez,Fuenlabrada,pablo.perez27@example.com,662-205-665,true,,2026-09-23,Madrid Tigers vs Granada Foxes,2026-10-04,single,56.2,completed,attended
+TK-000141,Hugo,Navarro,Getafe,hugo.navarro28@example.org,651 86 13 68,true,true,2026-10-23,Madrid Tigers vs Murcia Hawks,2026-11-01,single,29.4,completed,attended
+TK-000142,Hugo,Navarro,,hugo.navarro28@example.org,651861368,true,true,2026-09-03,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,50.88,completed,attended
+TK-000143,Hugo,Navarro,Getafe,hugo.navarro28@example.org,0034651861368,true,true,2026-11-05,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,27.98,completed,attended
+TK-000144,Hugo,Navarro,Getafe,hugo.navarro28@example.org,0034651861368,true,true,2026-09-14,Madrid Tigers vs Vigo Herons,2026-09-20,single,33.91,completed,attended
+TK-000145,Hugo,Navarro,Getafe,hugo.navarro28@example.org,651861368,true,true,2026-08-14,Madrid Tigers vs Málaga Sharks,2026-08-23,single,73.24,completed,attended
+TK-000146,Teresa,Blanco,Madrid,teresa.blanco29@example.com,+34 686 524 841,false,false,2026-11-05,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,45.73,completed,attended
+TK-000147,Teresa,Blanco,,teresa.blanco29@example.com,686-524-841,false,false,2026-08-07,Madrid Tigers vs Valencia Bulls,2026-08-09,single,47.57,completed,attended
+TK-000148,Teresa,Blanco,Madrid,teresa.blanco29@example.com,0034686524841,false,,2026-08-09,Madrid Tigers vs Málaga Sharks,2026-08-23,single,36.84,completed,attended
+TK-000149,Teresa,Blanco,,teresa.blanco29@example.com,,false,false,2026-08-26,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,41.04,completed,attended
+TK-000150,Teresa,Blanco,Madrid,teresa.blanco29@example.com,686 52 48 41,false,false,2025-12-16,Madrid Tigers vs Bilbao Wolves,2025-12-28,single,71.46,completed,attended
+TK-000151,Teresa,Blanco,Madrid,teresa.blanco29@example.com,0034686524841,false,false,2025-11-25,Madrid Tigers vs Murcia Hawks,2025-11-30,single,41.8,completed,attended
+TK-000152,Teresa,Blanco,Madrid, teresa.blanco29@example.com ,686-524-841,false,false,2025-09-05,Madrid Tigers vs Valencia Bulls,2025-09-07,season,18.53,completed,attended
+TK-000153,Raúl,Suárez,Móstoles,RAUL.SUAREZ30@EXAMPLE.ORG,+34608694074,,true,2026-08-31,Madrid Tigers vs Zaragoza Lynx,2026-09-06,season,15.62,completed,attended
+TK-000154,Raúl,Suárez,Móstoles,raul.suarez30@example.org,608 69 40 74,false,true,2026-09-07,Madrid Tigers vs Vigo Herons,2026-09-20,single,30.83,completed,attended
+TK-000155,Raúl,Suárez,,raul.suarez30@example.org,+34608694074,false,true,2026-11-07,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,32.01,completed,attended
+TK-000156,Raúl,Suárez,Móstoles,raul.suarez30@example.org,608 69 40 74,false,true,2026-07-29,Madrid Tigers vs Valencia Bulls,2026-08-09,season,14.04,completed,attended
+TK-000157,Raúl,Suárez,,raul.suarez30@example.org,+34608694074,false,true,2026-11-25,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,48.98,completed,attended
+TK-000158,Marcos,Gomez,Valencia,marcos.gomez31@example.com,605 18 60 97,true,false,2026-09-17,Madrid Tigers vs Vigo Herons,2026-09-20,single,58.87,completed,attended
+TK-000159,Marcos,Gómez,Valencia,marcos.gomez31@example.com,605 18 60 97,true,false,2026-10-15,Madrid Tigers vs Gijón Bears,2026-10-18,single,72.36,completed,attended
+TK-000160,Marcos,Gómez,Valencia,marcos.gomez31@example.com,605-186-097,true,false,2026-08-31,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,34.45,completed,attended
+TK-000161,Marcos,Gómez,,marcos.gomez31@example.com,,true,false,2026-11-15,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,52.18,completed,attended
+TK-000162,Marcos,Gómez,Valencia,marcos.gomez31@example.com,+34 605 186 097,true,false,2026-08-21,Madrid Tigers vs Málaga Sharks,2026-08-23,season,19.87,completed,attended
+TK-000163, Marcos ,gómez,Valencia,marcos.gomez31@example.com,605186097,true,false,2026-09-22,Madrid Tigers vs Granada Foxes,2026-10-04,single,41.5,completed,attended
+TK-000164,Daniel,Suárez,Fuenlabrada,daniel.suarez32@example.com,+34 664 126 462,true,false,2026-09-10,Madrid Tigers vs Vigo Herons,2026-09-20,single,55.03,completed,attended
+TK-000165,Daniel,Suarez,Fuenlabrada,Daniel.suarez32@example.com,664-126-462,,false,2026-10-12,Madrid Tigers vs Gijón Bears,2026-10-18,single,34.55,completed,attended
+TK-000166,Daniel,Suárez,,daniel.suarez32@example.com,664 12 64 62,true,false,2026-10-27,Madrid Tigers vs Murcia Hawks,2026-11-01,single,31.46,completed,attended
+TK-000167,Daniel,Suárez,Fuenlabrada,daniel.suarez32@example.com,664 12 64 62,true,false,2026-11-22,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,74.79,completed,attended
+TK-000168,Ana,Suárez,Madrid,Ana.suarez33@example.com,624450424,true,true,2026-11-21,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,50.58,completed,attended
+TK-000169,Ana,Suárez,Madrid,ana.suarez33@example.com,624450424,true,true,2026-09-02,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,61.17,completed,attended
+TK-000170,ANA,SUÁREZ,Madrid,ana.suarez33@example.com,+34624450424,true,true,2026-09-21,Madrid Tigers vs Granada Foxes,2026-10-04,single,53.75,completed,attended
+TK-000171,Ana,Suárez,Madrid,ana.suarez33@example.com,+34 624 450 424,true,true,2026-11-10,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,46.68,completed,attended
+TK-000172,Teresa,Ramos,Móstoles,Teresa.ramos34@example.com,+34 621 647 186,false,true,2026-08-14,Madrid Tigers vs Málaga Sharks,2026-08-23,single,42.71,completed,attended
+TK-000173,Teresa,Ramos,Móstoles,teresa.ramos34@example.com,621647186,false,true,2026-09-29,Madrid Tigers vs Granada Foxes,2026-10-04,single,56.91,completed,attended
+TK-000174,Teresa,Ramos,Móstoles,teresa.ramos34@example.com,621-647-186,false,true,2026-07-31,Madrid Tigers vs Valencia Bulls,2026-08-09,single,73.25,completed,attended
+TK-000175,Teresa,Ramos,Móstoles,teresa.ramos34@example.com,,false,true,2026-11-11,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,64.5,completed,attended
+TK-000176,Lucía,Sanz,Madrid,lucia.sanz35@example.net,665 69 21 47,,false,2026-10-28,Madrid Tigers vs Murcia Hawks,2026-11-01,single,29.47,completed,attended
+TK-000177,Lucía,Sanz,Madrid,lucia.sanz35@example.net,665-692-147,false,false,2026-11-02,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,49.97,completed,attended
+TK-000178,Lucia,Sanz,Madrid,lucia.sanz35@example.net,+34665692147,false,false,2026-07-29,Madrid Tigers vs Valencia Bulls,2026-08-09,single,49.8,completed,attended
+TK-000179,Lucía,Sanz,Madrid,lucia.sanz35@example.net,+34665692147,,false,2026-11-18,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,46.93,completed,attended
+TK-000180,Lucía,Sanz,Madrid,lucia.sanz35@example.net,665692147,false,false,2026-08-10,Madrid Tigers vs Málaga Sharks,2026-08-23,single,30.23,completed,attended
+TK-000181, Lucía ,sanz,,lucia.sanz35@example.net,+34 665 692 147,false,false,2026-10-09,Madrid Tigers vs Gijón Bears,2026-10-18,single,45.08,completed,attended
+TK-000182,Víctor,Sanz,,victor.sanz36@example.com,+34 644 038 776,true,true,2026-09-20,Madrid Tigers vs Granada Foxes,2026-10-04,single,28.8,completed,attended
+TK-000183,Víctor,Sanz,Madrid,victor.sanz36@example.com,+34 644 038 776,true,true,2026-11-13,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,73.97,completed,attended
+TK-000184,VÍCTOR,SANZ,Madrid,victor.sanz36@example.com,644-038-776,true,true,2026-11-18,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,50.14,completed,attended
+TK-000185,Ana,García,Alcorcón,ana.garcia37@example.com,+34 697 925 599,false,,2026-10-01,Madrid Tigers vs Granada Foxes,2026-10-04,single,39.77,completed,attended
+TK-000186,Ana,García,Alcorcón,ana.garcia37@example.com,,false,true,2026-08-06,Madrid Tigers vs Valencia Bulls,2026-08-09,season,18.12,completed,attended
+TK-000187,Ana,García,Alcorcón,ana.garcia37@example.com,697 92 55 99,false,true,2026-11-12,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,33.5,completed,attended
+TK-000188,Ana,García,Alcorcón,ana.garcia37@example.com,697 92 55 99,false,true,2026-11-25,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,54.54,completed,attended
+TK-000189,Ana,García,Alcorcón,Ana.garcia37@example.com,0034697925599,false,true,2026-10-18,Madrid Tigers vs Murcia Hawks,2026-11-01,single,74.28,completed,attended
+TK-000190,Ana,García,Alcorcón,ana.garcia37@example.com,697 92 55 99,false,true,2026-10-14,Madrid Tigers vs Gijón Bears,2026-10-18,single,26.76,completed,attended
+TK-000191,Raúl,Castillo,Valencia,raul.castillo38@example.com,0034695511443,true,false,2026-11-21,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,46.53,completed,attended
+TK-000192,Raúl,Castillo,Valencia,,0034695511443,true,false,2026-08-13,Madrid Tigers vs Málaga Sharks,2026-08-23,season,15.19,completed,attended
+TK-000193,Raúl,Castillo,,raul.castillo38@example.com,695511443,true,false,2026-09-08,Madrid Tigers vs Vigo Herons,2026-09-20,single,28.97,completed,attended
+TK-000194, Raúl ,castillo,Valencia,raul.castillo38@example.com,695511443,true,false,2026-11-05,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,41.99,completed,attended
+TK-000195,Rocío,Álvarez,Barcelona,rocio.alvarez39@example.org,,true,true,2026-11-06,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,31.29,completed,attended
+TK-000196,Rocío,Álvarez,Barcelona,rocio.alvarez39@example.org,637 05 35 29,true,true,2026-10-29,Madrid Tigers vs Murcia Hawks,2026-11-01,single,47.19,completed,attended
+TK-000197,Rocío,Álvarez,Barcelona,rocio.alvarez39@example.org,+34637053529,true,true,2026-11-24,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,38.4,completed,attended
+TK-000198,Rocío,Álvarez,Barcelona, rocio.alvarez39@example.org ,637-053-529,true,true,2026-09-10,Madrid Tigers vs Vigo Herons,2026-09-20,single,39.29,completed,attended
+TK-000199,Rocío,Álvarez,Barcelona,rocio.alvarez39@example.org,637053529,true,,2026-08-13,Madrid Tigers vs Málaga Sharks,2026-08-23,single,36.88,completed,attended
+TK-000200,Rocío,Álvarez,Barcelona,ROCIO.ALVAREZ39@EXAMPLE.ORG,637053529,true,true,2026-09-29,Madrid Tigers vs Granada Foxes,2026-10-04,season,20.7,completed,attended
+TK-000201,Rubén,Cortés,Madrid,ruben.cortes40@example.net,634-450-133,false,false,2026-11-06,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,56.34,completed,attended
+TK-000202, Rubén ,cortés,Madrid,ruben.cortes40@example.net,+34634450133,false,,2026-10-24,Madrid Tigers vs Murcia Hawks,2026-11-01,single,25.56,completed,attended
+TK-000203,Rubén,Cortés,Madrid,ruben.cortes40@example.net,,false,false,2026-09-15,Madrid Tigers vs Vigo Herons,2026-09-20,single,22.1,completed,attended
+TK-000204,Irene,Ortega,,irene.ortega41@example.com,+34683324065,true,false,2026-08-20,Madrid Tigers vs Málaga Sharks,2026-08-23,single,66.18,completed,attended
+TK-000205,Irene,Ortega,,irene.ortega41@example.com,+34 683 324 065,true,,2026-08-27,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,47.95,completed,attended
+TK-000206,Irene,Ortega,Fuenlabrada,irene.ortega41@example.com,,true,false,2026-08-01,Madrid Tigers vs Valencia Bulls,2026-08-09,single,71.11,completed,attended
+TK-000207,Irene,Ortega,Fuenlabrada,IRENE.ORTEGA41@EXAMPLE.COM,683324065,true,false,2026-11-10,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,58.7,completed,attended
+TK-000208,Óscar,Castro,Alcalá de Henares,oscar.castro42@example.com,+34613509652,false,false,2026-11-27,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,36.87,completed,attended
+TK-000209,Óscar,Castro,Alcalá de Henares,oscar.castro42@example.com,+34 613 509 652,false,false,2026-09-14,Madrid Tigers vs Vigo Herons,2026-09-20,single,52.45,completed,attended
+TK-000210,Óscar,Castro,Alcalá de Henares,oscar.castro42@example.com,+34613509652,false,false,2026-11-11,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,72.05,completed,attended
+TK-000211,ÓSCAR,CASTRO,Alcalá de Henares,oscar.castro42@example.com,+34613509652,false,false,2026-09-22,Madrid Tigers vs Granada Foxes,2026-10-04,single,43.85,completed,attended
+TK-000212,TERESA,IGLESIAS,Madrid,teresa.iglesias43@example.com,643-198-369,true,true,2026-09-15,Madrid Tigers vs Vigo Herons,2026-09-20,single,28.93,completed,attended
+TK-000213,Teresa,Iglesias,,teresa.iglesias43@example.com,0034643198369,true,true,2026-10-15,Madrid Tigers vs Gijón Bears,2026-10-18,single,33.33,completed,attended
+TK-000214,Teresa,Iglesias,Madrid,Teresa.iglesias43@example.com,,true,true,2026-09-03,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,35.87,completed,attended
+TK-000215,Hugo,Gil,Madrid,hugo.gil44@example.org,,true,true,2026-09-04,Madrid Tigers vs Zaragoza Lynx,2026-09-06,season,18.48,completed,attended
+TK-000216,Hugo,Gil,,hugo.gil44@example.org,+34 685 357 909,true,true,2026-10-18,Madrid Tigers vs Murcia Hawks,2026-11-01,single,36.41,completed,attended
+TK-000217,Hugo,Gil,Madrid, hugo.gil44@example.org ,0034685357909,true,true,2026-11-18,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,40.97,completed,attended
+TK-000218,Hugo,Gil,Madrid,hugo.gil44@example.org,685 35 79 09,true,true,2026-09-09,Madrid Tigers vs Vigo Herons,2026-09-20,single,62.67,completed,attended
+TK-000219,Hugo,Gil,Madrid,hugo.gil44@example.org,0034685357909,true,true,2026-08-07,Madrid Tigers vs Valencia Bulls,2026-08-09,single,32.07,completed,attended
+TK-000220,Hugo,Gil,Madrid,hugo.gil44@example.org,0034685357909,,true,2026-11-10,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,35.56,completed,attended
+TK-000221,Andrés,Martínez,,andres.martinez45@example.net,653 95 90 36,true,true,2026-11-26,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,62.45,completed,attended
+TK-000222, Andrés ,martínez,Madrid,andres.martinez45@example.net,,true,true,2026-11-02,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,45.81,completed,attended
+TK-000223,Andrés,Martínez,Madrid,andres.martinez45@example.net,653 95 90 36,true,true,2026-09-12,Madrid Tigers vs Vigo Herons,2026-09-20,single,49.05,completed,attended
+TK-000224,Andrés,Martínez,Madrid,andres.martinez45@example.net,0034653959036,true,true,2026-10-13,Madrid Tigers vs Gijón Bears,2026-10-18,single,74.57,completed,attended
+TK-000225,Adrián,Molina,Madrid,adrian.molina46@example.org,+34676132858,true,true,2026-10-09,Madrid Tigers vs Gijón Bears,2026-10-18,single,22.91,completed,attended
+TK-000226,Adrián,Molina,Madrid,adrian.molina46@example.org,676 13 28 58,true,true,2026-08-17,Madrid Tigers vs Málaga Sharks,2026-08-23,single,65.06,completed,attended
+TK-000227,Adrián,Molina,Madrid,adrian.molina46@example.org,+34 676 132 858,true,true,2026-09-27,Madrid Tigers vs Granada Foxes,2026-10-04,single,49.94,completed,attended
+TK-000228,Adrián,Molina,Madrid,adrian.molina46@example.org,676132858,true,,2026-11-22,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,43.26,completed,attended
+TK-000229,Adrián,Molina,Madrid,adrian.molina46@example.org,676 13 28 58,true,true,2026-08-27,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,31.51,completed,attended
+TK-000230,Adrián,Molina,Madrid,adrian.molina46@example.org,+34 676 132 858,true,true,2026-08-02,Madrid Tigers vs Valencia Bulls,2026-08-09,single,60.95,completed,attended
+TK-000231, Raquel ,molina,Fuenlabrada,raquel.molina47@example.com,+34 619 009 271,true,true,2026-08-03,Madrid Tigers vs Valencia Bulls,2026-08-09,season,18.67,completed,attended
+TK-000232,Raquel,Molina,,raquel.molina47@example.com,+34 619 009 271,true,true,2026-10-14,Madrid Tigers vs Gijón Bears,2026-10-18,single,71.07,completed,attended
+TK-000233, Raquel ,molina,Fuenlabrada,raquel.molina47@example.com,0034619009271,true,true,2026-08-26,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,36.24,completed,attended
+TK-000234,Raquel,Vázquez,Madrid,raquel.vazquez48@example.net,601-679-459,true,true,2026-08-05,Madrid Tigers vs Valencia Bulls,2026-08-09,single,22.27,completed,attended
+TK-000235,Raquel,Vázquez,,raquel.vazquez48@example.net,0034601679459,true,true,2026-09-01,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,37.47,completed,attended
+TK-000236, Raquel ,vázquez,Madrid,raquel.vazquez48@example.net,0034601679459,true,true,2026-11-21,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,65.02,completed,attended
+TK-000237,Raquel,Vázquez,Madrid,raquel.vazquez48@example.net,0034601679459,true,true,2026-09-07,Madrid Tigers vs Vigo Herons,2026-09-20,single,56.23,completed,attended
+TK-000238,Raquel,Vázquez,,raquel.vazquez48@example.net,601679459,true,true,2026-11-01,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,25.19,completed,attended
+TK-000239,Rocío,Iglesias,,rocio.iglesias49@example.net,664892505,false,true,2026-10-29,Madrid Tigers vs Murcia Hawks,2026-11-01,single,35.85,completed,attended
+TK-000240,ROCÍO,IGLESIAS,Madrid,rocio.iglesias49@example.net,+34664892505,false,true,2026-07-30,Madrid Tigers vs Valencia Bulls,2026-08-09,single,48.13,completed,attended
+TK-000241,Rocío,Iglesias,Madrid,rocio.iglesias49@example.net,0034664892505,false,true,2026-10-10,Madrid Tigers vs Gijón Bears,2026-10-18,single,64.21,completed,attended
+TK-000242,Rocio,Iglesias,Madrid,rocio.iglesias49@example.net,664 89 25 05,false,true,2026-08-16,Madrid Tigers vs Málaga Sharks,2026-08-23,season,16.54,completed,attended
+TK-000243,Rocío,Iglesias,,rocio.iglesias49@example.net,+34664892505,false,true,2026-09-06,Madrid Tigers vs Vigo Herons,2026-09-20,single,33.56,completed,attended
+TK-000244,Rocío,Iglesias,Madrid,rocio.iglesias49@example.net,664 89 25 05,false,true,2026-08-31,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,55.6,completed,attended
+TK-000245,María,Iglesias,Madrid,maria.iglesias50@example.org,,false,true,2026-08-21,Madrid Tigers vs Málaga Sharks,2026-08-23,single,32.03,completed,attended
+TK-000246,María,Iglesias,Madrid,maria.iglesias50@example.org,695 87 27 88,false,true,2026-11-01,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,68.69,completed,attended
+TK-000247,María,Iglesias,Madrid,maria.iglesias50@example.org,695-872-788,false,true,2026-09-12,Madrid Tigers vs Vigo Herons,2026-09-20,single,46.28,completed,attended
+TK-000248,María,Iglesias,,maria.iglesias50@example.org,0034695872788,false,true,2026-11-21,Madrid Tigers vs Bilbao Wolves,2026-11-29,season,14.32,completed,attended
+TK-000249,Álvaro,Suárez,,alvaro.suarez51@example.com,644-690-321,true,false,2026-09-26,Madrid Tigers vs Granada Foxes,2026-10-04,season,16.17,completed,attended
+TK-000250,Álvaro,Suárez,Alcalá de Henares,alvaro.suarez51@example.com,+34 644 690 321,true,false,2026-07-26,Madrid Tigers vs Valencia Bulls,2026-08-09,single,43.51,completed,attended
+TK-000251,Álvaro,Suárez,Alcalá de Henares,alvaro.suarez51@example.com,+34 644 690 321,true,false,2026-08-28,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,72.46,completed,attended
+TK-000252,Álvaro,Suárez,Alcalá de Henares,alvaro.suarez51@example.com,+34 644 690 321,true,false,2026-09-17,Madrid Tigers vs Vigo Herons,2026-09-20,single,41.09,completed,attended
+TK-000253,Álvaro,Suárez,,alvaro.suarez51@example.com,,true,false,2026-08-18,Madrid Tigers vs Málaga Sharks,2026-08-23,single,70.8,completed,attended
+TK-000254,Raúl,Ortiz,Madrid,raul.ortiz52@example.org,686-548-358,true,true,2026-11-10,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,45.88,completed,attended
+TK-000255,Raúl,Ortiz,Madrid,raul.ortiz52@example.org,0034686548358,true,true,2026-10-13,Madrid Tigers vs Gijón Bears,2026-10-18,season,21.75,completed,attended
+TK-000256,Raúl,Ortiz,,raul.ortiz52@example.org,686 54 83 58,true,true,2026-10-25,Madrid Tigers vs Murcia Hawks,2026-11-01,single,24.87,completed,attended
+TK-000257,Raúl,Ortiz,Madrid,raul.ortiz52@example.org,686548358,,true,2026-08-14,Madrid Tigers vs Málaga Sharks,2026-08-23,single,52.06,completed,attended
+TK-000258,RAÚL,ORTIZ,Madrid,raul.ortiz52@example.org,686-548-358,true,true,2026-09-29,Madrid Tigers vs Granada Foxes,2026-10-04,single,29.67,completed,attended
+TK-000259,Raúl,Ortiz,Madrid,raul.ortiz52@example.org,686 54 83 58,true,true,2026-09-16,Madrid Tigers vs Vigo Herons,2026-09-20,single,43.01,completed,attended
+TK-000260,Beatriz,Vázquez,Leganés,beatriz.vazquez53@example.com,+34 686 466 534,false,false,2026-10-25,Madrid Tigers vs Murcia Hawks,2026-11-01,single,73.71,completed,attended
+TK-000261,Beatriz,Vázquez,Leganés,,686 46 65 34,false,false,2026-11-11,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,70.96,completed,attended
+TK-000262,Beatriz,Vázquez,Leganés,beatriz.vazquez53@example.com,+34 686 466 534,false,false,2026-08-23,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,49.02,completed,attended
+TK-000263,Beatriz,Sanz,Fuenlabrada,Beatriz.sanz54@example.net,629 32 56 21,true,true,2026-11-21,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,63.53,completed,attended
+TK-000264,Beatriz,Sanz,Fuenlabrada,beatriz.sanz54@example.net,+34629325621,true,true,2026-09-15,Madrid Tigers vs Vigo Herons,2026-09-20,single,35.42,completed,attended
+TK-000265,Beatriz,Sanz,Fuenlabrada,beatriz.sanz54@example.net,+34629325621,true,true,2026-10-02,Madrid Tigers vs Granada Foxes,2026-10-04,single,54.94,completed,attended
+TK-000266,Javier,Gómez,Madrid,javier.gomez55@example.net,653989997,true,true,2026-08-12,Madrid Tigers vs Málaga Sharks,2026-08-23,single,71.13,completed,attended
+TK-000267,Javier,Gómez,Madrid,javier.gomez55@example.net,653-989-997,true,true,2026-10-23,Madrid Tigers vs Murcia Hawks,2026-11-01,single,52.64,completed,attended
+TK-000268,Javier,Gómez,,javier.gomez55@example.net,+34 653 989 997,true,true,2026-08-27,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,38.03,completed,attended
+TK-000269,Javier,Gómez,,javier.gomez55@example.net,0034653989997,true,true,2026-09-14,Madrid Tigers vs Vigo Herons,2026-09-20,single,58.24,completed,attended
+TK-000270,Javier,Gómez,Madrid,javier.gomez55@example.net,+34 653 989 997,true,true,2026-11-10,Madrid Tigers vs Cádiz Dolphins,2026-11-15,season,18.34,completed,attended
+TK-000271,Javier,Gómez,Madrid,javier.gomez55@example.net,653989997,true,true,2026-09-27,Madrid Tigers vs Granada Foxes,2026-10-04,season,21.23,completed,attended
+TK-000272,Noelia,Rubio,,NOELIA.RUBIO56@EXAMPLE.NET,0034697759150,false,true,2026-10-16,Madrid Tigers vs Gijón Bears,2026-10-18,single,28.67,completed,attended
+TK-000273,Noelia,Rubio,Alcalá de Henares,noelia.rubio56@example.net,697-759-150,false,true,2026-09-18,Madrid Tigers vs Vigo Herons,2026-09-20,single,50.7,completed,attended
+TK-000274,Noelia,Rubio,,noelia.rubio56@example.net,697 75 91 50,false,true,2026-11-24,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,56.09,completed,attended
+TK-000275,Noelia,Rubio,Alcalá de Henares,noelia.rubio56@example.net,697-759-150,false,true,2026-07-30,Madrid Tigers vs Valencia Bulls,2026-08-09,single,38.81,completed,attended
+TK-000276,Víctor,Morales,Fuenlabrada,victor.morales57@example.org,631 88 17 78,false,true,2026-09-29,Madrid Tigers vs Granada Foxes,2026-10-04,single,27.55,completed,attended
+TK-000277,Víctor,Morales,,victor.morales57@example.org,0034631881778,false,true,2026-10-16,Madrid Tigers vs Gijón Bears,2026-10-18,season,20.5,completed,attended
+TK-000278,Víctor,Morales,Fuenlabrada,victor.morales57@example.org,+34631881778,false,true,2026-11-07,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,70.3,completed,attended
+TK-000279,Víctor,Morales,Fuenlabrada,victor.morales57@example.org,+34631881778,false,true,2026-11-19,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,44.68,completed,attended
+TK-000280,Noelia,López,Madrid,,618333292,true,true,2026-09-01,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,56.9,completed,attended
+TK-000281,Noelia,López,Madrid,noelia.lopez58@example.net,618 33 32 92,true,,2026-11-22,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,48.39,completed,attended
+TK-000282,Noelia,López,Madrid,noelia.lopez58@example.net,+34 618 333 292,true,true,2026-09-22,Madrid Tigers vs Granada Foxes,2026-10-04,single,27.55,completed,attended
+TK-000283,Silvia,Muñoz,Getafe,silvia.munoz59@example.com,,true,,2026-08-31,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,35.41,completed,attended
+TK-000284,Silvia,Muñoz,Getafe,silvia.munoz59@example.com,696-428-914,true,true,2026-11-26,Madrid Tigers vs Bilbao Wolves,2026-11-29,season,18.63,completed,attended
+TK-000285,Silvia,Muñoz,Getafe,silvia.munoz59@example.com,,true,true,2026-09-23,Madrid Tigers vs Granada Foxes,2026-10-04,season,21.4,completed,attended
+TK-000286,Silvia,Muñoz,Getafe,silvia.munoz59@example.com,+34696428914,true,true,2026-08-21,Madrid Tigers vs Málaga Sharks,2026-08-23,single,69.31,completed,attended
+TK-000287,Silvia,Muñoz,Getafe,,696-428-914,true,true,2026-10-23,Madrid Tigers vs Murcia Hawks,2026-11-01,season,20.09,completed,attended
+TK-000288,Claudia,Torres,Madrid,claudia.torres60@example.org,681 20 45 55,true,false,2026-10-09,Madrid Tigers vs Gijón Bears,2026-10-18,single,64.77,completed,attended
+TK-000289,Claudia,Torres,Madrid,claudia.torres60@example.org,681-204-555,true,false,2026-10-26,Madrid Tigers vs Murcia Hawks,2026-11-01,single,31.22,completed,attended
+TK-000290,Claudia,Torres,Madrid,claudia.torres60@example.org,681 20 45 55,true,false,2026-11-08,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,26.14,completed,attended
+TK-000291, Claudia ,torres,Madrid,claudia.torres60@example.org,681 20 45 55,true,false,2026-09-20,Madrid Tigers vs Granada Foxes,2026-10-04,single,63.3,completed,attended
+TK-000292,Claudia,Torres,Madrid,claudia.torres60@example.org,681204555,true,false,2026-11-21,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,47.6,completed,attended
+TK-000293,Pablo,Navarro,Alcalá de Henares,,630 03 50 63,true,true,2026-10-22,Madrid Tigers vs Murcia Hawks,2026-11-01,single,63.07,completed,attended
+TK-000294,Pablo,Navarro,Alcalá de Henares, pablo.navarro61@example.com ,630-035-063,,true,2026-10-04,Madrid Tigers vs Gijón Bears,2026-10-18,single,67.57,completed,attended
+TK-000295,Pablo,Navarro,Alcalá de Henares,pablo.navarro61@example.com,,true,true,2026-09-08,Madrid Tigers vs Vigo Herons,2026-09-20,season,20.47,completed,attended
+TK-000296,Cristina,Hernández,Madrid,cristina.hernandez62@example.com,639-866-463,true,true,2026-08-03,Madrid Tigers vs Valencia Bulls,2026-08-09,single,63.58,completed,attended
+TK-000297,Cristina,Hernández,Madrid, cristina.hernandez62@example.com ,639-866-463,true,true,2026-08-21,Madrid Tigers vs Málaga Sharks,2026-08-23,single,57.1,completed,attended
+TK-000298,Cristina,Hernández,,,639866463,true,true,2026-09-06,Madrid Tigers vs Vigo Herons,2026-09-20,single,71.98,completed,attended
+TK-000299,Cristina,Hernández,Madrid,cristina.hernandez62@example.com,639-866-463,true,true,2026-10-22,Madrid Tigers vs Murcia Hawks,2026-11-01,single,28.61,completed,attended
+TK-000300,Cristina,Hernández,Madrid,cristina.hernandez62@example.com,639 86 64 63,true,true,2026-09-21,Madrid Tigers vs Granada Foxes,2026-10-04,single,59,completed,attended
+TK-000301,Rocío,Pérez,Madrid,rocio.perez63@example.com,0034672803426,true,true,2026-09-01,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,26.75,completed,attended
+TK-000302,ROCÍO,PÉREZ,Madrid,rocio.perez63@example.com,0034672803426,true,true,2026-11-10,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,45.27,completed,attended
+TK-000303,Rocío,Pérez,Madrid,rocio.perez63@example.com,672803426,true,true,2026-08-02,Madrid Tigers vs Valencia Bulls,2026-08-09,single,58.21,completed,attended
+TK-000304,Rocío,Pérez,Madrid,Rocio.perez63@example.com,,true,true,2026-10-08,Madrid Tigers vs Gijón Bears,2026-10-18,single,49.48,completed,attended
+TK-000305,Noelia,Santos,Madrid,noelia.santos64@example.com,693561117,true,true,2026-11-07,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,23.62,completed,attended
+TK-000306,Noelia,Santos,Madrid,noelia.santos64@example.com,+34 693 561 117,true,true,2026-09-23,Madrid Tigers vs Granada Foxes,2026-10-04,single,23.14,completed,attended
+TK-000307,Noelia,Santos,Madrid,noelia.santos64@example.com,693561117,true,true,2026-07-28,Madrid Tigers vs Valencia Bulls,2026-08-09,single,36.38,completed,attended
+TK-000308, Noelia ,santos,Madrid,noelia.santos64@example.com,+34 693 561 117,true,true,2026-08-13,Madrid Tigers vs Málaga Sharks,2026-08-23,single,71.12,completed,attended
+TK-000309,Noelia,Santos,,noelia.santos64@example.com,693561117,true,true,2026-10-04,Madrid Tigers vs Gijón Bears,2026-10-18,single,65.09,completed,attended
+TK-000310,Beatriz,Torres,Alcorcón,beatriz.torres65@example.com,654 23 10 59,true,true,2026-09-14,Madrid Tigers vs Vigo Herons,2026-09-20,single,24.3,completed,attended
+TK-000311,Beatriz,Torres,Alcorcón, beatriz.torres65@example.com ,+34 654 231 059,true,true,2026-09-23,Madrid Tigers vs Granada Foxes,2026-10-04,single,66.43,completed,attended
+TK-000312,Beatriz,Torres,Alcorcón,beatriz.torres65@example.com,+34 654 231 059,true,true,2026-08-20,Madrid Tigers vs Málaga Sharks,2026-08-23,single,69.06,completed,attended
+TK-000313, Beatriz ,torres,Alcorcón,beatriz.torres65@example.com,+34 654 231 059,true,true,2026-08-03,Madrid Tigers vs Valencia Bulls,2026-08-09,season,20.13,completed,attended
+TK-000314,Beatriz,Torres,Alcorcón,,654 23 10 59,true,true,2026-10-10,Madrid Tigers vs Gijón Bears,2026-10-18,single,58.02,completed,attended
+TK-000315, Beatriz ,torres,Alcorcón,beatriz.torres65@example.com,654 23 10 59,true,true,2026-10-23,Madrid Tigers vs Murcia Hawks,2026-11-01,single,73.53,completed,attended
+TK-000316,Marta,Cano,Getafe,marta.cano66@example.org,669-944-903,true,false,2026-08-17,Madrid Tigers vs Málaga Sharks,2026-08-23,single,67.14,completed,attended
+TK-000317,Marta,Cano,Getafe,marta.cano66@example.org,0034669944903,true,false,2026-09-23,Madrid Tigers vs Granada Foxes,2026-10-04,single,73.21,completed,attended
+TK-000318,Marta,Cano,Getafe,Marta.cano66@example.org,+34669944903,true,false,2026-10-08,Madrid Tigers vs Gijón Bears,2026-10-18,single,74.66,completed,attended
+TK-000319,Marta,Cano,, marta.cano66@example.org ,669-944-903,true,false,2026-08-01,Madrid Tigers vs Valencia Bulls,2026-08-09,single,49.25,completed,attended
+TK-000320,Claudia,Martínez,Madrid,claudia.martinez67@example.net,646140857,true,,2026-10-02,Madrid Tigers vs Granada Foxes,2026-10-04,single,57.39,completed,attended
+TK-000321,Claudia,Martínez,Madrid,claudia.martinez67@example.net,0034646140857,true,false,2026-10-16,Madrid Tigers vs Gijón Bears,2026-10-18,single,35.95,completed,attended
+TK-000322,Claudia,Martínez,,claudia.martinez67@example.net,646140857,true,false,2026-08-04,Madrid Tigers vs Valencia Bulls,2026-08-09,single,29.13,completed,attended
+TK-000323,Claudia,Martínez,Madrid,claudia.martinez67@example.net,646-140-857,true,false,2026-11-23,Madrid Tigers vs Bilbao Wolves,2026-11-29,season,21.7,completed,attended
+TK-000324,Sara,Molina,Móstoles,sara.molina68@example.org,600192353,true,,2026-10-09,Madrid Tigers vs Gijón Bears,2026-10-18,single,69.79,completed,attended
+TK-000325,Sara,Molina,Móstoles,sara.molina68@example.org,+34 600 192 353,true,true,2026-11-16,Madrid Tigers vs Bilbao Wolves,2026-11-29,season,21.44,completed,attended
+TK-000326,Sara,Molina,Móstoles,sara.molina68@example.org,600192353,true,true,2026-10-23,Madrid Tigers vs Murcia Hawks,2026-11-01,single,58.72,completed,attended
+TK-000327,Sara,Molina,Móstoles,sara.molina68@example.org,0034600192353,true,true,2026-11-10,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,73.7,completed,attended
+TK-000328,Sara,Molina,Móstoles,sara.molina68@example.org,0034600192353,true,true,2026-08-23,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,36.92,completed,attended
+TK-000329,Laura,Garrido,,laura.garrido69@example.net,698727783,true,false,2026-08-10,Madrid Tigers vs Málaga Sharks,2026-08-23,single,25,completed,attended
+TK-000330,Laura,Garrido,Getafe,laura.garrido69@example.net,698727783,true,false,2026-09-22,Madrid Tigers vs Granada Foxes,2026-10-04,single,52.03,completed,attended
+TK-000331,Laura,Garrido,Getafe,laura.garrido69@example.net,698727783,true,false,2026-10-28,Madrid Tigers vs Murcia Hawks,2026-11-01,single,45.34,completed,attended
+TK-000332,Adrián,Guerrero,Getafe,adrian.guerrero70@example.org,+34629682744,true,false,2026-08-10,Madrid Tigers vs Málaga Sharks,2026-08-23,single,67.19,completed,attended
+TK-000333,Adrián,Guerrero,Getafe,adrian.guerrero70@example.org,0034629682744,true,false,2026-11-23,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,45.87,completed,attended
+TK-000334,Adrián,Guerrero,Getafe,Adrian.guerrero70@example.org,629-682-744,true,false,2026-11-10,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,72.31,completed,attended
+TK-000335,Alba,Ramos,,ALBA.RAMOS71@EXAMPLE.NET,+34663272374,false,true,2026-07-28,Madrid Tigers vs Valencia Bulls,2026-08-09,single,46.4,completed,attended
+TK-000336,Alba,Ramos,,alba.ramos71@example.net,663 27 23 74,false,true,2026-09-11,Madrid Tigers vs Vigo Herons,2026-09-20,single,42.81,completed,attended
+TK-000337,Alba,Ramos,Madrid,Alba.ramos71@example.net,663-272-374,false,true,2026-11-02,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,63.36,completed,attended
+TK-000338,Alba,Ramos,Madrid,alba.ramos71@example.net,+34 663 272 374,false,true,2026-11-26,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,64.22,completed,attended
+TK-000339, Alejandro ,alonso,Móstoles,alejandro.alonso72@example.com,694 94 59 23,true,true,2026-08-15,Madrid Tigers vs Málaga Sharks,2026-08-23,season,17.99,completed,attended
+TK-000340,Alejandro,Alonso,Móstoles,alejandro.alonso72@example.com,0034694945923,true,true,2026-11-19,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,71.29,completed,attended
+TK-000341,Alejandro,Alonso,Móstoles,alejandro.alonso72@example.com,694 94 59 23,true,true,2026-10-22,Madrid Tigers vs Murcia Hawks,2026-11-01,single,58.82,completed,attended
+TK-000342,Cristina,Vázquez,Valencia,cristina.vazquez73@example.org,676 58 59 39,true,false,2026-10-16,Madrid Tigers vs Gijón Bears,2026-10-18,single,30.42,completed,attended
+TK-000343,Cristina,Vázquez,Valencia,cristina.vazquez73@example.org,+34676585939,true,false,2026-11-05,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,36.47,completed,attended
+TK-000344,Cristina,Vázquez,Valencia,cristina.vazquez73@example.org,+34676585939,true,false,2026-07-26,Madrid Tigers vs Valencia Bulls,2026-08-09,single,56.58,completed,attended
+TK-000345,Cristina,Vázquez,,cristina.vazquez73@example.org,676 58 59 39,,false,2026-08-12,Madrid Tigers vs Málaga Sharks,2026-08-23,single,44.63,completed,attended
+TK-000346,Cristina,Vázquez,Valencia,cristina.vazquez73@example.org,+34 676 585 939,true,false,2026-09-25,Madrid Tigers vs Granada Foxes,2026-10-04,season,21.87,completed,attended
+TK-000347,Cristina,Vázquez,,,+34676585939,true,false,2026-09-01,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,26.65,completed,attended
+TK-000348,Silvia,Ortega,Madrid,silvia.ortega74@example.org,607-882-459,false,true,2026-10-05,Madrid Tigers vs Gijón Bears,2026-10-18,single,41.18,completed,attended
+TK-000349,SILVIA,ORTEGA,Madrid,silvia.ortega74@example.org,607-882-459,false,,2026-11-20,Madrid Tigers vs Bilbao Wolves,2026-11-29,season,16.35,completed,attended
+TK-000350,Silvia,Ortega,,silvia.ortega74@example.org,607-882-459,false,true,2026-09-26,Madrid Tigers vs Granada Foxes,2026-10-04,single,65.5,completed,attended
+TK-000351, Álvaro ,gonzález,Leganés,alvaro.gonzalez75@example.org,+34689431210,false,true,2026-09-25,Madrid Tigers vs Granada Foxes,2026-10-04,single,27.42,completed,attended
+TK-000352,Álvaro,González,Leganés,alvaro.gonzalez75@example.org,,false,true,2026-11-04,Madrid Tigers vs Cádiz Dolphins,2026-11-15,season,19.43,completed,attended
+TK-000353,Álvaro,González,Leganés,alvaro.gonzalez75@example.org,,false,true,2026-11-20,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,73.87,completed,attended
+TK-000354,Carlos,Rodríguez,,carlos.rodriguez76@example.net,632-400-114,false,true,2026-08-16,Madrid Tigers vs Málaga Sharks,2026-08-23,single,46.32,completed,attended
+TK-000355,Carlos,Rodríguez,Madrid,carlos.rodriguez76@example.net,,false,true,2026-10-14,Madrid Tigers vs Gijón Bears,2026-10-18,single,65.06,completed,attended
+TK-000356,Carlos,Rodríguez,Madrid,carlos.rodriguez76@example.net,632 40 01 14,false,true,2026-10-30,Madrid Tigers vs Murcia Hawks,2026-11-01,single,29.16,completed,attended
+TK-000357, Carlos ,rodríguez,Madrid,carlos.rodriguez76@example.net,0034632400114,false,true,2026-08-29,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,24.3,completed,attended
+TK-000358,Carlos,Rodríguez,Madrid,carlos.rodriguez76@example.net,632-400-114,false,true,2026-11-01,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,45.5,completed,attended
+TK-000359,Carlos,Rodríguez,,carlos.rodriguez76@example.net,+34632400114,false,,2026-11-15,Madrid Tigers vs Bilbao Wolves,2026-11-29,season,19.74,completed,attended
+TK-000360, Irene ,molina,Madrid,irene.molina77@example.org,651-756-910,true,true,2026-10-29,Madrid Tigers vs Murcia Hawks,2026-11-01,single,55.18,completed,attended
+TK-000361,Irene,Molina,Madrid, irene.molina77@example.org ,651-756-910,true,true,2026-11-01,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,59.32,completed,attended
+TK-000362,Irene,Molina,Madrid,irene.molina77@example.org,+34651756910,true,true,2026-09-17,Madrid Tigers vs Vigo Herons,2026-09-20,single,66.2,completed,attended
+TK-000363,Irene,Molina,Madrid,irene.molina77@example.org,+34 651 756 910,,true,2026-11-20,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,48.6,completed,attended
+TK-000364,Irene,Molina,Madrid,irene.molina77@example.org,0034651756910,true,true,2026-09-21,Madrid Tigers vs Granada Foxes,2026-10-04,single,30.24,completed,attended
+TK-000365,Irene,Molina,Madrid,irene.molina77@example.org,651-756-910,true,true,2026-08-23,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,38.22,completed,attended
+TK-000366,Jorge,Hernández,Fuenlabrada,jorge.hernandez78@example.net,690 18 01 87,false,true,2026-09-02,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,49.74,completed,attended
+TK-000367,Jorge,Hernández,Fuenlabrada,jorge.hernandez78@example.net,690180187,false,true,2026-09-23,Madrid Tigers vs Granada Foxes,2026-10-04,single,50.69,completed,attended
+TK-000368,Jorge,Hernández,Fuenlabrada,jorge.hernandez78@example.net,690180187,false,true,2026-08-09,Madrid Tigers vs Málaga Sharks,2026-08-23,single,29.71,completed,attended
+TK-000369,Jorge,Hernández,Fuenlabrada, jorge.hernandez78@example.net ,+34690180187,false,true,2026-08-07,Madrid Tigers vs Valencia Bulls,2026-08-09,single,74.47,completed,attended
+TK-000370,Raúl,Vázquez,Madrid,raul.vazquez79@example.net,+34 689 291 396,true,false,2026-08-07,Madrid Tigers vs Valencia Bulls,2026-08-09,season,16.29,completed,attended
+TK-000371,Raúl,Vázquez,,raul.vazquez79@example.net,689-291-396,true,false,2026-08-26,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,32.79,completed,attended
+TK-000372,Raúl,Vázquez,,raul.vazquez79@example.net,689-291-396,true,false,2026-11-10,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,43.73,completed,attended
+TK-000373,Raúl,Vázquez,Madrid,raul.vazquez79@example.net,689 29 13 96,true,false,2026-08-12,Madrid Tigers vs Málaga Sharks,2026-08-23,single,26.53,completed,attended
+TK-000374,Raúl,Vázquez,Madrid,raul.vazquez79@example.net,,true,false,2026-09-17,Madrid Tigers vs Vigo Herons,2026-09-20,single,24.59,completed,attended
+TK-000375,Raúl,Vázquez,Madrid,raul.vazquez79@example.net,689-291-396,,false,2026-11-23,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,29.64,completed,attended
+TK-000376,Noelia,Martínez,Madrid,noelia.martinez80@example.net,,true,true,2026-09-25,Madrid Tigers vs Granada Foxes,2026-10-04,single,36.15,completed,attended
+TK-000377,NOELIA,MARTÍNEZ,Madrid,noelia.martinez80@example.net,,true,true,2026-09-14,Madrid Tigers vs Vigo Herons,2026-09-20,single,73.35,completed,attended
+TK-000378,Noelia,Martínez,Madrid,noelia.martinez80@example.net,670-789-852,,true,2026-10-19,Madrid Tigers vs Murcia Hawks,2026-11-01,single,25.02,completed,attended
+TK-000379,Noelia,Martínez,Madrid,noelia.martinez80@example.net,670-789-852,true,true,2026-07-26,Madrid Tigers vs Valencia Bulls,2026-08-09,single,29.17,completed,attended
+TK-000380,Noelia,Martínez,Madrid,noelia.martinez80@example.net,+34670789852,true,true,2026-11-25,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,41,completed,attended
+TK-000381,Alba,Romero,Madrid,,657 19 06 31,true,,2026-09-11,Madrid Tigers vs Vigo Herons,2026-09-20,single,44.68,completed,attended
+TK-000382,Alba,Romero,Madrid,alba.romero81@example.net,657-190-631,true,true,2026-10-13,Madrid Tigers vs Gijón Bears,2026-10-18,single,73.45,completed,attended
+TK-000383,Alba,Romero,Madrid,alba.romero81@example.net,,true,true,2026-11-01,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,25.39,completed,attended
+TK-000384,Elena,Vázquez,,elena.vazquez82@example.org,668593198,false,false,2026-08-28,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,63.85,completed,attended
+TK-000385,Elena,Vázquez,Madrid,elena.vazquez82@example.org,,false,false,2026-08-09,Madrid Tigers vs Málaga Sharks,2026-08-23,single,40.02,completed,attended
+TK-000386, Elena ,vázquez,Madrid,elena.vazquez82@example.org,+34 668 593 198,false,false,2026-10-07,Madrid Tigers vs Gijón Bears,2026-10-18,single,34.62,completed,attended
+TK-000387,Óscar,Molina,Fuenlabrada,Oscar.molina83@example.net,+34641989917,true,false,2026-09-18,Madrid Tigers vs Vigo Herons,2026-09-20,single,55.37,completed,attended
+TK-000388,Óscar,Molina,Fuenlabrada,OSCAR.MOLINA83@EXAMPLE.NET,+34 641 989 917,true,false,2026-08-04,Madrid Tigers vs Valencia Bulls,2026-08-09,single,40.84,completed,attended
+TK-000389,Óscar,Molina,Fuenlabrada,oscar.molina83@example.net,,true,false,2026-11-23,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,25.49,completed,attended
+TK-000390,Hugo,Gómez,Madrid,hugo.gomez84@example.com,685-475-427,true,false,2026-10-18,Madrid Tigers vs Murcia Hawks,2026-11-01,season,14.4,completed,attended
+TK-000391,Hugo,Gómez,Madrid,hugo.gomez84@example.com,0034685475427,true,false,2026-11-24,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,58.46,completed,attended
+TK-000392,Hugo,Gómez,Madrid,,685 47 54 27,true,false,2026-08-04,Madrid Tigers vs Valencia Bulls,2026-08-09,single,74.69,completed,attended
+TK-000393,Raquel,Díaz,Alcalá de Henares, raquel.diaz85@example.com ,640 39 24 11,false,false,2026-11-15,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,30.82,completed,attended
+TK-000394,Raquel,Díaz,Alcalá de Henares,raquel.diaz85@example.com,640 39 24 11,false,,2026-10-29,Madrid Tigers vs Murcia Hawks,2026-11-01,single,55.96,completed,attended
+TK-000395,Raquel,Díaz,Alcalá de Henares,raquel.diaz85@example.com,640 39 24 11,false,false,2026-08-29,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,42.04,completed,attended
+TK-000396,Hugo,Prieto,Valencia,hugo.prieto86@example.com,606696655,true,false,2026-07-30,Madrid Tigers vs Valencia Bulls,2026-08-09,single,56.93,completed,attended
+TK-000397,Hugo,Prieto,Valencia,hugo.prieto86@example.com,0034606696655,true,false,2026-11-19,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,37.9,completed,attended
+TK-000398,Hugo,Prieto,,hugo.prieto86@example.com,606 69 66 55,true,false,2026-09-04,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,38.43,completed,no_show
+TK-000399,Raúl,Romero,Fuenlabrada,raul.romero87@example.net,608-644-627,true,false,2026-10-24,Madrid Tigers vs Murcia Hawks,2026-11-01,single,33.18,completed,attended
+TK-000400,Raúl,Romero,Fuenlabrada,raul.romero87@example.net,608-644-627,true,false,2026-10-05,Madrid Tigers vs Gijón Bears,2026-10-18,single,59.51,completed,attended
+TK-000401,Raúl,Romero,Fuenlabrada,raul.romero87@example.net,0034608644627,true,false,2026-11-09,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,55.35,completed,no_show
+TK-000402,Silvia,Morales,Madrid,silvia.morales88@example.com,664 77 38 82,,false,2026-08-31,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,24.39,completed,attended
+TK-000403,Silvia,Morales,Madrid,silvia.morales88@example.com,664 77 38 82,,false,2026-07-28,Madrid Tigers vs Valencia Bulls,2026-08-09,single,58.11,completed,attended
+TK-000404,Silvia,Morales,,silvia.morales88@example.com,664773882,true,,2026-09-17,Madrid Tigers vs Vigo Herons,2026-09-20,season,16.65,completed,no_show
+TK-000405,Cristina,Ramos,Madrid,cristina.ramos89@example.org,+34642755400,true,,2026-10-19,Madrid Tigers vs Murcia Hawks,2026-11-01,single,41.55,completed,attended
+TK-000406, Cristina ,ramos,Madrid,Cristina.ramos89@example.org,642 75 54 00,true,true,2026-07-28,Madrid Tigers vs Valencia Bulls,2026-08-09,single,72.89,completed,attended
+TK-000407,Cristina,Ramos,Madrid,cristina.ramos89@example.org,642755400,true,,2026-11-20,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,35.22,completed,no_show
+TK-000408,Alba,Navarro,Madrid,alba.navarro90@example.net,693829434,false,true,2026-11-06,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,56.49,completed,attended
+TK-000409,Alba,Navarro,Madrid,alba.navarro90@example.net,693829434,false,true,2026-08-03,Madrid Tigers vs Valencia Bulls,2026-08-09,single,54.08,completed,attended
+TK-000410,Alba,Navarro,Madrid,alba.navarro90@example.net,,false,true,2026-09-01,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,64.92,completed,no_show
+TK-000411,Diego,Alonso,Alcorcón,diego.alonso91@example.net,0034607567604,true,true,2026-11-10,Madrid Tigers vs Cádiz Dolphins,2026-11-15,season,17.11,completed,attended
+TK-000412,Diego,Alonso,Alcorcón,diego.alonso91@example.net,607-567-604,,true,2026-08-01,Madrid Tigers vs Valencia Bulls,2026-08-09,single,36.56,completed,attended
+TK-000413,Diego,Alonso,,diego.alonso91@example.net,607-567-604,true,,2026-11-15,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,64.1,completed,no_show
+TK-000414,Raúl,Santos,Getafe,RAUL.SANTOS92@EXAMPLE.ORG,+34 678 203 845,true,true,2026-11-22,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,54.27,completed,attended
+TK-000415,Raúl,Santos,Getafe,raul.santos92@example.org,678 20 38 45,true,true,2026-11-09,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,28.05,completed,attended
+TK-000416,RAÚL,SANTOS,Getafe,raul.santos92@example.org,678 20 38 45,true,true,2026-08-06,Madrid Tigers vs Valencia Bulls,2026-08-09,single,45.11,completed,no_show
+TK-000417,Paula,Torres,Madrid,paula.torres93@example.net,0034603619917,true,true,2026-09-06,Madrid Tigers vs Vigo Herons,2026-09-20,single,70.89,completed,attended
+TK-000418,Paula,Torres,Madrid,,603619917,true,true,2026-08-04,Madrid Tigers vs Valencia Bulls,2026-08-09,single,34.49,completed,attended
+TK-000419,Paula,Torres,Madrid,paula.torres93@example.net,0034603619917,true,true,2026-08-24,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,33.68,completed,no_show
+TK-000420,Raquel,Cortés,,raquel.cortes94@example.net,+34 681 681 488,false,,2026-09-26,Madrid Tigers vs Granada Foxes,2026-10-04,single,38.33,completed,attended
+TK-000421,Raquel,Cortés,,raquel.cortes94@example.net,681 68 14 88,false,false,2026-11-20,Madrid Tigers vs Bilbao Wolves,2026-11-29,season,19.17,completed,attended
+TK-000422,Raquel,Cortés,Madrid,raquel.cortes94@example.net,681-681-488,false,false,2026-08-28,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,48.18,completed,no_show
+TK-000423,María,Rodríguez,Madrid,maria.rodriguez95@example.com,+34650636217,true,false,2026-10-13,Madrid Tigers vs Gijón Bears,2026-10-18,single,41.71,completed,attended
+TK-000424,María,Rodríguez,Madrid,maria.rodriguez95@example.com,650-636-217,true,,2026-10-24,Madrid Tigers vs Murcia Hawks,2026-11-01,single,56.62,completed,attended
+TK-000425,María,Rodríguez,Madrid,maria.rodriguez95@example.com,650 63 62 17,true,false,2026-11-22,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,22.66,completed,no_show
+TK-000426,Hugo,Jiménez,,hugo.jimenez96@example.org,638-782-429,true,false,2026-08-04,Madrid Tigers vs Valencia Bulls,2026-08-09,single,37.66,completed,attended
+TK-000427,HUGO,JIMÉNEZ,Alcalá de Henares,hugo.jimenez96@example.org,+34638782429,true,false,2026-11-05,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,73.99,completed,attended
+TK-000428,Hugo,Jiménez,Alcalá de Henares,hugo.jimenez96@example.org,+34638782429,true,false,2026-09-07,Madrid Tigers vs Vigo Herons,2026-09-20,single,70.76,completed,no_show
+TK-000429,Sara,Lozano,Madrid,sara.lozano97@example.com,0034676626222,,false,2026-10-07,Madrid Tigers vs Gijón Bears,2026-10-18,season,18.35,completed,attended
+TK-000430,Sara,Lozano,,sara.lozano97@example.com,+34676626222,true,false,2026-11-02,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,51.23,completed,attended
+TK-000431,Sara,Lozano,Madrid,sara.lozano97@example.com,676626222,true,false,2026-10-05,Madrid Tigers vs Gijón Bears,2026-10-18,single,37,completed,no_show
+TK-000432,Marta,Rodríguez,Madrid, marta.rodriguez98@example.org ,606 22 26 06,true,true,2026-11-16,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,67.75,completed,attended
+TK-000433,Marta,Rodríguez,,marta.rodriguez98@example.org,606222606,true,true,2026-11-01,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,66.49,completed,attended
+TK-000434,Marta,Rodríguez,Madrid,marta.rodriguez98@example.org,606-222-606,true,true,2026-10-05,Madrid Tigers vs Gijón Bears,2026-10-18,single,62.73,completed,no_show
+TK-000435,Pilar,Santos,Madrid,pilar.santos99@example.org,688452878,false,true,2026-11-13,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,55.05,completed,attended
+TK-000436,Pilar,Santos,,pilar.santos99@example.org,688-452-878,false,true,2026-10-07,Madrid Tigers vs Gijón Bears,2026-10-18,single,53.91,completed,attended
+TK-000437,Pilar,Santos,Madrid,pilar.santos99@example.org,,false,true,2026-11-16,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,51.74,completed,no_show
+TK-000438,Sara,Guerrero,,sara.guerrero100@example.net,677 64 49 67,false,true,2026-10-06,Madrid Tigers vs Gijón Bears,2026-10-18,single,53.21,completed,attended
+TK-000439,Sara,Guerrero,Móstoles,sara.guerrero100@example.net,0034677644967,false,true,2026-08-26,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,59.02,completed,attended
+TK-000440,Sara,Guerrero,Móstoles,sara.guerrero100@example.net,677644967,false,true,2026-08-20,Madrid Tigers vs Málaga Sharks,2026-08-23,single,39.54,completed,no_show
+TK-000441,Iván,Torres,,ivan.torres101@example.net,,true,true,2024-09-27,Madrid Tigers vs Málaga Sharks,2024-10-06,single,42.08,completed,attended
+TK-000442,Irene,Vázquez,Alcorcón,irene.vazquez102@example.com,610 73 44 40,true,,2024-09-26,Madrid Tigers vs Málaga Sharks,2024-10-06,single,68.77,completed,attended
+TK-000443,Irene,Vázquez,Alcorcón,irene.vazquez102@example.com,610-734-440,true,true,2025-09-09,Madrid Tigers vs Málaga Sharks,2025-09-21,single,55.94,completed,attended
+TK-000444,Irene,Vázquez,Alcorcón,irene.vazquez102@example.com,+34610734440,true,true,2025-10-11,Madrid Tigers vs Vigo Herons,2025-10-19,single,73.66,completed,attended
+TK-000445,Irene,Vázquez,Alcorcón,irene.vazquez102@example.com,+34 610 734 440,true,true,2026-01-18,Madrid Tigers vs Valencia Bulls,2026-01-25,season,15.96,completed,attended
+TK-000446,Irene,Vázquez,Alcorcón,irene.vazquez102@example.com,610-734-440,true,true,2026-02-08,Madrid Tigers vs Zaragoza Lynx,2026-02-22,season,18.9,completed,attended
+TK-000447,Miguel,Lozano,Alcalá de Henares,miguel.lozano103@example.com,+34665294055,false,true,2025-02-17,Madrid Tigers vs Málaga Sharks,2025-02-23,single,43.95,completed,attended
+TK-000448,Miguel,Lozano,Alcalá de Henares,miguel.lozano103@example.com,665294055,false,true,2024-08-19,Madrid Tigers vs Bilbao Wolves,2024-08-25,single,44.26,completed,attended
+TK-000449,Miguel,Lozano,Alcalá de Henares,miguel.lozano103@example.com,+34665294055,false,true,2025-10-30,Madrid Tigers vs Granada Foxes,2025-11-02,single,39.67,completed,attended
+TK-000450,Miguel,Lozano,Alcalá de Henares,miguel.lozano103@example.com,+34665294055,false,true,2025-10-14,Madrid Tigers vs Vigo Herons,2025-10-19,single,39.19,completed,attended
+TK-000451,Miguel,Lozano,Alcalá de Henares,miguel.lozano103@example.com,+34 665 294 055,false,true,2025-09-17,Madrid Tigers vs Málaga Sharks,2025-09-21,single,74.49,completed,attended
+TK-000452,Lucía,Torres,Madrid,lucia.torres104@example.com,+34 616 109 822,true,false,2024-11-25,Madrid Tigers vs Gijón Bears,2024-12-01,single,30.37,completed,attended
+TK-000453,Lucía,Torres,Madrid,lucia.torres104@example.com,+34 616 109 822,true,false,2025-02-01,Madrid Tigers vs Valencia Bulls,2025-02-09,single,73.67,completed,attended
+TK-000454,Lucía,Torres,,lucia.torres104@example.com,616 10 98 22,true,false,2025-08-12,Madrid Tigers vs Sevilla Falcons,2025-08-24,single,74.66,completed,attended
+TK-000455,Andrés,Blanco,Alcorcón,andres.blanco105@example.com,610 71 40 80,false,false,2024-12-30,Madrid Tigers vs Bilbao Wolves,2025-01-12,season,14.92,completed,attended
+TK-000456, Andrés ,blanco,Alcorcón,andres.blanco105@example.com,,false,false,2025-08-04,Madrid Tigers vs Bilbao Wolves,2025-08-10,season,15.78,completed,attended
+TK-000457,Andrés,Blanco,Alcorcón,andres.blanco105@example.com,+34610714080,false,false,2024-12-20,Madrid Tigers vs Cádiz Dolphins,2024-12-29,season,15.12,completed,attended
+TK-000458,Andrés,Blanco,,andres.blanco105@example.com,0034610714080,false,false,2026-02-28,Madrid Tigers vs Vigo Herons,2026-03-08,single,72.65,completed,attended
+TK-000459,Álvaro,Martínez,Madrid,alvaro.martinez106@example.net,+34 601 572 864,true,true,2024-09-30,Madrid Tigers vs Málaga Sharks,2024-10-06,single,49.69,completed,attended
+TK-000460,Iván,Gil,Alcalá de Henares,ivan.gil107@example.org,0034681668094,true,false,2025-04-01,Madrid Tigers vs Granada Foxes,2025-04-06,single,40.83,completed,attended
+TK-000461,Iván,Gil,,ivan.gil107@example.org,0034681668094,true,false,2025-10-19,Madrid Tigers vs Granada Foxes,2025-11-02,single,22.44,completed,attended
+TK-000462,Iván,Gil,Alcalá de Henares,ivan.gil107@example.org,681 66 80 94,true,false,2025-04-26,Madrid Tigers vs Murcia Hawks,2025-05-04,single,35.69,completed,attended
+TK-000463,Iván,Gil,Alcalá de Henares,ivan.gil107@example.org,+34 681 668 094,true,false,2024-08-25,Madrid Tigers vs Sevilla Falcons,2024-09-08,single,38.54,completed,attended
+TK-000464,Laura,Torres,Leganés,laura.torres108@example.net,619 61 36 06,true,true,2025-10-16,Madrid Tigers vs Vigo Herons,2025-10-19,single,36.37,completed,attended
+TK-000465,Laura,Torres,Leganés,laura.torres108@example.net,0034619613606,true,,2025-09-28,Madrid Tigers vs Zaragoza Lynx,2025-10-05,single,59.86,completed,attended
+TK-000466,Laura,Torres,Leganés,laura.torres108@example.net,619613606,,true,2024-10-16,Madrid Tigers vs Zaragoza Lynx,2024-10-20,single,65.88,completed,attended
+TK-000467,Laura,Torres,Leganés,laura.torres108@example.net,+34619613606,true,,2025-08-31,Madrid Tigers vs Valencia Bulls,2025-09-07,single,30.64,completed,attended
+TK-000468,Diego,Gómez,Madrid,diego.gomez109@example.org,0034673112772,true,true,2025-04-27,Madrid Tigers vs Murcia Hawks,2025-05-04,single,32.87,completed,attended
+TK-000469,Diego,Gómez,,diego.gomez109@example.org,673-112-772,true,true,2024-08-15,Madrid Tigers vs Bilbao Wolves,2024-08-25,single,56.56,completed,attended
+TK-000470,Diego,Gómez,Madrid,diego.gomez109@example.org,673-112-772,true,true,2024-12-03,Madrid Tigers vs Murcia Hawks,2024-12-15,single,27.31,completed,attended
+TK-000471,Diego,Gómez,Madrid,diego.gomez109@example.org,673112772,true,true,2025-10-28,Madrid Tigers vs Granada Foxes,2025-11-02,single,41.3,completed,attended
+TK-000472,Diego,Gómez,Madrid,diego.gomez109@example.org,673-112-772,true,,2024-11-24,Madrid Tigers vs Gijón Bears,2024-12-01,single,71.34,completed,attended
+TK-000473,Diego,Gómez,Madrid,diego.gomez109@example.org,673-112-772,,true,2025-02-25,Madrid Tigers vs Zaragoza Lynx,2025-03-09,single,60.4,completed,attended
+TK-000474,Alba,Martín,Barcelona, alba.martin110@example.net ,685 95 12 53,,true,2024-09-28,Madrid Tigers vs Málaga Sharks,2024-10-06,single,45.93,completed,attended
+TK-000475,Alba,Martín,,alba.martin110@example.net,685 95 12 53,false,true,2025-02-13,Madrid Tigers vs Málaga Sharks,2025-02-23,single,44.33,completed,attended
+TK-000476,Alba,Martín,,alba.martin110@example.net,+34685951253,false,true,2025-03-11,Madrid Tigers vs Vigo Herons,2025-03-23,single,28.23,completed,attended
+TK-000477,Alba,Martín,Barcelona,alba.martin110@example.net,0034685951253,false,true,2025-08-20,Madrid Tigers vs Sevilla Falcons,2025-08-24,single,52.78,completed,attended
+TK-000478,Alba,Martín,Barcelona,alba.martin110@example.net,685-951-253,false,true,2025-10-05,Madrid Tigers vs Vigo Herons,2025-10-19,single,49.41,completed,attended
+TK-000479,Cristina,Domínguez,Fuenlabrada,cristina.dominguez111@example.org,627-682-404,,,2025-03-17,Madrid Tigers vs Vigo Herons,2025-03-23,single,37.42,completed,attended
+TK-000480,Cristina,Dominguez,Fuenlabrada,cristina.dominguez111@example.org,627-682-404,true,,2025-02-14,Madrid Tigers vs Málaga Sharks,2025-02-23,single,46.93,completed,attended
+TK-000481,Cristina,Domínguez,Fuenlabrada,cristina.dominguez111@example.org,627-682-404,true,true,2025-02-07,Madrid Tigers vs Valencia Bulls,2025-02-09,single,50.6,completed,attended
+TK-000482,CRISTINA,DOMÍNGUEZ,,cristina.dominguez111@example.org,,true,true,2024-10-22,Madrid Tigers vs Vigo Herons,2024-11-03,single,60.15,completed,attended
+TK-000483,Cristina,Domínguez,Fuenlabrada,cristina.dominguez111@example.org,627682404,true,true,2026-01-27,Madrid Tigers vs Málaga Sharks,2026-02-08,single,38.76,completed,attended
+TK-000484,David,Alonso,Barcelona,david.alonso112@example.org,619074703,true,true,2025-09-28,Madrid Tigers vs Zaragoza Lynx,2025-10-05,single,27.1,completed,attended
+TK-000485,David,Alonso,,david.alonso112@example.org,619 07 47 03,true,,2024-08-13,Madrid Tigers vs Bilbao Wolves,2024-08-25,single,34.88,completed,attended
+TK-000486,David,Alonso,Barcelona,david.alonso112@example.org,+34 619 074 703,true,true,2025-12-19,Madrid Tigers vs Bilbao Wolves,2025-12-28,single,66.52,completed,attended
+TK-000487,David,Alonso,Barcelona, david.alonso112@example.org ,619-074-703,true,true,2025-01-26,Madrid Tigers vs Valencia Bulls,2025-02-09,season,20.03,completed,attended
+TK-000488,DAVID,ALONSO,,david.alonso112@example.org,+34 619 074 703,true,true,2024-12-13,Madrid Tigers vs Murcia Hawks,2024-12-15,single,64.21,completed,attended
+TK-000489,Hugo,Torres,,hugo.torres113@example.com,+34689635829,true,,2025-12-21,Madrid Tigers vs Bilbao Wolves,2025-12-28,single,65.11,completed,attended
+TK-000490,Hugo,Torres,Madrid,hugo.torres113@example.com,,true,false,2025-12-11,Madrid Tigers vs Cádiz Dolphins,2025-12-14,single,57.87,completed,attended
+TK-000491,Hugo,Torres,Madrid,hugo.torres113@example.com,+34689635829,true,false,2025-08-21,Madrid Tigers vs Sevilla Falcons,2025-08-24,single,73.64,completed,attended
+TK-000492,Rubén,Castro,Leganés,ruben.castro114@example.org,+34673071520,false,false,2025-08-17,Madrid Tigers vs Sevilla Falcons,2025-08-24,single,38.1,completed,attended
+TK-000493,Rubén,Castro,Leganés,ruben.castro114@example.org,,,false,2025-01-28,Madrid Tigers vs Valencia Bulls,2025-02-09,season,14.02,completed,attended
+TK-000494,Iván,Castillo,Madrid,ivan.castillo115@example.com,667 17 33 69,false,false,2025-10-01,Madrid Tigers vs Zaragoza Lynx,2025-10-05,single,49.46,completed,attended
+TK-000495,Iván,Castillo,Madrid,ivan.castillo115@example.com,,false,false,2025-03-05,Madrid Tigers vs Zaragoza Lynx,2025-03-09,single,55.86,completed,attended
+TK-000496,IVÁN,CASTILLO,Madrid,ivan.castillo115@example.com,0034667173369,false,false,2025-08-12,Madrid Tigers vs Sevilla Falcons,2025-08-24,single,60.32,completed,attended
+TK-000497,Iván,Castillo,Madrid,ivan.castillo115@example.com,0034667173369,false,false,2024-11-08,Madrid Tigers vs Granada Foxes,2024-11-17,single,61.35,completed,attended
+TK-000498,Elena,Lozano,Alcorcón,elena.lozano116@example.net,+34603799230,true,true,2025-05-14,Madrid Tigers vs Cádiz Dolphins,2025-05-18,single,51.33,completed,attended
+TK-000499,Elena,Lozano,Alcorcón,elena.lozano116@example.net,603 79 92 30,true,true,2024-09-03,Madrid Tigers vs Sevilla Falcons,2024-09-08,single,39.49,completed,attended
+TK-000500,Elena,Lozano,Alcorcón,elena.lozano116@example.net,,,true,2024-10-15,Madrid Tigers vs Zaragoza Lynx,2024-10-20,single,24.76,completed,attended
+TK-000501,Elena,Lozano,Alcorcón,elena.lozano116@example.net,+34 603 799 230,true,true,2025-03-23,Madrid Tigers vs Granada Foxes,2025-04-06,single,38.78,completed,attended
+TK-000502,Elena,Lozano,Alcorcón,elena.lozano116@example.net,+34 603 799 230,true,true,2025-01-06,Madrid Tigers vs Bilbao Wolves,2025-01-12,single,23.26,completed,attended
+TK-000503,Elena,Lozano,Alcorcón, elena.lozano116@example.net ,603 79 92 30,true,true,2025-04-22,Madrid Tigers vs Murcia Hawks,2025-05-04,single,33.9,completed,attended
+TK-000504,Lucía,Domínguez,Madrid,lucia.dominguez117@example.com,656524269,true,false,2026-02-18,Madrid Tigers vs Zaragoza Lynx,2026-02-22,season,17.31,completed,attended
+TK-000505,Lucía,Domínguez,Madrid,Lucia.dominguez117@example.com,656-524-269,true,false,2025-12-14,Madrid Tigers vs Bilbao Wolves,2025-12-28,season,21.2,completed,attended
+TK-000506,Lucía,Domínguez,Madrid,lucia.dominguez117@example.com,656-524-269,true,false,2025-02-27,Madrid Tigers vs Zaragoza Lynx,2025-03-09,single,72.14,completed,attended
+TK-000507,Lucía,Domínguez,,lucia.dominguez117@example.com,+34656524269,true,false,2025-08-17,Madrid Tigers vs Sevilla Falcons,2025-08-24,single,41.37,completed,attended
+TK-000508,Lucía,Domínguez,Madrid,lucia.dominguez117@example.com,656524269,true,false,2024-08-13,Madrid Tigers vs Bilbao Wolves,2024-08-25,single,48.51,completed,attended
+TK-000509,Claudia,Alonso,Madrid,claudia.alonso118@example.net,0034632104008,false,true,2025-01-06,Madrid Tigers vs Bilbao Wolves,2025-01-12,single,35.26,completed,attended
+TK-000510,ELENA,DELGADO,Valencia,,621622526,true,false,2025-12-28,Madrid Tigers vs Sevilla Falcons,2026-01-11,single,42.78,completed,attended
+TK-000511,Elena,Delgado,Valencia, elena.delgado119@example.net ,621-622-526,true,false,2025-11-12,Madrid Tigers vs Gijón Bears,2025-11-16,single,69.1,completed,attended
+TK-000512,Elena,Delgado,Valencia,elena.delgado119@example.net,+34 621 622 526,true,false,2025-10-28,Madrid Tigers vs Granada Foxes,2025-11-02,single,45.81,completed,attended
+TK-000513,Elena,Delgado,Valencia,ELENA.DELGADO119@EXAMPLE.NET,+34 621 622 526,true,false,2025-09-21,Madrid Tigers vs Zaragoza Lynx,2025-10-05,single,71.55,completed,attended
+TK-000514, Elena ,delgado,Valencia,elena.delgado119@example.net,621-622-526,true,false,2025-08-28,Madrid Tigers vs Valencia Bulls,2025-09-07,single,37.42,completed,attended
+TK-000515,Diego,Morales,,DIEGO.MORALES120@EXAMPLE.NET,,,false,2026-01-03,Madrid Tigers vs Sevilla Falcons,2026-01-11,single,28.76,completed,attended
+TK-000516,Rocío,Castro,Madrid,rocio.castro121@example.org,,true,true,2026-02-26,Madrid Tigers vs Vigo Herons,2026-03-08,single,64.44,completed,attended
+TK-000517,Rocío,Castro,Madrid, rocio.castro121@example.org ,664-807-431,true,true,2026-01-04,Madrid Tigers vs Sevilla Falcons,2026-01-11,single,39.57,completed,attended
+TK-000518,Rocío,Castro,Madrid,ROCIO.CASTRO121@EXAMPLE.ORG,664807431,true,true,2026-02-09,Madrid Tigers vs Zaragoza Lynx,2026-02-22,single,40.49,completed,attended
+TK-000519,Pablo,Cano,Madrid,pablo.cano122@example.org,615549924,true,false,2024-09-29,Madrid Tigers vs Málaga Sharks,2024-10-06,single,27.82,completed,attended
+TK-000520,Pablo,Cano,Madrid,pablo.cano122@example.org,+34 615 549 924,true,,2025-04-06,Madrid Tigers vs Gijón Bears,2025-04-20,single,42.92,completed,attended
+TK-000521,Pablo,Cano,Madrid,pablo.cano122@example.org,+34 615 549 924,true,false,2024-11-13,Madrid Tigers vs Granada Foxes,2024-11-17,single,35.5,completed,attended
+TK-000522,Pablo,Cano,Madrid, pablo.cano122@example.org ,+34 615 549 924,true,false,2025-03-15,Madrid Tigers vs Vigo Herons,2025-03-23,single,48.99,completed,attended
+TK-000523,Pablo,Cano,Madrid,pablo.cano122@example.org,615549924,true,false,2025-02-15,Madrid Tigers vs Málaga Sharks,2025-02-23,single,73.81,completed,attended
+TK-000524,Cristina,Muñoz,Madrid,cristina.munoz123@example.com,,true,false,2026-02-16,Madrid Tigers vs Zaragoza Lynx,2026-02-22,single,63.45,completed,attended
+TK-000525,Cristina,Muñoz,,cristina.munoz123@example.com,0034666038680,true,false,2024-12-26,Madrid Tigers vs Cádiz Dolphins,2024-12-29,single,31.16,completed,attended
+TK-000526,Cristina,Munoz,Madrid,CRISTINA.MUNOZ123@EXAMPLE.COM,+34 666 038 680,true,false,2025-04-11,Madrid Tigers vs Gijón Bears,2025-04-20,season,20.48,completed,attended
+TK-000527,Óscar,Núñez,Alcorcón,oscar.nunez124@example.org,0034699113088,true,true,2025-03-28,Madrid Tigers vs Granada Foxes,2025-04-06,season,19.39,completed,attended
+TK-000528,Óscar,Núñez,,oscar.nunez124@example.org,+34699113088,true,true,2025-09-05,Madrid Tigers vs Valencia Bulls,2025-09-07,single,42.05,completed,attended
+TK-000529,Óscar,Núñez,Alcorcón,oscar.nunez124@example.org,,true,true,2024-11-06,Madrid Tigers vs Granada Foxes,2024-11-17,single,60.79,completed,attended
+TK-000530,Óscar,Núñez,Alcorcón,,699-113-088,true,true,2025-01-16,Madrid Tigers vs Sevilla Falcons,2025-01-26,single,63.53,completed,attended
+TK-000531,Óscar,Núñez,Alcorcón,oscar.nunez124@example.org,0034699113088,true,true,2024-09-08,Madrid Tigers vs Valencia Bulls,2024-09-22,single,66.17,completed,attended
+TK-000532,Óscar,Núñez,Alcorcón,oscar.nunez124@example.org,+34 699 113 088,true,true,2026-01-11,Madrid Tigers vs Valencia Bulls,2026-01-25,single,30.75,completed,attended
+TK-000533,Adrián,Torres,Madrid,adrian.torres125@example.com,+34622299931,true,false,2024-10-07,Madrid Tigers vs Zaragoza Lynx,2024-10-20,single,57.23,completed,attended
+TK-000534,Raúl,Gutiérrez,Móstoles,raul.gutierrez126@example.com,659-640-459,true,true,2025-08-28,Madrid Tigers vs Valencia Bulls,2025-09-07,single,33.27,completed,attended
+TK-000535,Marta,Rodríguez,Leganés,marta.rodriguez127@example.com,606 47 26 59,true,false,2025-09-21,Madrid Tigers vs Zaragoza Lynx,2025-10-05,single,30.63,completed,attended
+TK-000536,Marta,Rodríguez,Leganés,marta.rodriguez127@example.com,,true,false,2024-08-13,Madrid Tigers vs Bilbao Wolves,2024-08-25,single,48.64,completed,attended
+TK-000537,Marta,Rodríguez,Leganés,marta.rodriguez127@example.com,606 47 26 59,true,false,2025-11-22,Madrid Tigers vs Murcia Hawks,2025-11-30,single,62.19,completed,attended
+TK-000538, Marta ,rodríguez,Leganés,marta.rodriguez127@example.com,+34 606 472 659,true,false,2024-10-06,Madrid Tigers vs Zaragoza Lynx,2024-10-20,single,26.53,completed,attended
+TK-000539,Álvaro,Romero,Móstoles,alvaro.romero128@example.com,632904202,true,true,2025-09-12,Madrid Tigers vs Málaga Sharks,2025-09-21,single,63.73,completed,attended
+TK-000540,Álvaro,Romero,Móstoles,ALVARO.ROMERO128@EXAMPLE.COM,632-904-202,,true,2026-01-04,Madrid Tigers vs Sevilla Falcons,2026-01-11,single,51.54,completed,attended
+TK-000541,Álvaro,Romero,Móstoles,alvaro.romero128@example.com,632-904-202,true,true,2026-01-31,Madrid Tigers vs Málaga Sharks,2026-02-08,single,38.32,completed,attended
+TK-000542,Álvaro,Romero,,alvaro.romero128@example.com,+34 632 904 202,true,true,2025-02-04,Madrid Tigers vs Valencia Bulls,2025-02-09,single,27.88,completed,attended
+TK-000543,ÁLVARO,ROMERO,Móstoles,alvaro.romero128@example.com,,true,true,2024-11-05,Madrid Tigers vs Granada Foxes,2024-11-17,single,66.44,completed,attended
+TK-000544,Álvaro,Romero,Móstoles,alvaro.romero128@example.com,632904202,true,true,2024-10-06,Madrid Tigers vs Zaragoza Lynx,2024-10-20,season,14.83,completed,attended
+TK-000545,Marcos,Alonso,Alcalá de Henares,marcos.alonso129@example.com,+34608564478,false,false,2024-10-20,Madrid Tigers vs Vigo Herons,2024-11-03,single,64.86,completed,attended
+TK-000546,Marcos,Alonso,Alcalá de Henares,marcos.alonso129@example.com,+34 608 564 478,false,false,2025-12-17,Madrid Tigers vs Bilbao Wolves,2025-12-28,season,17.95,completed,attended
+TK-000547,Marcos,Alonso,Alcalá de Henares, marcos.alonso129@example.com ,608564478,false,false,2025-05-09,Madrid Tigers vs Cádiz Dolphins,2025-05-18,single,64.38,completed,attended
+TK-000548,Marcos,Alonso,,marcos.alonso129@example.com,+34 608 564 478,false,false,2025-10-10,Madrid Tigers vs Vigo Herons,2025-10-19,single,65.07,completed,attended
+TK-000549,Raúl,Rodríguez,Madrid,raul.rodriguez130@example.net,691 74 03 70,true,false,2026-02-06,Madrid Tigers vs Málaga Sharks,2026-02-08,single,51.24,completed,attended
+TK-000550,Raúl,Rodríguez,Madrid,raul.rodriguez130@example.net,+34 691 740 370,true,false,2026-02-16,Madrid Tigers vs Zaragoza Lynx,2026-02-22,single,32.11,completed,attended
+TK-000551,Rubén,Moreno,Barcelona,ruben.moreno131@example.com,689-014-944,true,true,2025-05-14,Madrid Tigers vs Cádiz Dolphins,2025-05-18,single,39.59,completed,attended
+TK-000552,Rubén,Moreno,Barcelona,ruben.moreno131@example.com,689-014-944,true,true,2024-11-13,Madrid Tigers vs Granada Foxes,2024-11-17,single,35.02,completed,attended
+TK-000553,Rubén,Moreno,Barcelona,ruben.moreno131@example.com,+34 689 014 944,true,true,2025-03-06,Madrid Tigers vs Zaragoza Lynx,2025-03-09,season,15.41,completed,attended
+TK-000554,Rubén,Moreno,Barcelona,ruben.moreno131@example.com,689 01 49 44,true,,2025-04-13,Madrid Tigers vs Gijón Bears,2025-04-20,single,43.09,completed,attended
+TK-000555,Rubén,Moreno,Barcelona,ruben.moreno131@example.com,689-014-944,true,,2025-04-21,Madrid Tigers vs Murcia Hawks,2025-05-04,season,20.15,completed,attended
+TK-000556,Rubén,Moreno,Barcelona,ruben.moreno131@example.com,+34689014944,true,true,2026-01-17,Madrid Tigers vs Valencia Bulls,2026-01-25,single,56.86,completed,attended
+TK-000557,Sara,Blanco,Móstoles,sara.blanco132@example.com,+34633681370,true,true,2025-10-03,Madrid Tigers vs Zaragoza Lynx,2025-10-05,single,28.97,completed,attended
+TK-000558,Sara,Blanco,,sara.blanco132@example.com,633-681-370,true,true,2024-11-19,Madrid Tigers vs Gijón Bears,2024-12-01,single,41.69,completed,attended
+TK-000559,Raúl,Castillo,Getafe,raul.castillo133@example.net,+34684351374,,true,2025-12-19,Madrid Tigers vs Bilbao Wolves,2025-12-28,single,42.55,completed,attended
+TK-000560,Raúl,Castillo,Getafe,raul.castillo133@example.net,684351374,true,true,2025-03-27,Madrid Tigers vs Granada Foxes,2025-04-06,season,17.59,completed,attended
+TK-000561,Raúl,Castillo,Getafe,raul.castillo133@example.net,684-351-374,true,true,2024-11-10,Madrid Tigers vs Granada Foxes,2024-11-17,single,53.25,completed,attended
+TK-000562,RAÚL,CASTILLO,Getafe,raul.castillo133@example.net,684 35 13 74,true,true,2025-12-01,Madrid Tigers vs Cádiz Dolphins,2025-12-14,single,70.25,completed,attended
+TK-000563,Raúl,Castillo,Getafe,raul.castillo133@example.net,+34 684 351 374,true,true,2026-02-18,Madrid Tigers vs Zaragoza Lynx,2026-02-22,season,14.41,completed,attended
+TK-000564,Javier,Serrano,Móstoles,javier.serrano134@example.com,+34 652 528 414,false,true,2026-02-04,Madrid Tigers vs Málaga Sharks,2026-02-08,single,72.54,completed,attended
+TK-000565,Javier,Serrano,Móstoles, javier.serrano134@example.com ,652528414,,true,2025-10-31,Madrid Tigers vs Granada Foxes,2025-11-02,single,33.21,completed,attended
+TK-000566,Javier,Serrano,,javier.serrano134@example.com,652-528-414,false,true,2025-09-07,Madrid Tigers vs Málaga Sharks,2025-09-21,single,48.72,completed,attended
+TK-000567,Elena,Marín,Fuenlabrada,elena.marin135@example.com,+34657765391,false,true,2025-07-27,Madrid Tigers vs Bilbao Wolves,2025-08-10,single,52.21,completed,attended
+TK-000568,Irene,Delgado,Madrid,irene.delgado136@example.org,0034640612379,,true,2025-02-21,Madrid Tigers vs Málaga Sharks,2025-02-23,single,33.73,completed,attended
+TK-000569,BEATRIZ,MUÑOZ,Madrid,BEATRIZ.MUNOZ137@EXAMPLE.ORG,+34646464736,true,true,2024-09-03,Madrid Tigers vs Sevilla Falcons,2024-09-08,single,72.69,completed,attended
+TK-000570,Beatriz,Muñoz,Madrid,beatriz.munoz137@example.org,+34646464736,true,true,2025-08-19,Madrid Tigers vs Sevilla Falcons,2025-08-24,single,58.64,completed,attended
+TK-000571,Miguel,García,Móstoles,miguel.garcia138@example.com,+34 672 614 939,true,false,2024-09-22,Madrid Tigers vs Málaga Sharks,2024-10-06,season,21.18,completed,attended
+TK-000572,Miguel,García,,miguel.garcia138@example.com,0034672614939,true,false,2025-08-12,Madrid Tigers vs Sevilla Falcons,2025-08-24,single,30.75,completed,attended
+TK-000573,Rocío,Ortiz,Leganés,rocio.ortiz139@example.org,695-961-268,false,false,2024-09-22,Madrid Tigers vs Málaga Sharks,2024-10-06,single,63.02,completed,attended
+TK-000574,Andrés,Castro,Fuenlabrada,andres.castro140@example.net,673-483-332,true,true,2024-11-09,Madrid Tigers vs Granada Foxes,2024-11-17,single,28.43,completed,attended
+TK-000575,Andrés,Castro,,andres.castro140@example.net,+34673483332,true,true,2026-01-21,Madrid Tigers vs Valencia Bulls,2026-01-25,single,61.38,completed,attended
+TK-000576,Andrés,Castro,Fuenlabrada,andres.castro140@example.net,0034673483332,true,true,2025-03-07,Madrid Tigers vs Zaragoza Lynx,2025-03-09,single,74.87,completed,attended
+TK-000577,Andrés,Castro,Fuenlabrada,andres.castro140@example.net,673483332,true,true,2025-09-22,Madrid Tigers vs Zaragoza Lynx,2025-10-05,single,62.37,completed,attended
+TK-000578,Andrés,Castro,Fuenlabrada,andres.castro140@example.net,673483332,true,true,2024-12-24,Madrid Tigers vs Cádiz Dolphins,2024-12-29,season,16.28,completed,attended
+TK-000579,Elena,Iglesias,Madrid,elena.iglesias141@example.org,619341887,true,false,2025-03-26,Madrid Tigers vs Granada Foxes,2025-04-06,single,72.73,completed,attended
+TK-000580,Pilar,Alonso,Madrid,pilar.alonso142@example.org,667-774-968,false,true,2024-11-14,Madrid Tigers vs Granada Foxes,2024-11-17,single,34.48,completed,attended
+TK-000581,Rocío,Cortés,Madrid,rocio.cortes143@example.net,633 16 68 80,,true,2024-11-27,Madrid Tigers vs Gijón Bears,2024-12-01,single,63.31,completed,attended
+TK-000582,Rocío,Cortés,Madrid,,+34 633 166 880,true,true,2024-08-21,Madrid Tigers vs Bilbao Wolves,2024-08-25,single,36.67,completed,attended
+TK-000583,Rocío,Cortés,Madrid,rocio.cortes143@example.net,+34633166880,true,true,2026-02-20,Madrid Tigers vs Zaragoza Lynx,2026-02-22,season,14.9,completed,attended
+TK-000584,Rocío,Cortés,Madrid,rocio.cortes143@example.net,633166880,true,true,2025-03-17,Madrid Tigers vs Vigo Herons,2025-03-23,single,34.5,completed,attended
+TK-000585,Rocío,Cortés,Madrid,Rocio.cortes143@example.net,633 16 68 80,true,true,2026-01-12,Madrid Tigers vs Valencia Bulls,2026-01-25,single,70.78,completed,attended
+TK-000586,Rocío,Cortés,Madrid,rocio.cortes143@example.net,633 16 68 80,true,true,2025-03-04,Madrid Tigers vs Zaragoza Lynx,2025-03-09,single,69.03,completed,attended
+TK-000587,Sergio,Gil,Alcalá de Henares,sergio.gil144@example.net,607 81 00 98,true,false,2024-10-01,Madrid Tigers vs Málaga Sharks,2024-10-06,single,41.23,completed,attended
+TK-000588,Sergio,Gil,Alcalá de Henares,sergio.gil144@example.net,+34607810098,true,false,2026-02-01,Madrid Tigers vs Málaga Sharks,2026-02-08,single,53.14,completed,attended
+TK-000589,Sergio,Gil,Alcalá de Henares,Sergio.gil144@example.net,607 81 00 98,true,false,2025-02-02,Madrid Tigers vs Valencia Bulls,2025-02-09,single,59.37,completed,attended
+TK-000590,Javier,Prieto,Madrid,javier.prieto145@example.net,642352881,false,false,2025-05-12,Madrid Tigers vs Cádiz Dolphins,2025-05-18,single,27.14,completed,attended
+TK-000591,Irene,Vázquez,Alcalá de Henares,,698-533-785,false,false,2025-09-26,Madrid Tigers vs Zaragoza Lynx,2025-10-05,single,64.46,completed,attended
+TK-000592,Irene,Vázquez,Alcalá de Henares,irene.vazquez146@example.com,+34 698 533 785,false,false,2026-02-12,Madrid Tigers vs Zaragoza Lynx,2026-02-22,single,55.7,completed,attended
+TK-000593,Irene,Vázquez,Alcalá de Henares,irene.vazquez146@example.com,698-533-785,false,,2025-08-22,Madrid Tigers vs Sevilla Falcons,2025-08-24,single,69.71,completed,attended
+TK-000594,Irene,Vázquez,,Irene.vazquez146@example.com,698 53 37 85,false,false,2024-08-13,Madrid Tigers vs Bilbao Wolves,2024-08-25,season,18.32,completed,attended
+TK-000595,Irene,Vázquez,Alcalá de Henares,IRENE.VAZQUEZ146@EXAMPLE.COM,698 53 37 85,false,false,2025-12-03,Madrid Tigers vs Cádiz Dolphins,2025-12-14,single,61.85,completed,attended
+TK-000596,Irene,Vázquez,Alcalá de Henares,,698-533-785,false,false,2025-10-16,Madrid Tigers vs Vigo Herons,2025-10-19,single,39.31,completed,attended
+TK-000597,Beatriz,Alonso,Getafe,beatriz.alonso147@example.com,+34619087269,false,true,2025-05-05,Madrid Tigers vs Cádiz Dolphins,2025-05-18,single,67.45,completed,attended
+TK-000598,Beatriz,Alonso,Getafe,BEATRIZ.ALONSO147@EXAMPLE.COM,,false,true,2024-09-04,Madrid Tigers vs Sevilla Falcons,2024-09-08,single,54.95,completed,attended
+TK-000599,ROCÍO,GARCÍA,Madrid,rocio.garcia148@example.com,641 77 85 56,false,false,2024-10-30,Madrid Tigers vs Vigo Herons,2024-11-03,single,54.95,completed,attended
+TK-000600,Rocío,García,Madrid,rocio.garcia148@example.com,0034641778556,false,false,2025-04-07,Madrid Tigers vs Gijón Bears,2025-04-20,single,57.13,completed,attended
+TK-000601,Rocío,García,Madrid,rocio.garcia148@example.com,641 77 85 56,,false,2024-11-09,Madrid Tigers vs Granada Foxes,2024-11-17,single,38.76,completed,attended
+TK-000602,Rocío,García,Madrid,rocio.garcia148@example.com,+34641778556,false,false,2025-09-22,Madrid Tigers vs Zaragoza Lynx,2025-10-05,single,45.93,completed,attended
+TK-000603, Rocío ,garcía,Madrid,rocio.garcia148@example.com,641-778-556,false,false,2025-01-27,Madrid Tigers vs Valencia Bulls,2025-02-09,single,72.46,completed,attended
+TK-000604,Daniel,Prieto,Valencia,daniel.prieto149@example.org,+34 659 216 512,true,true,2025-03-12,Madrid Tigers vs Vigo Herons,2025-03-23,single,27.25,completed,attended
+TK-000605,Daniel,Prieto,Valencia,daniel.prieto149@example.org,659-216-512,,true,2025-01-08,Madrid Tigers vs Bilbao Wolves,2025-01-12,single,53.17,completed,attended
+TK-000606,Daniel,Prieto,Valencia, daniel.prieto149@example.org ,659 21 65 12,true,true,2025-08-21,Madrid Tigers vs Sevilla Falcons,2025-08-24,single,57.35,completed,attended
+TK-000607,Daniel,Prieto,Valencia,daniel.prieto149@example.org,659-216-512,true,true,2025-04-02,Madrid Tigers vs Granada Foxes,2025-04-06,single,45.85,completed,attended
+TK-000608,Daniel,Prieto,Valencia,daniel.prieto149@example.org,0034659216512,true,true,2025-11-10,Madrid Tigers vs Gijón Bears,2025-11-16,single,37.4,completed,attended
+TK-000609,Pablo,Fernández,Madrid,pablo.fernandez150@example.net,673-827-791,true,false,2025-04-18,Madrid Tigers vs Gijón Bears,2025-04-20,single,66.14,completed,attended
+TK-000610,Irene,Ruiz,,irene.ruiz151@example.net,674605151,true,false,2025-10-26,Madrid Tigers vs Granada Foxes,2025-11-02,single,51.9,completed,attended
+TK-000611,Irene,Ruiz,Fuenlabrada,irene.ruiz151@example.net,674605151,,false,2025-11-18,Madrid Tigers vs Murcia Hawks,2025-11-30,single,69.12,completed,attended
+TK-000612,Lucía,Hernández,Madrid,lucia.hernandez152@example.com,604657206,true,false,2025-12-30,Madrid Tigers vs Sevilla Falcons,2026-01-11,single,61.01,completed,attended
+TK-000613,Lucía,Hernández,Madrid,lucia.hernandez152@example.com,0034604657206,true,,2025-05-05,Madrid Tigers vs Cádiz Dolphins,2025-05-18,season,20.64,completed,attended
+TK-000614, Lucía ,hernández,Madrid,lucia.hernandez152@example.com,604657206,true,false,2025-09-22,Madrid Tigers vs Zaragoza Lynx,2025-10-05,season,18.49,completed,attended
+TK-000615,Lucía,Hernández,Madrid,lucia.hernandez152@example.com,604657206,true,false,2025-11-23,Madrid Tigers vs Murcia Hawks,2025-11-30,single,35.29,completed,attended
+TK-000616,Lucía,Hernández,Madrid,lucia.hernandez152@example.com,604-657-206,true,false,2024-08-19,Madrid Tigers vs Bilbao Wolves,2024-08-25,single,48.04,completed,attended
+TK-000617,Miguel,Sánchez,Fuenlabrada,miguel.sanchez153@example.com,612018249,false,false,2025-02-14,Madrid Tigers vs Málaga Sharks,2025-02-23,single,69.53,completed,attended
+TK-000618,Miguel,Sánchez,Fuenlabrada,miguel.sanchez153@example.com,612 01 82 49,false,false,2025-09-09,Madrid Tigers vs Málaga Sharks,2025-09-21,single,48.32,completed,attended
+TK-000619,Ana,Rubio,Getafe,ana.rubio154@example.net,+34683050555,false,false,2024-10-31,Madrid Tigers vs Vigo Herons,2024-11-03,single,26.81,completed,attended
+TK-000620,Diego,Morales,Fuenlabrada,diego.morales155@example.com,688412341,false,false,2026-01-22,Madrid Tigers vs Valencia Bulls,2026-01-25,single,25.81,completed,attended
+TK-000621,Diego,Morales,,diego.morales155@example.com,+34688412341,false,false,2025-09-03,Madrid Tigers vs Valencia Bulls,2025-09-07,single,71.09,completed,attended
+TK-000622,Diego,Morales,,,688 41 23 41,false,false,2025-08-01,Madrid Tigers vs Bilbao Wolves,2025-08-10,single,28.27,completed,attended
+TK-000623,Diego,Morales,Fuenlabrada,diego.morales155@example.com,0034688412341,false,false,2025-10-17,Madrid Tigers vs Vigo Herons,2025-10-19,single,74.66,completed,attended
+TK-000624,Álvaro,López,Alcorcón,alvaro.lopez156@example.net,609-959-331,true,true,2026-01-21,Madrid Tigers vs Valencia Bulls,2026-01-25,single,54.33,completed,attended
+TK-000625,Álvaro,López,,ALVARO.LOPEZ156@EXAMPLE.NET,609-959-331,true,true,2024-09-27,Madrid Tigers vs Málaga Sharks,2024-10-06,single,47.78,completed,attended
+TK-000626,Álvaro,López,Alcorcón,alvaro.lopez156@example.net,+34 609 959 331,true,true,2025-04-16,Madrid Tigers vs Gijón Bears,2025-04-20,single,24.3,completed,attended
+TK-000627,Álvaro,López,Alcorcón,alvaro.lopez156@example.net,609-959-331,true,true,2025-09-19,Madrid Tigers vs Málaga Sharks,2025-09-21,single,54.99,completed,attended
+TK-000628,Álvaro,López,,alvaro.lopez156@example.net,+34 609 959 331,true,true,2025-01-12,Madrid Tigers vs Sevilla Falcons,2025-01-26,single,69.55,completed,attended
+TK-000629,Álvaro,López,Alcorcón,alvaro.lopez156@example.net,,true,true,2025-08-26,Madrid Tigers vs Valencia Bulls,2025-09-07,single,55.38,completed,attended
+TK-000630,Alba,Serrano,Madrid,Alba.serrano157@example.com,0034625362327,true,false,2025-03-29,Madrid Tigers vs Granada Foxes,2025-04-06,season,16.95,completed,attended
+TK-000631,Alba,Serrano,,alba.serrano157@example.com,625 36 23 27,,false,2025-12-21,Madrid Tigers vs Bilbao Wolves,2025-12-28,season,19.36,completed,attended
+TK-000632,Alba,Serrano,Madrid,alba.serrano157@example.com,625 36 23 27,true,false,2026-02-12,Madrid Tigers vs Zaragoza Lynx,2026-02-22,single,70.09,completed,attended
+TK-000633,Alba,Serrano,Madrid,alba.serrano157@example.com,+34 625 362 327,true,false,2026-01-17,Madrid Tigers vs Valencia Bulls,2026-01-25,single,45.66,completed,attended
+TK-000634,Jorge,Perez,Alcorcón,jorge.perez158@example.net,0034654265562,false,true,2025-05-13,Madrid Tigers vs Cádiz Dolphins,2025-05-18,single,30.03,completed,attended
+TK-000635,Jorge,Pérez,Alcorcón,jorge.perez158@example.net,654265562,false,true,2024-10-28,Madrid Tigers vs Vigo Herons,2024-11-03,single,65.4,completed,attended
+TK-000636,Jorge,Pérez,Alcorcón,jorge.perez158@example.net,0034654265562,false,true,2025-11-21,Madrid Tigers vs Murcia Hawks,2025-11-30,single,33.21,completed,attended
+TK-000637,Silvia,Gil,Fuenlabrada,silvia.gil159@example.com,689694029,true,false,2026-01-23,Madrid Tigers vs Valencia Bulls,2026-01-25,single,74.26,completed,attended
+TK-000638,Silvia,Gil,Fuenlabrada,silvia.gil159@example.com,689694029,true,,2025-01-04,Madrid Tigers vs Bilbao Wolves,2025-01-12,single,57.95,completed,attended
+TK-000639,Silvia,Gil,Fuenlabrada,silvia.gil159@example.com,+34 689 694 029,true,false,2025-09-17,Madrid Tigers vs Málaga Sharks,2025-09-21,single,30.96,completed,attended
+TK-000640,Irene,Torres,Valencia,Irene.torres160@example.net,+34 675 742 486,true,,2025-02-24,Madrid Tigers vs Zaragoza Lynx,2025-03-09,single,60.31,completed,attended
+TK-000641,Irene,Torres,,irene.torres160@example.net,0034675742486,true,true,2024-10-12,Madrid Tigers vs Zaragoza Lynx,2024-10-20,single,41.04,completed,attended
+TK-000642,Irene,Torres,Valencia,irene.torres160@example.net,0034675742486,true,true,2025-01-08,Madrid Tigers vs Bilbao Wolves,2025-01-12,single,54.13,completed,attended
+TK-000643,Paula,Ramírez,,paula.ramirez161@example.com,0034666444945,true,false,2026-03-13,Madrid Tigers vs Granada Foxes,2026-03-22,single,50.98,completed,attended
+TK-000644,Paula,Ramírez,Leganés,paula.ramirez161@example.com,+34 666 444 945,true,false,2026-05-13,Madrid Tigers vs Bilbao Wolves,2026-05-17,single,23.05,completed,attended
+TK-000645,Paula,Ramírez,,PAULA.RAMIREZ161@EXAMPLE.COM,+34666444945,,false,2026-05-25,Madrid Tigers vs Sevilla Falcons,2026-05-31,single,41.2,completed,attended
+TK-000646,Rocio,Santos,Madrid,rocio.santos162@example.org,0034619186024,false,false,2026-04-26,Madrid Tigers vs Cádiz Dolphins,2026-05-03,single,27.69,completed,attended
+TK-000647,Rocío,Santos,Madrid,,619-186-024,false,false,2026-05-27,Madrid Tigers vs Sevilla Falcons,2026-05-31,single,67.56,completed,attended
+TK-000648,Raúl,Cano,Fuenlabrada,raul.cano163@example.org,0034694375194,false,false,2026-05-07,Madrid Tigers vs Bilbao Wolves,2026-05-17,single,73.06,completed,attended
+TK-000649,Diego,Ruiz,,diego.ruiz164@example.com,0034672362106,true,false,2026-04-05,Madrid Tigers vs Murcia Hawks,2026-04-19,single,25.7,completed,attended
+TK-000650,DIEGO,RUIZ,Madrid,diego.ruiz164@example.com,672362106,true,false,2025-11-16,Madrid Tigers vs Murcia Hawks,2025-11-30,single,49.94,completed,attended
+TK-000651,Diego,Ruiz,Madrid,diego.ruiz164@example.com,672 36 21 06,true,false,2024-11-03,Madrid Tigers vs Granada Foxes,2024-11-17,single,43.46,completed,attended
+TK-000652,Diego,Ruiz,Madrid,diego.ruiz164@example.com,+34672362106,true,false,2025-08-15,Madrid Tigers vs Sevilla Falcons,2025-08-24,single,38.43,completed,attended
+TK-000653,Pilar,Martín,,pilar.martin165@example.net,660364616,true,true,2026-04-02,Madrid Tigers vs Gijón Bears,2026-04-05,single,29.3,completed,attended
+TK-000654,Pilar,Martín,Barcelona,pilar.martin165@example.net,+34 660 364 616,true,true,2026-04-24,Madrid Tigers vs Cádiz Dolphins,2026-05-03,single,38.45,completed,attended
+TK-000655,Pilar,Martín,Barcelona,pilar.martin165@example.net,660364616,true,true,2026-04-11,Madrid Tigers vs Murcia Hawks,2026-04-19,season,15.9,completed,attended
+TK-000656,Pilar,Martín,Barcelona,pilar.martin165@example.net,0034660364616,true,true,2025-01-21,Madrid Tigers vs Sevilla Falcons,2025-01-26,season,19.42,completed,attended
+TK-000657,Pilar,Martín,Barcelona,pilar.martin165@example.net,+34660364616,true,true,2025-09-16,Madrid Tigers vs Málaga Sharks,2025-09-21,single,49.78,completed,attended
+TK-000658,Álvaro,Medina,Madrid,alvaro.medina166@example.org,+34 683 863 153,true,false,2026-05-04,Madrid Tigers vs Bilbao Wolves,2026-05-17,single,73.04,completed,attended
+TK-000659,Álvaro,Medina,Madrid,alvaro.medina166@example.org,683-863-153,true,false,2026-03-18,Madrid Tigers vs Granada Foxes,2026-03-22,single,56.1,completed,attended
+TK-000660,Álvaro,Medina,Madrid,Alvaro.medina166@example.org,683-863-153,true,,2025-09-26,Madrid Tigers vs Zaragoza Lynx,2025-10-05,single,62.43,completed,attended
+TK-000661,Álvaro,Medina,Madrid,alvaro.medina166@example.org,+34 683 863 153,true,false,2025-11-16,Madrid Tigers vs Murcia Hawks,2025-11-30,single,40.85,completed,attended
+TK-000662,Noelia,Gómez,Madrid,noelia.gomez167@example.org,638 58 15 51,true,,2026-05-11,Madrid Tigers vs Bilbao Wolves,2026-05-17,single,27.84,completed,attended
+TK-000663,Carlos,Medina,Getafe,carlos.medina168@example.org,623 58 01 81,true,false,2026-04-07,Madrid Tigers vs Murcia Hawks,2026-04-19,single,68.04,completed,attended
+TK-000664,Carlos,Medina,Getafe,carlos.medina168@example.org,+34 623 580 181,true,false,2026-03-20,Madrid Tigers vs Granada Foxes,2026-03-22,single,24.69,completed,attended
+TK-000665,Carlos,Medina,Getafe,carlos.medina168@example.org,0034623580181,true,,2025-05-02,Madrid Tigers vs Murcia Hawks,2025-05-04,single,42.47,completed,attended
+TK-000666,Carlos,Medina,Getafe,carlos.medina168@example.org,623-580-181,,false,2025-02-24,Madrid Tigers vs Zaragoza Lynx,2025-03-09,single,51.2,completed,attended
+TK-000667, Carlos ,medina,Getafe,carlos.medina168@example.org,0034623580181,true,false,2024-12-03,Madrid Tigers vs Murcia Hawks,2024-12-15,single,27.12,completed,attended
+TK-000668,Marta,Hernández,Alcorcón,marta.hernandez169@example.net,676 82 50 09,true,false,2026-04-02,Madrid Tigers vs Gijón Bears,2026-04-05,single,38.91,completed,attended
+TK-000669,Marta,Hernández,Alcorcón,marta.hernandez169@example.net,0034676825009,true,false,2026-04-26,Madrid Tigers vs Cádiz Dolphins,2026-05-03,single,52.12,completed,attended
+TK-000670,Marta,Hernández,Alcorcón,MARTA.HERNANDEZ169@EXAMPLE.NET,0034676825009,true,false,2026-03-14,Madrid Tigers vs Granada Foxes,2026-03-22,single,29.13,completed,attended
+TK-000671,Marta,Hernández,Alcorcón,MARTA.HERNANDEZ169@EXAMPLE.NET,+34 676 825 009,true,false,2025-09-09,Madrid Tigers vs Málaga Sharks,2025-09-21,single,55.07,completed,attended
+TK-000672,Marta,Hernández,Alcorcón,marta.hernandez169@example.net,676 82 50 09,true,false,2024-09-24,Madrid Tigers vs Málaga Sharks,2024-10-06,single,47.4,completed,attended
+TK-000673,Sergio,Martínez,Alcorcón,sergio.martinez170@example.org,693300760,true,true,2026-04-24,Madrid Tigers vs Cádiz Dolphins,2026-05-03,single,47.36,completed,attended
+TK-000674,Sergio,Martínez,Alcorcón,,+34693300760,true,true,2026-05-25,Madrid Tigers vs Sevilla Falcons,2026-05-31,single,27.68,completed,attended
+TK-000675,Marcos,Torres,Fuenlabrada,MARCOS.TORRES171@EXAMPLE.ORG,658-240-020,,false,2026-08-01,Madrid Tigers vs Valencia Bulls,2026-08-09,single,35.99,completed,attended
+TK-000676,Marcos,Torres,Fuenlabrada,marcos.torres171@example.org,658-240-020,false,false,2026-09-01,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,56.49,completed,attended
+TK-000677,Marcos,Torres,Fuenlabrada,marcos.torres171@example.org,+34 658 240 020,false,false,2026-10-12,Madrid Tigers vs Gijón Bears,2026-10-18,season,16.02,completed,attended
+TK-000678,Noelia,Martín,Barcelona,noelia.martin172@example.com,0034623360167,true,true,2026-04-02,Madrid Tigers vs Gijón Bears,2026-04-05,season,19.55,completed,attended
+TK-000679,Noelia,Martín,Barcelona,noelia.martin172@example.com,623-360-167,true,,2026-05-21,Madrid Tigers vs Sevilla Falcons,2026-05-31,single,37.94,completed,attended
+TK-000680,Noelia,Martín,Barcelona,noelia.martin172@example.com,623360167,true,true,2026-08-31,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,65.45,completed,attended
+TK-000681,Óscar,Molina,Madrid,oscar.molina175@example.org,685998326,false,false,2026-03-27,Madrid Tigers vs Gijón Bears,2026-04-05,single,36.69,completed,attended
+TK-000682,Óscar,Molina,Madrid,oscar.molina175@example.org,685998326,false,false,2026-08-11,Madrid Tigers vs Málaga Sharks,2026-08-23,single,44.35,completed,attended
+TK-000683,Ana,Garrido,Getafe,ana.garrido178@example.com,+34673025723,true,false,2026-10-07,Madrid Tigers vs Gijón Bears,2026-10-18,season,14.02,completed,attended
+TK-000684,Iván,Jiménez,Madrid,ivan.jimenez180@example.com,+34 661 835 531,true,false,2026-02-10,Madrid Tigers vs Zaragoza Lynx,2026-02-22,single,22.98,completed,attended
+TK-000685,Iván,Jiménez,Madrid,ivan.jimenez180@example.com,+34661835531,true,false,2026-08-04,Madrid Tigers vs Valencia Bulls,2026-08-09,single,64.64,completed,attended
+TK-000686,David,Ruiz,,david.ruiz182@example.net,695 42 38 47,false,false,2026-11-16,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,53.15,completed,attended
+TK-000687,David,Ruiz,Madrid,david.ruiz182@example.net,695 42 38 47,false,false,2026-02-06,Madrid Tigers vs Málaga Sharks,2026-02-08,single,36.33,completed,attended
+TK-000688,David,Ruiz,Madrid,david.ruiz182@example.net,,false,false,2026-04-29,Madrid Tigers vs Cádiz Dolphins,2026-05-03,single,68.72,completed,attended
+TK-000689,David,Ruiz,Madrid, david.ruiz182@example.net ,695-423-847,false,false,2026-10-28,Madrid Tigers vs Murcia Hawks,2026-11-01,single,44.13,completed,attended
+TK-000690,Sara,Núñez,Fuenlabrada,sara.nunez185@example.org,679896178,false,true,2025-12-06,Madrid Tigers vs Cádiz Dolphins,2025-12-14,single,30.63,completed,attended
+TK-000691,Sara,Nunez,Fuenlabrada,sara.nunez185@example.org,679-896-178,false,true,2026-03-19,Madrid Tigers vs Granada Foxes,2026-03-22,season,14.08,completed,attended
+TK-000692,Adrian,Rodriguez,Alcalá de Henares,adrian.rodriguez187@example.net,696 24 33 68,true,false,2026-03-06,Madrid Tigers vs Vigo Herons,2026-03-08,single,27.09,completed,attended
+TK-000693,Adrián,Rodríguez,Alcalá de Henares,adrian.rodriguez187@example.net,+34 696 243 368,true,false,2026-05-03,Madrid Tigers vs Bilbao Wolves,2026-05-17,single,53.54,completed,attended
+TK-000694,Marcos,Ramos,Móstoles,marcos.ramos191@example.org,643 80 62 63,true,true,2026-05-05,Madrid Tigers vs Bilbao Wolves,2026-05-17,single,55.64,completed,attended
+TK-000695,Marcos,Ramos,Móstoles,marcos.ramos191@example.org,+34643806263,true,true,2026-02-09,Madrid Tigers vs Zaragoza Lynx,2026-02-22,single,52.14,completed,attended
+TK-000696,Marcos,Ramos,Móstoles,marcos.ramos191@example.org,643-806-263,true,true,2026-02-02,Madrid Tigers vs Málaga Sharks,2026-02-08,single,36.87,completed,attended
+TK-000697,Adrián,Medina,Madrid,Adrian.medina193@example.net,,true,,2026-07-27,Madrid Tigers vs Valencia Bulls,2026-08-09,single,35.04,completed,attended
+TK-000698,Silvia,Hernández,Madrid,silvia.hernandez194@example.com,+34 665 415 074,true,true,2026-03-27,Madrid Tigers vs Gijón Bears,2026-04-05,single,27.99,completed,attended
+TK-000699,SILVIA,HERNÁNDEZ,Madrid,,0034665415074,,true,2026-01-03,Madrid Tigers vs Sevilla Falcons,2026-01-11,single,65.68,completed,attended
+TK-000700,Pilar,Molina,Fuenlabrada,pilar.molina198@example.com,604 11 58 48,true,false,2026-10-29,Madrid Tigers vs Murcia Hawks,2026-11-01,single,54.72,completed,attended
+TK-000701,Pilar,Molina,Fuenlabrada,pilar.molina198@example.com,0034604115848,true,,2026-08-23,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,41.05,completed,attended
+TK-000702,Rocío,Sánchez,Madrid,rocio.sanchez199@example.org,670-440-198,true,true,2026-04-27,Madrid Tigers vs Cádiz Dolphins,2026-05-03,single,60.59,completed,attended
+TK-000703,Rocío,Sánchez,Madrid,rocio.sanchez199@example.org,0034670440198,true,true,2026-02-01,Madrid Tigers vs Málaga Sharks,2026-02-08,season,15.34,completed,attended
+TK-000704,Lucía,Serrano,Madrid,lucia.serrano202@example.net,616 78 88 42,true,true,2026-01-05,Madrid Tigers vs Sevilla Falcons,2026-01-11,single,46.89,completed,attended
+TK-000705,Lucía,Serrano,Madrid,lucia.serrano202@example.net,,true,true,2026-10-05,Madrid Tigers vs Gijón Bears,2026-10-18,single,27.31,completed,attended
+TK-000706,Cristina,Sánchez,Madrid,cristina.sanchez203@example.org,691418732,false,false,2026-03-11,Madrid Tigers vs Granada Foxes,2026-03-22,season,20.45,completed,attended
+TK-000707,Cristina,Sánchez,Madrid,cristina.sanchez203@example.org,+34 691 418 732,false,,2026-01-06,Madrid Tigers vs Sevilla Falcons,2026-01-11,single,45.1,completed,attended
+TK-000708,Carmen,Núñez,,,0034623554219,true,false,2026-03-17,Madrid Tigers vs Granada Foxes,2026-03-22,single,24.71,completed,attended
+TK-000709,María,Prieto,Alcalá de Henares,maria.prieto205@example.net,659-244-231,true,false,2026-04-22,Madrid Tigers vs Cádiz Dolphins,2026-05-03,single,60.73,completed,attended
+TK-000710,María,Prieto,Alcalá de Henares,maria.prieto205@example.net,659 24 42 31,true,false,2026-10-08,Madrid Tigers vs Gijón Bears,2026-10-18,single,42.2,completed,attended
+TK-000711,Andrés,Rodríguez,Madrid,andres.rodriguez207@example.net,655-950-418,true,true,2026-08-23,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,59.36,completed,attended
+TK-000712,Andrés,Rodríguez,Madrid,andres.rodriguez207@example.net,655-950-418,true,true,2026-01-29,Madrid Tigers vs Málaga Sharks,2026-02-08,single,55.63,completed,attended
+TK-000713,Alba,Pérez,Madrid,alba.perez208@example.org,+34 673 107 632,,true,2026-10-08,Madrid Tigers vs Gijón Bears,2026-10-18,single,34.02,completed,attended
+TK-000714,Víctor,Garrido,Madrid,victor.garrido210@example.org,674-117-480,true,true,2026-02-08,Madrid Tigers vs Zaragoza Lynx,2026-02-22,single,70.09,completed,attended
+TK-000715,María,Medina,Madrid,maria.medina214@example.net,+34 620 344 151,true,true,2026-04-17,Madrid Tigers vs Murcia Hawks,2026-04-19,single,62.65,completed,attended
+TK-000716,María,Medina,Madrid,maria.medina214@example.net,0034620344151,true,true,2026-03-04,Madrid Tigers vs Vigo Herons,2026-03-08,single,52.25,completed,attended
+TK-000717,Miguel,Sanz,Leganés, miguel.sanz215@example.org ,691 95 65 76,true,false,2025-12-19,Madrid Tigers vs Bilbao Wolves,2025-12-28,season,21.08,completed,attended
+TK-000718,Miguel,Sanz,Leganés,miguel.sanz215@example.org,0034691956576,true,false,2026-11-11,Madrid Tigers vs Cádiz Dolphins,2026-11-15,season,15.43,completed,attended
+TK-000719,Miguel,Sanz,Leganés,miguel.sanz215@example.org,+34691956576,true,false,2025-12-09,Madrid Tigers vs Cádiz Dolphins,2025-12-14,single,73.97,completed,attended
+TK-000720,Miguel,Sanz,,miguel.sanz215@example.org,691956576,true,false,2026-04-06,Madrid Tigers vs Murcia Hawks,2026-04-19,single,58.18,completed,attended
+TK-000721,Laura,Ortiz,Madrid,laura.ortiz216@example.org,0034696886768,true,false,2026-05-28,Madrid Tigers vs Sevilla Falcons,2026-05-31,single,54.01,completed,attended
+TK-000722,Laura,Ortiz,,laura.ortiz216@example.org,+34696886768,,false,2026-08-05,Madrid Tigers vs Valencia Bulls,2026-08-09,single,62.52,completed,attended
+TK-000723,Claudia,Marín,Móstoles,claudia.marin217@example.net,+34655054291,true,false,2026-11-01,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,60.26,completed,attended
+TK-000724,Claudia,Marín,Móstoles,claudia.marin217@example.net,655054291,true,false,2026-05-28,Madrid Tigers vs Sevilla Falcons,2026-05-31,single,49.41,completed,attended
+TK-000725,Rocío,Vázquez,Alcalá de Henares,rocio.vazquez220@example.com,,,false,2026-04-24,Madrid Tigers vs Cádiz Dolphins,2026-05-03,single,39.28,completed,attended
+TK-000726,Víctor,Guerrero,Alcalá de Henares,victor.guerrero221@example.org,,true,true,2026-08-17,Madrid Tigers vs Málaga Sharks,2026-08-23,season,17.56,completed,attended
+TK-000727,Víctor,Guerrero,,victor.guerrero221@example.org,+34 636 754 438,,true,2025-12-06,Madrid Tigers vs Cádiz Dolphins,2025-12-14,single,44.61,completed,attended
+TK-000728,Víctor,Guerrero,Alcalá de Henares,victor.guerrero221@example.org,+34 636 754 438,true,true,2026-11-10,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,62.36,completed,attended
+TK-000729,Miguel,Blanco,Fuenlabrada,miguel.blanco222@example.org,+34 609 735 130,false,true,2026-01-12,Madrid Tigers vs Valencia Bulls,2026-01-25,season,16.64,completed,attended
+TK-000730,David,Medina,Madrid,david.medina224@example.com,619-200-062,true,false,2026-01-06,Madrid Tigers vs Sevilla Falcons,2026-01-11,single,69.56,completed,attended
+TK-000731,David,Medina,,david.medina224@example.com,,true,false,2026-05-13,Madrid Tigers vs Bilbao Wolves,2026-05-17,single,28.66,completed,attended
+TK-000732,Carlos,Núñez,Barcelona,carlos.nunez226@example.org,+34 601 123 055,true,true,2024-12-24,Madrid Tigers vs Cádiz Dolphins,2024-12-29,single,56.97,completed,attended
+TK-000733,Carlos,Núñez,Barcelona,carlos.nunez226@example.org,601123055,true,true,2025-02-07,Madrid Tigers vs Valencia Bulls,2025-02-09,single,57.46,completed,attended
+TK-000734,Carlos,Núñez,Barcelona,carlos.nunez226@example.org,601123055,true,true,2025-03-04,Madrid Tigers vs Zaragoza Lynx,2025-03-09,single,72.01,completed,attended
+TK-000735,Noelia,Molina,Getafe,,0034690315321,true,,2024-08-25,Madrid Tigers vs Sevilla Falcons,2024-09-08,single,59.09,completed,attended
+TK-000736, Sergio ,domínguez,Madrid,sergio.dominguez228@example.com,+34601889408,true,false,2025-01-02,Madrid Tigers vs Bilbao Wolves,2025-01-12,single,26.21,completed,attended
+TK-000737,SERGIO,DOMÍNGUEZ,,sergio.dominguez228@example.com,601 88 94 08,true,false,2025-03-17,Madrid Tigers vs Vigo Herons,2025-03-23,season,16.4,completed,attended
+TK-000738,Noelia,Rubio,Madrid,noelia.rubio231@example.net,0034667685376,true,false,2025-04-01,Madrid Tigers vs Granada Foxes,2025-04-06,season,20.71,completed,attended
+TK-000739,Noelia,Rubio,Madrid,noelia.rubio231@example.net,667-685-376,true,false,2025-02-27,Madrid Tigers vs Zaragoza Lynx,2025-03-09,single,51.94,completed,attended
+TK-000740,Noelia,Rubio,,noelia.rubio231@example.net,667-685-376,,false,2024-09-05,Madrid Tigers vs Sevilla Falcons,2024-09-08,single,43.68,completed,attended
+TK-000741,Alba,Díaz,Madrid,alba.diaz232@example.com,+34 626 927 937,true,false,2025-03-19,Madrid Tigers vs Vigo Herons,2025-03-23,season,21.83,completed,attended
+TK-000742,Alba,Díaz,Madrid,alba.diaz232@example.com,+34626927937,true,false,2024-11-01,Madrid Tigers vs Vigo Herons,2024-11-03,single,51.02,completed,attended
+TK-000743,Alba,Díaz,Madrid,alba.diaz232@example.com,0034626927937,true,false,2024-11-03,Madrid Tigers vs Granada Foxes,2024-11-17,single,70.47,completed,attended
+TK-000744, Cristina ,ortiz,Leganés,cristina.ortiz233@example.org,+34 617 421 868,,true,2024-09-06,Madrid Tigers vs Sevilla Falcons,2024-09-08,season,14.04,completed,attended
+TK-000745,Óscar,García,Fuenlabrada,oscar.garcia234@example.net,0034675370132,true,false,2024-09-25,Madrid Tigers vs Málaga Sharks,2024-10-06,single,70.76,completed,attended
+TK-000746,Oscar,Garcia,Fuenlabrada,oscar.garcia234@example.net,675370132,true,false,2025-01-16,Madrid Tigers vs Sevilla Falcons,2025-01-26,single,36.25,completed,attended
+TK-000747,Carmen,Gutiérrez,,carmen.gutierrez237@example.com,+34618973733,true,false,2024-08-13,Madrid Tigers vs Bilbao Wolves,2024-08-25,single,34.43,completed,attended
+TK-000748,Raquel,Vázquez,Alcalá de Henares,raquel.vazquez238@example.com,0034611029162,true,,2025-04-25,Madrid Tigers vs Murcia Hawks,2025-05-04,single,74.79,completed,attended
+TK-000749,Alba,Castro,Móstoles,alba.castro351@example.com,+34 620 546 547,false,true,2026-01-16,Madrid Tigers vs Valencia Bulls,2026-01-25,single,63.8,completed,attended
+TK-000750,Cristina,Blanco,Madrid,cristina.blanco352@example.com,+34626599740,,true,2026-05-26,Madrid Tigers vs Sevilla Falcons,2026-05-31,single,52.34,completed,attended
+TK-000751,Ana,Alonso,,ana.alonso353@example.org,+34 629 848 122,true,false,2026-09-20,Madrid Tigers vs Granada Foxes,2026-10-04,season,15.29,completed,attended
+TK-000752,Teresa,Alonso,Alcorcón,teresa.alonso354@example.com,,true,,2026-01-07,Madrid Tigers vs Sevilla Falcons,2026-01-11,single,70.16,completed,attended
+TK-000753,Raquel,Cano,Madrid,raquel.cano355@example.com,,false,false,2025-12-24,Madrid Tigers vs Bilbao Wolves,2025-12-28,single,47.97,completed,attended
+TK-000754,Óscar,García,Getafe,oscar.garcia356@example.net,648-657-754,false,true,2026-03-10,Madrid Tigers vs Granada Foxes,2026-03-22,single,73.07,completed,attended
+TK-000755,Óscar,Serrano,Leganés,Oscar.serrano357@example.org,633 98 71 77,false,true,2026-04-03,Madrid Tigers vs Gijón Bears,2026-04-05,single,46.74,completed,attended
+TK-000756,Noelia,Navarro,Valencia, noelia.navarro358@example.net ,692 30 66 60,true,true,2026-03-08,Madrid Tigers vs Granada Foxes,2026-03-22,single,36.44,completed,attended
+TK-000757,Lucía,Ramírez,Madrid,lucia.ramirez359@example.net,659-034-896,true,false,2026-09-08,Madrid Tigers vs Vigo Herons,2026-09-20,single,59.7,completed,attended
+TK-000758,Rubén,Delgado,Madrid,ruben.delgado360@example.org,0034698597421,true,false,2026-03-20,Madrid Tigers vs Granada Foxes,2026-03-22,season,14.65,completed,attended
+TK-000759,Noelia,García,Madrid,noelia.garcia361@example.com,+34602955478,true,false,2026-08-21,Madrid Tigers vs Málaga Sharks,2026-08-23,single,38.73,completed,attended
+TK-000760,Hugo,Martinez,Madrid,hugo.martinez362@example.net,+34 627 012 463,true,false,2025-10-01,Madrid Tigers vs Zaragoza Lynx,2025-10-05,single,31.41,completed,attended
+TK-000761,Diego,Guerrero,Madrid,diego.guerrero363@example.org,,true,true,2026-11-17,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,33.46,completed,attended
+TK-000762,Pablo,Hernández,,pablo.hernandez364@example.net,607-852-785,true,false,2025-08-07,Madrid Tigers vs Bilbao Wolves,2025-08-10,single,35.89,completed,attended
+TK-000763, Teresa ,delgado,Getafe,teresa.delgado365@example.net,0034698345182,false,false,2026-01-07,Madrid Tigers vs Sevilla Falcons,2026-01-11,single,31.89,completed,attended
+TK-000764,Pilar,Prieto,,pilar.prieto366@example.com,+34699740823,true,true,2025-11-18,Madrid Tigers vs Murcia Hawks,2025-11-30,season,21.08,completed,attended
+TK-000765,Iván,Fernández,Getafe,ivan.fernandez367@example.net,678-098-312,true,false,2025-10-23,Madrid Tigers vs Granada Foxes,2025-11-02,single,69.13,completed,attended
+TK-000766,Laura,Romero,Valencia,laura.romero368@example.com,0034622494362,true,true,2026-09-25,Madrid Tigers vs Granada Foxes,2026-10-04,season,15.67,completed,attended
+TK-000767,Víctor,Castillo,,victor.castillo369@example.net,,true,false,2025-10-23,Madrid Tigers vs Granada Foxes,2025-11-02,single,61.65,completed,attended
+TK-000768,Cristina,Torres,Barcelona,cristina.torres370@example.net,697029596,true,true,2026-09-25,Madrid Tigers vs Granada Foxes,2026-10-04,single,37.57,completed,attended
+TK-000769,Javier,Medina,,javier.medina371@example.com,+34644153134,false,true,2026-09-24,Madrid Tigers vs Granada Foxes,2026-10-04,single,54.15,completed,attended
+TK-000770,María,Cano,,maria.cano372@example.com,+34685551054,true,false,2025-12-16,Madrid Tigers vs Bilbao Wolves,2025-12-28,single,56.07,completed,attended
+TK-000771,Laura,Sanz,Madrid,laura.sanz373@example.org,645 15 27 00,true,false,2025-10-10,Madrid Tigers vs Vigo Herons,2025-10-19,single,23.81,completed,attended
+TK-000772,Claudia,Molina,Fuenlabrada,claudia.molina374@example.com,639-984-546,true,true,2025-11-16,Madrid Tigers vs Murcia Hawks,2025-11-30,single,46.69,completed,attended
+TK-000773,Diego,Navarro,Madrid,diego.navarro375@example.org,624 34 97 24,true,false,2026-05-15,Madrid Tigers vs Bilbao Wolves,2026-05-17,season,16.88,completed,attended
+TK-000774,Rubén,Gómez,Madrid,ruben.gomez376@example.com,+34 679 862 375,true,false,2026-11-24,Madrid Tigers vs Málaga Sharks,2027-01-10,single,47.85,completed,upcoming
+TK-000775,Claudia,Moreno,,claudia.moreno377@example.org,+34696489452,true,true,2026-11-25,Madrid Tigers vs Valencia Bulls,2026-12-27,single,49.1,completed,upcoming
+TK-000776,Marta,Cano,Valencia,marta.cano378@example.net,699901760,true,true,2026-12-09,Madrid Tigers vs Valencia Bulls,2026-12-27,single,55.84,completed,upcoming
+TK-000777,Pilar,Garrido,,Pilar.garrido379@example.com,+34 690 895 320,false,true,2026-11-13,Madrid Tigers vs Valencia Bulls,2026-12-27,single,45.62,completed,upcoming
+TK-000778,Claudia,Rubio,Barcelona,claudia.rubio380@example.com,612 40 54 44,false,,2026-11-18,Madrid Tigers vs Sevilla Falcons,2026-12-13,single,74.53,completed,upcoming
+TK-000779,Marta,López,Valencia,marta.lopez381@example.com,669330536,false,false,2026-11-27,Madrid Tigers vs Valencia Bulls,2026-12-27,single,69.67,completed,upcoming
+TK-000780,Marcos,Navarro,Madrid,marcos.navarro382@example.net,0034676495181,true,true,2026-12-05,Madrid Tigers vs Sevilla Falcons,2026-12-13,single,42.86,completed,upcoming
+TK-000781,Carlos,Navarro,Móstoles,,602 95 57 59,true,false,2026-11-16,Madrid Tigers vs Málaga Sharks,2027-01-10,single,71.61,completed,upcoming
+TK-000782,Rubén,Díaz,,ruben.diaz384@example.com,672 45 36 96,true,false,2026-11-29,Madrid Tigers vs Valencia Bulls,2026-12-27,single,33.63,completed,upcoming
+TK-000783,Daniel,Delgado,Barcelona,daniel.delgado385@example.net,660 97 77 18,,true,2026-12-07,Madrid Tigers vs Sevilla Falcons,2026-12-13,single,51.66,completed,upcoming
+TK-000784,Víctor,Romero,,victor.romero386@example.com,0034655478788,false,true,2026-12-05,Madrid Tigers vs Valencia Bulls,2026-12-27,single,51.96,completed,upcoming
+TK-000785,Sergio,Pérez,Madrid,sergio.perez387@example.org,620 25 54 82,true,false,2026-11-23,Madrid Tigers vs Valencia Bulls,2026-12-27,single,59.36,completed,upcoming
+TK-000786,Jorge,Rodríguez,Getafe,jorge.rodriguez388@example.net,604-698-362,false,false,2026-11-16,Madrid Tigers vs Valencia Bulls,2026-12-27,single,55,completed,upcoming
+TK-000787, Andrés ,gil,Madrid,andres.gil389@example.com,0034654943594,true,true,2026-11-24,Madrid Tigers vs Málaga Sharks,2027-01-10,single,49.82,completed,upcoming
+TK-000788,David,Martínez,Getafe,david.martinez390@example.org,640373344,true,false,2026-11-17,Madrid Tigers vs Valencia Bulls,2026-12-27,single,68.52,completed,upcoming
+TK-000789,Óscar,Gil,Barcelona,Oscar.gil391@example.net,640 00 85 39,false,false,2026-12-07,Madrid Tigers vs Sevilla Falcons,2026-12-13,single,74.11,completed,upcoming
+TK-000790,Javier,López,Alcalá de Henares,javier.lopez392@example.net,693-743-104,true,,2026-12-09,Madrid Tigers vs Valencia Bulls,2026-12-27,single,59.98,completed,upcoming
+TK-000791,Marcos,Garrido,,Marcos.garrido393@example.org,,false,true,2026-12-03,Madrid Tigers vs Sevilla Falcons,2026-12-13,single,46.03,completed,upcoming
+TK-000792,Paula,Cortés,Madrid,paula.cortes394@example.com,655-379-228,true,true,2026-12-02,Madrid Tigers vs Valencia Bulls,2026-12-27,single,62.89,completed,upcoming
+TK-000793,Rubén,Blanco,Madrid,ruben.blanco395@example.net,670-231-728,true,true,2026-11-26,Madrid Tigers vs Málaga Sharks,2027-01-10,single,28.17,completed,upcoming
+TK-000794,Alejandro,Martín,Madrid,alejandro.martin396@example.org,+34675287015,false,true,2026-12-03,Madrid Tigers vs Sevilla Falcons,2026-12-13,single,38.04,completed,upcoming
+TK-000795,Paula,Ortega,Madrid,paula.ortega397@example.net,+34 652 691 658,false,false,2026-11-21,Madrid Tigers vs Málaga Sharks,2027-01-10,single,73.41,completed,upcoming
+TK-000796,Andrés,Fernández,,andres.fernandez398@example.com,0034662794965,false,false,2026-11-17,Madrid Tigers vs Sevilla Falcons,2026-12-13,single,43.03,completed,upcoming
+TK-000797,Laura,Ortega,Madrid,laura.ortega399@example.net,+34 690 538 050,false,true,2026-12-05,Madrid Tigers vs Málaga Sharks,2027-01-10,single,32.75,completed,upcoming
+TK-000798,Daniel,Gómez,Madrid,,+34 699 562 031,false,false,2026-12-06,Madrid Tigers vs Sevilla Falcons,2026-12-13,single,64.32,completed,upcoming
+TK-000799,Ana,Vázquez,,ANA.VAZQUEZ401@EXAMPLE.ORG,+34 676 830 596,true,true,2025-08-24,Madrid Tigers vs Valencia Bulls,2025-09-07,single,33.02,refunded,
+TK-000800,Ana,Vázquez,,ana.vazquez401@example.org,0034676830596,true,true,2026-11-08,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,34.39,cancelled,
+TK-000801,Laura,Gil,Madrid,laura.gil402@example.net,0034623844150,false,false,2025-08-28,Madrid Tigers vs Valencia Bulls,2025-09-07,single,26.31,refunded,
+TK-000802,Laura,Gil,Madrid,laura.gil402@example.net,623-844-150,false,false,2025-11-02,Madrid Tigers vs Gijón Bears,2025-11-16,single,22.47,cancelled,
+TK-000803,IRENE,MORALES,Barcelona,,696 75 22 84,false,true,2026-09-02,Madrid Tigers vs Zaragoza Lynx,2026-09-06,season,15.61,cancelled,
+TK-000804,Irene,Morales,Barcelona,irene.morales403@example.org,0034696752284,,true,2025-12-08,Madrid Tigers vs Cádiz Dolphins,2025-12-14,single,54.49,refunded,
+TK-000805,Adrián,Marín,,adrian.marin404@example.net,635-344-050,true,false,2026-09-07,Madrid Tigers vs Vigo Herons,2026-09-20,single,24.88,refunded,
+TK-000806,Adrián,Marín,,adrian.marin404@example.net,,true,,2026-02-09,Madrid Tigers vs Zaragoza Lynx,2026-02-22,single,37.59,cancelled,
+TK-000807,Irene,Ortiz,Madrid,irene.ortiz405@example.net,+34 652 183 923,false,false,2026-04-06,Madrid Tigers vs Murcia Hawks,2026-04-19,single,55.6,cancelled,
+TK-000808,IRENE,ORTIZ,Madrid,irene.ortiz405@example.net,652 18 39 23,false,false,2026-02-10,Madrid Tigers vs Zaragoza Lynx,2026-02-22,single,58.81,refunded,
+TK-000809,Elena,Díaz,Valencia,elena.diaz406@example.com,+34 651 634 627,false,true,2026-02-16,Madrid Tigers vs Zaragoza Lynx,2026-02-22,season,20.84,cancelled,
+TK-000810,Elena,Díaz,Valencia,elena.diaz406@example.com,+34651634627,false,true,2026-08-10,Madrid Tigers vs Málaga Sharks,2026-08-23,single,47.73,cancelled,
+TK-000811,Marta,Morales,Madrid,marta.morales407@example.net,,true,false,2026-11-24,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,52.17,refunded,
+TK-000812,Marta,Morales,Madrid,marta.morales407@example.net,+34 656 993 874,true,false,2026-11-07,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,58.68,refunded,
+TK-000813,Adrián,Delgado,Leganés,adrian.delgado408@example.org,0034681673623,true,true,2026-09-26,Madrid Tigers vs Granada Foxes,2026-10-04,single,32.77,refunded,
+TK-000814,Marta,Ortega,Getafe,marta.ortega409@example.org,621829884,true,false,2026-04-10,Madrid Tigers vs Murcia Hawks,2026-04-19,single,30.2,refunded,
+TK-000815,Jorge,Moreno,Leganés,jorge.moreno410@example.org,+34641505532,,false,2026-02-26,Madrid Tigers vs Vigo Herons,2026-03-08,single,54.93,cancelled,
+TK-000816,Ana,Blanco,Fuenlabrada,ana.blanco411@example.net,+34 688 821 278,true,true,2026-09-20,Madrid Tigers vs Granada Foxes,2026-10-04,single,49.04,cancelled,
+TK-000817,Ana,Blanco,Fuenlabrada,ana.blanco411@example.net,+34 688 821 278,true,true,2025-08-31,Madrid Tigers vs Valencia Bulls,2025-09-07,single,31.3,refunded,
+TK-000818,Marcos,Marín,,marcos.marin412@example.com,+34 696 221 347,false,false,2026-03-22,Madrid Tigers vs Gijón Bears,2026-04-05,single,37.34,refunded,
+TK-000819,Marcos,Marín,Madrid,,696 22 13 47,false,false,2026-05-21,Madrid Tigers vs Sevilla Falcons,2026-05-31,single,70.7,cancelled,
+TK-000820,David,Ramírez,,,662 90 87 31,,true,2026-08-27,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,63.67,cancelled,
+TK-000821,Víctor,Moreno,Madrid,victor.moreno414@example.org,+34657467406,true,,2025-10-12,Madrid Tigers vs Vigo Herons,2025-10-19,single,58.67,refunded,
+TK-000822,Víctor,Moreno,Madrid,victor.moreno414@example.org,,true,false,2025-11-19,Madrid Tigers vs Murcia Hawks,2025-11-30,single,53.18,refunded,
+TK-000823,Raquel,Suárez,Madrid,raquel.suarez415@example.org,+34621698268,true,true,2025-12-14,Madrid Tigers vs Bilbao Wolves,2025-12-28,single,35,cancelled,
+TK-000824,Raquel,Suárez,Madrid,raquel.suarez415@example.org,621698268,true,true,2026-09-26,Madrid Tigers vs Granada Foxes,2026-10-04,single,73.02,refunded,
+TK-000825,Lucía,Fernández,Móstoles,lucia.fernandez416@example.org,+34 616 823 290,true,,2026-04-16,Madrid Tigers vs Murcia Hawks,2026-04-19,single,70.9,refunded,
+TK-000826,Adrián,Álvarez,Madrid, adrian.alvarez417@example.com ,0034667012032,true,true,2025-12-12,Madrid Tigers vs Cádiz Dolphins,2025-12-14,single,44.42,cancelled,
+TK-000827,Ana,Álvarez,Móstoles,ana.alvarez418@example.org,+34 681 618 604,true,,2026-02-20,Madrid Tigers vs Zaragoza Lynx,2026-02-22,single,34.15,refunded,
+TK-000828,Ana,Álvarez,Móstoles,ana.alvarez418@example.org,+34 681 618 604,true,false,2025-09-21,Madrid Tigers vs Zaragoza Lynx,2025-10-05,single,45.86,refunded,
+TK-000829,Hugo,Gil,Barcelona,hugo.gil419@example.net,610 32 93 69,true,,2026-01-11,Madrid Tigers vs Valencia Bulls,2026-01-25,season,18.39,cancelled,
+TK-000830,Hugo,Romero,,,+34601743179,true,false,2026-11-17,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,47.93,cancelled,
+TK-000831,Marcos,Pérez,Leganés,marcos.perez421@example.org,+34650848782,false,false,2025-12-08,Madrid Tigers vs Cádiz Dolphins,2025-12-14,single,60.54,completed,attended
+TK-000832,Marcos,Pérez,Leganés,marcos.perez421@example.org,,false,false,2026-04-09,Madrid Tigers vs Murcia Hawks,2026-04-19,single,25.06,completed,attended
+TK-000833,Marcos,Pérez,Leganés,marcos.perez421@example.org,+34650848782,false,false,2025-10-01,Madrid Tigers vs Zaragoza Lynx,2025-10-05,single,33.92,completed,attended
+TK-000834,Marcos,Pérez,Leganés,marcos.perez421@example.org,+34 650 848 782,false,false,2025-12-22,Madrid Tigers vs Bilbao Wolves,2025-12-28,single,50.1,completed,attended
+TK-000835,Cristina,Muñoz,Móstoles,,+34 698 028 124,true,,2026-09-14,Madrid Tigers vs Vigo Herons,2026-09-20,single,59.23,completed,attended
+TK-000836,Cristina,Muñoz,Móstoles,cristina.munoz422@example.org,698 02 81 24,true,true,2025-02-12,Madrid Tigers vs Málaga Sharks,2025-02-23,single,31.46,completed,attended
+TK-000837,Cristina,Muñoz,Móstoles,cristina.munoz422@example.org,+34698028124,true,true,2025-09-02,Madrid Tigers vs Valencia Bulls,2025-09-07,single,59.93,completed,attended
+TK-000838, Pilar ,navarro,Madrid, pilar.navarro423@example.com ,+34 618 269 141,true,true,2025-04-06,Madrid Tigers vs Gijón Bears,2025-04-20,single,70.73,completed,attended
+TK-000839,Pilar,Navarro,Madrid,pilar.navarro423@example.com,618 26 91 41,true,true,2025-12-22,Madrid Tigers vs Bilbao Wolves,2025-12-28,single,46.1,completed,attended
+TK-000840,Javier,Rodríguez,Barcelona,javier.rodriguez424@example.org,677265196,true,false,2025-09-10,Madrid Tigers vs Málaga Sharks,2025-09-21,single,51,completed,attended
+TK-000841,Javier,Rodríguez,Barcelona,JAVIER.RODRIGUEZ424@EXAMPLE.ORG,677 26 51 96,true,false,2026-10-19,Madrid Tigers vs Murcia Hawks,2026-11-01,single,28.29,completed,attended
+TK-000842,Javier,Rodríguez,Barcelona,javier.rodriguez424@example.org,677265196,true,false,2025-04-24,Madrid Tigers vs Murcia Hawks,2025-05-04,single,28.78,completed,attended
+TK-000843,Javier,Rodríguez,,javier.rodriguez424@example.org,677 26 51 96,true,false,2025-01-13,Madrid Tigers vs Sevilla Falcons,2025-01-26,single,66.42,completed,attended
+TK-000844,Carlos,Alonso,Leganés,carlos.alonso425@example.net,+34 606 857 775,true,true,2026-11-17,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,39.23,completed,attended
+TK-000845,Carlos,Alonso,Leganés,carlos.alonso425@example.net,606 85 77 75,true,true,2026-05-18,Madrid Tigers vs Sevilla Falcons,2026-05-31,single,49.89,completed,attended
+TK-000846,Carlos,Alonso,Leganés,carlos.alonso425@example.net,606-857-775,true,true,2026-01-20,Madrid Tigers vs Valencia Bulls,2026-01-25,season,17.19,completed,attended
+TK-000847,Pablo,Rodríguez,Alcorcón,pablo.rodriguez426@example.com,,true,false,2025-12-29,Madrid Tigers vs Sevilla Falcons,2026-01-11,single,57.68,completed,attended
+TK-000848,PABLO,RODRÍGUEZ,Alcorcón, pablo.rodriguez426@example.com ,+34638028942,true,false,2026-02-11,Madrid Tigers vs Zaragoza Lynx,2026-02-22,single,60.86,completed,attended
+TK-000849,Pablo,Rodríguez,Alcorcón,pablo.rodriguez426@example.com,+34638028942,true,false,2025-01-29,Madrid Tigers vs Valencia Bulls,2025-02-09,single,52.57,completed,attended
+TK-000850,Pablo,Rodríguez,Alcorcón,pablo.rodriguez426@example.com,638028942,true,false,2026-05-17,Madrid Tigers vs Sevilla Falcons,2026-05-31,single,50.91,completed,attended
+TK-000851,Miguel,Álvarez,Madrid,miguel.alvarez427@example.com,,true,true,2025-11-16,Madrid Tigers vs Murcia Hawks,2025-11-30,single,51.79,completed,attended
+TK-000852,Miguel,Álvarez,Madrid,miguel.alvarez427@example.com,614919159,true,true,2025-02-13,Madrid Tigers vs Málaga Sharks,2025-02-23,single,65.84,completed,attended
+TK-000853,Raquel,Gil,Madrid,raquel.gil428@example.net,,true,false,2026-10-20,Madrid Tigers vs Murcia Hawks,2026-11-01,single,46.63,completed,attended
+TK-000854,Raquel,Gil,Madrid,raquel.gil428@example.net,+34617585482,true,false,2026-11-15,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,73.46,completed,attended
+TK-000855,Raquel,Gil,,raquel.gil428@example.net,0034617585482,true,false,2025-04-26,Madrid Tigers vs Murcia Hawks,2025-05-04,single,39.07,completed,attended
+TK-000856,Raquel,Gil,Madrid,,+34 617 585 482,true,false,2025-09-25,Madrid Tigers vs Zaragoza Lynx,2025-10-05,single,22.46,completed,attended
+TK-000857,Adrián,Cano,Leganés,adrian.cano429@example.net,673909907,true,,2026-05-05,Madrid Tigers vs Bilbao Wolves,2026-05-17,single,57.73,completed,attended
+TK-000858, Adrián ,cano,Leganés,adrian.cano429@example.net,673-909-907,true,false,2026-04-12,Madrid Tigers vs Murcia Hawks,2026-04-19,single,29.62,completed,attended
+TK-000859,Carlos,Navarro,Madrid,carlos.navarro430@example.net,0034600956030,false,false,2026-05-24,Madrid Tigers vs Sevilla Falcons,2026-05-31,single,22.52,completed,attended
+TK-000860,Carlos,Navarro,,carlos.navarro430@example.net,,false,false,2025-02-09,Madrid Tigers vs Málaga Sharks,2025-02-23,single,66.67,completed,attended
+TK-000861,Alba,Ramírez,Madrid,alba.ramirez431@example.com,653-741-955,true,true,2026-02-28,Madrid Tigers vs Vigo Herons,2026-03-08,single,44.07,completed,attended
+TK-000862,Alba,Ramírez,Madrid,alba.ramirez431@example.com,+34 653 741 955,true,true,2025-03-06,Madrid Tigers vs Zaragoza Lynx,2025-03-09,season,20.73,completed,attended
+TK-000863,Alba,Ramírez,Madrid, alba.ramirez431@example.com ,653 74 19 55,true,,2026-03-10,Madrid Tigers vs Granada Foxes,2026-03-22,single,69.7,completed,attended
+TK-000864,Alba,Ramírez,Madrid,alba.ramirez431@example.com,+34653741955,true,true,2025-09-28,Madrid Tigers vs Zaragoza Lynx,2025-10-05,single,50.64,completed,attended
+TK-000865,Marcos,Castro,Madrid,marcos.castro432@example.net,0034640575161,,true,2025-09-10,Madrid Tigers vs Málaga Sharks,2025-09-21,single,53.5,completed,attended
+TK-000866,Marcos,Castro,Madrid,marcos.castro432@example.net,640575161,false,true,2025-10-24,Madrid Tigers vs Granada Foxes,2025-11-02,single,67.98,completed,attended
+TK-000867,Marcos,Castro,Madrid,marcos.castro432@example.net,+34640575161,false,true,2026-09-16,Madrid Tigers vs Vigo Herons,2026-09-20,single,64.07,completed,attended
+TK-000868,Marcos,Castro,Madrid,marcos.castro432@example.net,,false,true,2026-04-02,Madrid Tigers vs Gijón Bears,2026-04-05,single,22.54,completed,attended
+TK-000869,Laura,Gil,Getafe, laura.gil433@example.org ,0034616572799,true,false,2026-07-31,Madrid Tigers vs Valencia Bulls,2026-08-09,single,44.52,completed,attended
+TK-000870,Laura,Gil,Getafe,laura.gil433@example.org,+34 616 572 799,true,false,2025-08-24,Madrid Tigers vs Valencia Bulls,2025-09-07,single,58.14,completed,attended
+TK-000871,Cristina,Vázquez,Leganés,cristina.vazquez434@example.net,661 24 36 30,true,true,2026-11-19,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,40.44,completed,attended
+TK-000872,Cristina,Vázquez,Leganés,cristina.vazquez434@example.net,661 24 36 30,true,,2025-04-03,Madrid Tigers vs Granada Foxes,2025-04-06,single,63.22,completed,attended
+TK-000873,Álvaro,Fernández,Madrid,alvaro.fernandez435@example.org,613 98 40 07,true,true,2026-11-06,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,45.31,completed,attended
+TK-000874,Álvaro,Fernández,Madrid,alvaro.fernandez435@example.org,0034613984007,true,true,2024-12-30,Madrid Tigers vs Bilbao Wolves,2025-01-12,single,68.3,completed,attended
+TK-000875,Álvaro,Fernández,Madrid,alvaro.fernandez435@example.org,+34 613 984 007,true,true,2025-08-26,Madrid Tigers vs Valencia Bulls,2025-09-07,single,67.61,completed,attended
+TK-000876,David,Blanco,,david.blanco436@example.net,+34 656 493 203,false,true,2026-03-05,Madrid Tigers vs Vigo Herons,2026-03-08,single,38.41,completed,attended
+TK-000877,David,Blanco,Madrid,david.blanco436@example.net,656493203,,true,2025-08-31,Madrid Tigers vs Valencia Bulls,2025-09-07,single,67.73,completed,attended
+TK-000878,David,Blanco,Madrid,david.blanco436@example.net,+34 656 493 203,false,true,2026-07-30,Madrid Tigers vs Valencia Bulls,2026-08-09,single,37.33,completed,attended
+TK-000879,Noelia,Fernández,,noelia.fernandez437@example.org,625-172-514,,false,2026-11-15,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,63,completed,attended
+TK-000880,Noelia,Fernández,Barcelona,noelia.fernandez437@example.org,+34625172514,true,false,2025-11-07,Madrid Tigers vs Gijón Bears,2025-11-16,single,58.03,completed,attended
+TK-000881,Noelia,Morales,Barcelona,noelia.morales438@example.org,617067128,true,true,2026-01-12,Madrid Tigers vs Valencia Bulls,2026-01-25,single,25.2,completed,attended
+TK-000882,Noelia,Morales,,noelia.morales438@example.org,617067128,,true,2025-05-14,Madrid Tigers vs Cádiz Dolphins,2025-05-18,single,49.65,completed,attended
+TK-000883,Jorge,Muñoz,Madrid,jorge.munoz439@example.org,+34 685 475 988,true,false,2025-10-22,Madrid Tigers vs Granada Foxes,2025-11-02,single,57.35,completed,attended
+TK-000884,Jorge,Muñoz,Madrid,jorge.munoz439@example.org,685475988,true,false,2026-11-11,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,33,completed,attended
+TK-000885,Jorge,Muñoz,Madrid,jorge.munoz439@example.org,685 47 59 88,true,false,2026-11-20,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,72.44,completed,attended
+TK-000886,Jorge,Muñoz,Madrid,jorge.munoz439@example.org,+34685475988,true,false,2026-03-03,Madrid Tigers vs Vigo Herons,2026-03-08,single,65.44,completed,attended
+TK-000887,Hugo,Gutiérrez,Madrid,hugo.gutierrez440@example.com,,true,false,2025-09-14,Madrid Tigers vs Málaga Sharks,2025-09-21,season,19,completed,attended
+TK-000888,Hugo,Gutiérrez,Madrid,hugo.gutierrez440@example.com,620 75 96 60,true,,2025-10-21,Madrid Tigers vs Granada Foxes,2025-11-02,single,24.24,completed,attended
+TK-000889,Adrián,Santos,Alcorcón,adrian.santos441@example.com,+34 671 132 827,false,false,2025-09-18,Madrid Tigers vs Málaga Sharks,2025-09-21,single,31.39,completed,attended
+TK-000890,Adrián,Santos,Alcorcón,adrian.santos441@example.com,+34 671 132 827,false,false,2026-03-03,Madrid Tigers vs Vigo Herons,2026-03-08,single,61.81,completed,attended
+TK-000891,Adrián,Santos,Alcorcón,adrian.santos441@example.com,671132827,false,false,2026-04-17,Madrid Tigers vs Murcia Hawks,2026-04-19,single,52.98,completed,attended
+TK-000892,Beatriz,Rubio,Madrid,beatriz.rubio442@example.com,0034630225252,true,,2025-09-09,Madrid Tigers vs Málaga Sharks,2025-09-21,single,60.89,completed,attended
+TK-000893,Beatriz,Rubio,Madrid,beatriz.rubio442@example.com,630-225-252,true,true,2026-09-25,Madrid Tigers vs Granada Foxes,2026-10-04,single,47.08,completed,attended
+TK-000894,Beatriz,Rubio,Madrid,beatriz.rubio442@example.com,0034630225252,true,true,2025-05-01,Madrid Tigers vs Murcia Hawks,2025-05-04,single,32.46,completed,attended
+TK-000895,BEATRIZ,RUBIO,Madrid,beatriz.rubio442@example.com,630 22 52 52,true,true,2025-12-09,Madrid Tigers vs Cádiz Dolphins,2025-12-14,single,47.29,completed,attended
+TK-000896,Andrés,Jiménez,Madrid,ANDRES.JIMENEZ443@EXAMPLE.ORG,699368503,true,true,2026-04-30,Madrid Tigers vs Cádiz Dolphins,2026-05-03,single,41.07,completed,attended
+TK-000897,Andrés,Jiménez,Madrid,andres.jimenez443@example.org,0034699368503,true,,2026-03-06,Madrid Tigers vs Vigo Herons,2026-03-08,single,36.55,completed,attended
+TK-000898,Marcos,Cano,Madrid,marcos.cano444@example.com,,true,false,2025-10-28,Madrid Tigers vs Granada Foxes,2025-11-02,single,26.04,completed,attended
+TK-000899,Marcos,Cano,Madrid,MARCOS.CANO444@EXAMPLE.COM,681446918,true,false,2026-08-18,Madrid Tigers vs Málaga Sharks,2026-08-23,single,32.2,completed,attended
+TK-000900,Marcos,Cano,Madrid,marcos.cano444@example.com,,true,false,2026-09-23,Madrid Tigers vs Granada Foxes,2026-10-04,season,15.42,completed,attended
+TK-000901,Marcos,Cano,,marcos.cano444@example.com,0034681446918,true,false,2026-02-19,Madrid Tigers vs Zaragoza Lynx,2026-02-22,single,50.76,completed,attended
+TK-000902,Laura,Delgado,Madrid,laura.delgado445@example.org,+34625187894,false,true,2025-03-05,Madrid Tigers vs Zaragoza Lynx,2025-03-09,single,34.46,completed,attended
+TK-000903,Laura,Delgado,Madrid,laura.delgado445@example.org,625187894,false,true,2026-05-07,Madrid Tigers vs Bilbao Wolves,2026-05-17,single,49.65,completed,attended
+TK-000904,Beatriz,Cano,Alcorcón,beatriz.cano446@example.com,+34 638 224 595,true,false,2025-03-06,Madrid Tigers vs Zaragoza Lynx,2025-03-09,single,42.01,completed,attended
+TK-000905,Beatriz,Cano,,beatriz.cano446@example.com,+34 638 224 595,true,false,2025-05-05,Madrid Tigers vs Cádiz Dolphins,2025-05-18,season,18.88,completed,attended
+TK-000906,Beatriz,Cano,Alcorcón,beatriz.cano446@example.com,0034638224595,true,,2026-11-18,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,47.59,completed,attended
+TK-000907,María,Guerrero,Alcalá de Henares,maria.guerrero447@example.com,680776293,false,false,2025-12-07,Madrid Tigers vs Cádiz Dolphins,2025-12-14,single,27.17,completed,attended
+TK-000908,María,Guerrero,Alcalá de Henares,maria.guerrero447@example.com,+34 680 776 293,false,false,2025-11-25,Madrid Tigers vs Murcia Hawks,2025-11-30,single,59.1,completed,attended
+TK-000909,María,Guerrero,Alcalá de Henares,maria.guerrero447@example.com,680-776-293,false,false,2026-11-03,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,42.19,completed,attended
+TK-000910,María,Guerrero,,maria.guerrero447@example.com,680 77 62 93,false,false,2026-04-22,Madrid Tigers vs Cádiz Dolphins,2026-05-03,single,30.48,completed,attended
+TK-000911,Lucía,Morales,Alcorcón,lucia.morales448@example.net,0034686258517,false,false,2025-03-25,Madrid Tigers vs Granada Foxes,2025-04-06,single,48.89,completed,attended
+TK-000912,Lucía,Morales,Alcorcón,lucia.morales448@example.net,+34686258517,,false,2025-08-29,Madrid Tigers vs Valencia Bulls,2025-09-07,single,33.16,completed,attended
+TK-000913,Jorge,Vázquez,Madrid,jorge.vazquez449@example.net,676 00 88 02,true,false,2025-12-23,Madrid Tigers vs Bilbao Wolves,2025-12-28,single,33.71,completed,attended
+TK-000914,Jorge,Vázquez,,jorge.vazquez449@example.net,676 00 88 02,true,false,2025-01-08,Madrid Tigers vs Bilbao Wolves,2025-01-12,single,68.74,completed,attended
+TK-000915,Jorge,Vázquez,Madrid,jorge.vazquez449@example.net,676 00 88 02,true,false,2026-02-16,Madrid Tigers vs Zaragoza Lynx,2026-02-22,single,49.5,completed,attended
+TK-000916,Jorge,Vázquez,Madrid,jorge.vazquez449@example.net,0034676008802,true,false,2025-12-31,Madrid Tigers vs Sevilla Falcons,2026-01-11,single,46.4,completed,attended
+TK-000917,Carmen,Hernández,Madrid,carmen.hernandez450@example.org,667 39 17 40,true,true,2026-10-18,Madrid Tigers vs Murcia Hawks,2026-11-01,single,37.01,completed,attended
+TK-000918, Carmen ,hernández,Madrid,carmen.hernandez450@example.org,0034667391740,true,true,2026-03-18,Madrid Tigers vs Granada Foxes,2026-03-22,single,69.11,completed,attended
+TK-000919,Carmen,Hernández,Madrid,carmen.hernandez450@example.org,667391740,true,true,2025-05-05,Madrid Tigers vs Cádiz Dolphins,2025-05-18,single,66.86,completed,attended
+TK-000920,Carmen,Hernández,Madrid,,+34667391740,true,,2026-03-29,Madrid Tigers vs Gijón Bears,2026-04-05,single,51.19,completed,attended
+TK-000921,Rubén,Torres,Madrid,ruben.torres451@example.net,,true,true,2026-02-06,Madrid Tigers vs Málaga Sharks,2026-02-08,single,44.03,completed,attended
+TK-000922,Rubén,Torres,Madrid,,+34679763636,,true,2025-03-14,Madrid Tigers vs Vigo Herons,2025-03-23,single,48.67,completed,attended
+TK-000923,Rubén,Torres,Madrid,ruben.torres451@example.net,679 76 36 36,true,true,2025-11-19,Madrid Tigers vs Murcia Hawks,2025-11-30,single,22.07,completed,attended
+TK-000924,Rubén,Torres,Madrid,ruben.torres451@example.net,+34679763636,true,true,2026-05-07,Madrid Tigers vs Bilbao Wolves,2026-05-17,single,62.88,completed,attended
+TK-000925,Diego,Rubio,Barcelona,diego.rubio452@example.com,604 24 45 92,true,true,2025-12-19,Madrid Tigers vs Bilbao Wolves,2025-12-28,single,64.3,completed,attended
+TK-000926,Diego,Rubio,Barcelona,diego.rubio452@example.com,+34604244592,true,true,2026-10-02,Madrid Tigers vs Granada Foxes,2026-10-04,single,22.33,completed,attended
+TK-000927,HUGO,RAMOS,Móstoles,hugo.ramos453@example.net,646-781-300,true,true,2025-03-13,Madrid Tigers vs Vigo Herons,2025-03-23,single,25.44,completed,attended
+TK-000928,Hugo,Ramos,Móstoles,hugo.ramos453@example.net,,true,true,2026-01-03,Madrid Tigers vs Sevilla Falcons,2026-01-11,single,54.63,completed,attended
+TK-000929,Hugo,Ramos,Móstoles,hugo.ramos453@example.net,646781300,true,true,2026-09-29,Madrid Tigers vs Granada Foxes,2026-10-04,single,61.9,completed,attended
+TK-000930,Sergio,Castro,Madrid,sergio.castro454@example.org,627 15 70 54,true,,2025-09-29,Madrid Tigers vs Zaragoza Lynx,2025-10-05,single,62.49,completed,attended
+TK-000931,Sergio,Castro,Madrid, sergio.castro454@example.org ,0034627157054,true,false,2025-10-12,Madrid Tigers vs Vigo Herons,2025-10-19,single,23.41,completed,attended
+TK-000932,Sergio,Castro,Madrid,sergio.castro454@example.org,627-157-054,,false,2026-01-18,Madrid Tigers vs Valencia Bulls,2026-01-25,single,38.18,completed,attended
+TK-000933,Raúl,Ortega,Leganés,raul.ortega455@example.net,648-683-160,true,true,2025-05-01,Madrid Tigers vs Murcia Hawks,2025-05-04,single,29.43,completed,attended
+TK-000934,Raúl,Ortega,Leganés, raul.ortega455@example.net ,+34648683160,true,true,2026-04-23,Madrid Tigers vs Cádiz Dolphins,2026-05-03,single,40.98,completed,attended
+TK-000935,Raúl,Ortega,,raul.ortega455@example.net,,true,true,2025-09-30,Madrid Tigers vs Zaragoza Lynx,2025-10-05,single,62.86,completed,attended
+TK-000936, Cristina ,castro,Valencia,cristina.castro456@example.org,689-535-381,true,true,2025-05-02,Madrid Tigers vs Murcia Hawks,2025-05-04,single,59.36,completed,attended
+TK-000937,Cristina,Castro,Valencia,cristina.castro456@example.org,,true,true,2025-08-29,Madrid Tigers vs Valencia Bulls,2025-09-07,single,71.88,completed,attended
+TK-000938,Rubén,Ruiz,Valencia,ruben.ruiz457@example.net,0034644634050,true,true,2026-08-04,Madrid Tigers vs Valencia Bulls,2026-08-09,single,29.61,completed,attended
+TK-000939,RUBÉN,RUIZ,Valencia,ruben.ruiz457@example.net,644-634-050,true,true,2025-08-20,Madrid Tigers vs Sevilla Falcons,2025-08-24,single,22.6,completed,attended
+TK-000940,Rubén,Ruiz,Valencia,ruben.ruiz457@example.net,644 63 40 50,true,true,2026-01-18,Madrid Tigers vs Valencia Bulls,2026-01-25,season,18.68,completed,attended
+TK-000941,Rubén,Ruiz,Valencia,ruben.ruiz457@example.net,644634050,true,true,2025-10-06,Madrid Tigers vs Vigo Herons,2025-10-19,single,36.42,completed,attended
+TK-000942,Pablo,Prieto,Madrid,pablo.prieto458@example.com,+34 657 779 752,true,false,2026-04-11,Madrid Tigers vs Murcia Hawks,2026-04-19,season,14.97,completed,attended
+TK-000943,Pablo,Prieto,Madrid,pablo.prieto458@example.com,,true,false,2026-02-16,Madrid Tigers vs Zaragoza Lynx,2026-02-22,single,51.75,completed,attended
+TK-000944,Pablo,Prieto,Madrid,pablo.prieto458@example.com,0034657779752,true,,2025-08-07,Madrid Tigers vs Bilbao Wolves,2025-08-10,single,69.37,completed,attended
+TK-000945,Paula,Cano,,paula.cano459@example.net,,true,true,2025-02-28,Madrid Tigers vs Zaragoza Lynx,2025-03-09,single,27.07,completed,attended
+TK-000946,Paula,Cano,Madrid,paula.cano459@example.net,629-630-177,true,true,2025-08-16,Madrid Tigers vs Sevilla Falcons,2025-08-24,single,70.9,completed,attended
+TK-000947,Claudia,Álvarez,Fuenlabrada,,667 84 40 73,true,true,2025-04-17,Madrid Tigers vs Gijón Bears,2025-04-20,single,51.11,completed,attended
+TK-000948,Claudia,Álvarez,Fuenlabrada,claudia.alvarez460@example.net,667844073,true,true,2025-10-03,Madrid Tigers vs Zaragoza Lynx,2025-10-05,single,25.53,completed,attended
+TK-000949,Claudia,Álvarez,,claudia.alvarez460@example.net,667-844-073,,true,2026-05-15,Madrid Tigers vs Bilbao Wolves,2026-05-17,single,57.8,completed,attended
+TK-000950,Claudia,Álvarez,Fuenlabrada,claudia.alvarez460@example.net,667 84 40 73,true,true,2025-04-29,Madrid Tigers vs Murcia Hawks,2025-05-04,single,56.73,completed,attended
+TK-000951,Teresa,Medina,Fuenlabrada,teresa.medina461@example.net,+34643562380,false,true,2025-09-15,Madrid Tigers vs Málaga Sharks,2025-09-21,single,71.63,completed,attended
+TK-000952,Teresa,Medina,Fuenlabrada,TERESA.MEDINA461@EXAMPLE.NET,,false,true,2025-11-21,Madrid Tigers vs Murcia Hawks,2025-11-30,single,32.96,completed,attended
+TK-000953, Teresa ,medina,Fuenlabrada,teresa.medina461@example.net,643-562-380,false,true,2025-07-31,Madrid Tigers vs Bilbao Wolves,2025-08-10,single,59.92,completed,attended
+TK-000954,Pablo,Rodríguez,Madrid,pablo.rodriguez462@example.net,600920659,true,false,2025-07-31,Madrid Tigers vs Bilbao Wolves,2025-08-10,single,28.02,completed,attended
+TK-000955,Pablo,Rodríguez,Madrid,pablo.rodriguez462@example.net,+34 600 920 659,,false,2026-03-20,Madrid Tigers vs Granada Foxes,2026-03-22,single,60.68,completed,attended
+TK-000956,Claudia,Ortega,Leganés,claudia.ortega463@example.com,0034698297688,true,true,2025-08-25,Madrid Tigers vs Valencia Bulls,2025-09-07,single,32.36,completed,attended
+TK-000957,Claudia,Ortega,Leganés,CLAUDIA.ORTEGA463@EXAMPLE.COM,698297688,true,true,2025-10-03,Madrid Tigers vs Zaragoza Lynx,2025-10-05,single,37.73,completed,attended
+TK-000958,Miguel,Hernández,Valencia,miguel.hernandez464@example.com,680-871-474,true,false,2026-11-10,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,63.5,completed,attended
+TK-000959,Miguel,Hernández,Valencia,miguel.hernandez464@example.com,+34 680 871 474,true,false,2025-05-06,Madrid Tigers vs Cádiz Dolphins,2025-05-18,single,55.51,completed,attended
+TK-000960,Jorge,Serrano,Madrid,jorge.serrano465@example.org,673-574-958,true,false,2025-02-14,Madrid Tigers vs Málaga Sharks,2025-02-23,single,62.05,completed,attended
+TK-000961,Jorge,Serrano,,jorge.serrano465@example.org,673-574-958,true,false,2025-05-09,Madrid Tigers vs Cádiz Dolphins,2025-05-18,single,54.3,completed,attended
+TK-000962,Rubén,Gutiérrez,,ruben.gutierrez466@example.org,+34676674787,false,true,2025-04-12,Madrid Tigers vs Gijón Bears,2025-04-20,single,56.68,completed,attended
+TK-000963, Rubén ,gutiérrez,Getafe,ruben.gutierrez466@example.org,0034676674787,false,true,2026-03-10,Madrid Tigers vs Granada Foxes,2026-03-22,single,42.66,completed,attended
+TK-000964,Rubén,Gutiérrez,Getafe,Ruben.gutierrez466@example.org,676 67 47 87,false,true,2025-10-30,Madrid Tigers vs Granada Foxes,2025-11-02,single,30.94,completed,attended
+TK-000965,Rubén,Gutiérrez,Getafe,ruben.gutierrez466@example.org,0034676674787,false,true,2025-01-27,Madrid Tigers vs Valencia Bulls,2025-02-09,single,55.06,completed,attended
+TK-000966,Alejandro,Martínez,Barcelona,alejandro.martinez467@example.org,642 49 75 31,true,false,2026-09-12,Madrid Tigers vs Vigo Herons,2026-09-20,single,60.98,completed,attended
+TK-000967,Alejandro,Martínez,Barcelona, alejandro.martinez467@example.org ,642 49 75 31,,false,2025-08-13,Madrid Tigers vs Sevilla Falcons,2025-08-24,single,69.14,completed,attended
+TK-000968,Alejandro,Martínez,Barcelona,alejandro.martinez467@example.org,642497531,true,false,2026-11-04,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,43.54,completed,attended
+TK-000969,Alejandro,Martínez,Barcelona,alejandro.martinez467@example.org,642-497-531,true,false,2025-02-15,Madrid Tigers vs Málaga Sharks,2025-02-23,single,26.46,completed,attended
+TK-000970,Óscar,Iglesias,Madrid,oscar.iglesias468@example.com,,true,false,2025-02-02,Madrid Tigers vs Valencia Bulls,2025-02-09,single,51.63,completed,attended
+TK-000971,Óscar,Iglesias,Madrid,oscar.iglesias468@example.com,672-911-227,true,false,2026-01-04,Madrid Tigers vs Sevilla Falcons,2026-01-11,single,26.01,completed,attended
+TK-000972,Silvia,Núñez,Madrid,silvia.nunez469@example.org,0034680511516,true,false,2026-08-14,Madrid Tigers vs Málaga Sharks,2026-08-23,single,41.28,completed,attended
+TK-000973,Silvia,Núñez,Madrid,silvia.nunez469@example.org,,true,false,2025-03-23,Madrid Tigers vs Granada Foxes,2025-04-06,single,73.65,completed,attended
+TK-000974,Silvia,Núñez,Madrid,silvia.nunez469@example.org,680511516,true,false,2026-11-05,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,71.53,completed,attended
+TK-000975,MIGUEL,NAVARRO,Madrid,miguel.navarro470@example.net,+34654499244,false,false,2025-04-15,Madrid Tigers vs Gijón Bears,2025-04-20,single,42.31,completed,attended
+TK-000976,Miguel,Navarro,Madrid,miguel.navarro470@example.net,+34654499244,false,false,2026-08-12,Madrid Tigers vs Málaga Sharks,2026-08-23,single,38.33,completed,attended
+TK-000977,Miguel,Navarro,Madrid,miguel.navarro470@example.net,+34 654 499 244,,false,2026-05-18,Madrid Tigers vs Sevilla Falcons,2026-05-31,single,40.29,completed,attended
+TK-000978,Miguel,Navarro,Madrid,MIGUEL.NAVARRO470@EXAMPLE.NET,654 49 92 44,false,false,2025-03-07,Madrid Tigers vs Zaragoza Lynx,2025-03-09,single,38.95,completed,attended
+TK-000979,Claudia,Delgado,Madrid,claudia.delgado471@example.org,0034673888978,true,true,2024-09-23,Madrid Tigers vs Málaga Sharks,2024-10-06,single,56.59,completed,attended
+TK-000980,Claudia,Delgado,Madrid,claudia.delgado471@example.org,+34673888978,,true,2024-08-14,Madrid Tigers vs Bilbao Wolves,2024-08-25,single,63.19,completed,attended
+TK-000981,Claudia,Delgado,Madrid,claudia.delgado471@example.org,,true,true,2024-11-10,Madrid Tigers vs Granada Foxes,2024-11-17,season,20.42,completed,attended
+TK-000982,Silvia,Rodríguez,Alcorcón,silvia.rodriguez472@example.net,,false,true,2024-10-20,Madrid Tigers vs Vigo Herons,2024-11-03,single,46.67,completed,attended
+TK-000983,Silvia,Rodríguez,Alcorcón,silvia.rodriguez472@example.net,,false,true,2024-09-03,Madrid Tigers vs Sevilla Falcons,2024-09-08,single,56.88,completed,attended
+TK-000984,Carmen,Ortiz,Madrid,carmen.ortiz473@example.com,+34 661 043 149,true,false,2024-10-31,Madrid Tigers vs Vigo Herons,2024-11-03,single,23.88,completed,attended
+TK-000985,Carmen,Ortiz,Madrid,carmen.ortiz473@example.com,661 04 31 49,true,false,2024-11-26,Madrid Tigers vs Gijón Bears,2024-12-01,single,66.97,completed,attended
+TK-000986,Rubén,Castro,,ruben.castro474@example.org,0034699383599,true,true,2024-11-07,Madrid Tigers vs Granada Foxes,2024-11-17,single,65.17,completed,attended
+TK-000987,Pablo,Moreno,Valencia,pablo.moreno475@example.net,+34 655 609 736,true,,2024-10-30,Madrid Tigers vs Vigo Herons,2024-11-03,single,72.76,completed,attended
+TK-000988,Pablo,Moreno,Valencia,pablo.moreno475@example.net,0034655609736,true,,2024-11-09,Madrid Tigers vs Granada Foxes,2024-11-17,single,57.25,completed,attended
+TK-000989, Carlos ,martín,Madrid,carlos.martin476@example.org,624-961-287,false,true,2024-10-20,Madrid Tigers vs Vigo Herons,2024-11-03,single,28.61,completed,attended
+TK-000990,Carlos,Martín,Madrid,carlos.martin476@example.org,+34 624 961 287,false,true,2024-09-22,Madrid Tigers vs Málaga Sharks,2024-10-06,single,68.28,completed,attended
+TK-000991,María,Gutiérrez,Madrid,maria.gutierrez477@example.com,607-291-333,true,true,2024-10-16,Madrid Tigers vs Zaragoza Lynx,2024-10-20,single,35.96,completed,attended
+TK-000992,María,Gutiérrez,Madrid,Maria.gutierrez477@example.com,+34 607 291 333,true,true,2024-10-29,Madrid Tigers vs Vigo Herons,2024-11-03,single,45.22,completed,attended
+TK-000993,Marta,Lozano,Barcelona,marta.lozano478@example.net,+34 658 690 092,false,false,2024-11-01,Madrid Tigers vs Vigo Herons,2024-11-03,single,37.84,completed,attended
+TK-000994,MARTA,LOZANO,Barcelona,marta.lozano478@example.net,0034658690092,false,false,2024-11-21,Madrid Tigers vs Gijón Bears,2024-12-01,single,59.46,completed,attended
+TK-000995,Pilar,Hernández,,pilar.hernandez479@example.org,602496893,true,false,2024-11-22,Madrid Tigers vs Gijón Bears,2024-12-01,season,14.82,completed,attended
+TK-000996,Elena,Cano,Madrid,elena.cano480@example.com,601738277,false,,2024-08-25,Madrid Tigers vs Sevilla Falcons,2024-09-08,single,38.06,completed,attended
+TK-000997,Elena,Cano,Madrid,ELENA.CANO480@EXAMPLE.COM,601-738-277,false,true,2024-08-18,Madrid Tigers vs Bilbao Wolves,2024-08-25,season,21.24,completed,attended
+TK-000998,Elena,Cano,Madrid,elena.cano480@example.com,,false,true,2024-09-15,Madrid Tigers vs Valencia Bulls,2024-09-22,single,67.56,completed,attended
+TK-000999,Iván,Molina,Madrid,ivan.molina481@example.org,+34 620 683 825,true,true,2024-11-09,Madrid Tigers vs Granada Foxes,2024-11-17,single,61.34,completed,attended
+TK-001000,Cristina,Núñez,Alcalá de Henares,cristina.nunez482@example.net,+34620115711,true,true,2024-10-06,Madrid Tigers vs Zaragoza Lynx,2024-10-20,single,49.76,completed,attended
+TK-001001,CRISTINA,NÚÑEZ,Alcalá de Henares, cristina.nunez482@example.net ,+34620115711,true,,2024-11-06,Madrid Tigers vs Granada Foxes,2024-11-17,single,65.53,completed,attended
+TK-001002,Cristina,Núñez,Alcalá de Henares,cristina.nunez482@example.net,+34620115711,true,true,2024-10-28,Madrid Tigers vs Vigo Herons,2024-11-03,single,44.17,completed,attended
+TK-001003,Sergio,Pérez,Alcalá de Henares,sergio.perez483@example.com,+34660881122,true,true,2024-10-03,Madrid Tigers vs Málaga Sharks,2024-10-06,season,16.66,completed,attended
+TK-001004,Sergio,Pérez,Alcalá de Henares,sergio.perez483@example.com,660-881-122,true,true,2024-09-18,Madrid Tigers vs Valencia Bulls,2024-09-22,single,31.08,completed,attended
+TK-001005,Sergio,Pérez,Alcalá de Henares,SERGIO.PEREZ483@EXAMPLE.COM,660 88 11 22,true,true,2024-10-16,Madrid Tigers vs Zaragoza Lynx,2024-10-20,season,14.58,completed,attended
+TK-001006,Alba,Muñoz,Madrid,alba.munoz484@example.org,649 57 22 40,true,true,2024-09-22,Madrid Tigers vs Málaga Sharks,2024-10-06,single,28.65,completed,attended
+TK-001007,Daniel,Medina,Madrid,daniel.medina485@example.org,636-814-694,true,false,2024-10-26,Madrid Tigers vs Vigo Herons,2024-11-03,single,67.35,completed,attended
+TK-001008,Daniel,Medina,Madrid,daniel.medina485@example.org,636 81 46 94,true,false,2024-09-11,Madrid Tigers vs Valencia Bulls,2024-09-22,single,48.06,completed,attended
+TK-001009,Daniel,Medina,,daniel.medina485@example.org,+34636814694,true,false,2024-10-01,Madrid Tigers vs Málaga Sharks,2024-10-06,season,19.28,completed,attended
+TK-001010,Alba,Lozano,Leganés,alba.lozano486@example.com,0034617877633,true,false,2024-09-11,Madrid Tigers vs Valencia Bulls,2024-09-22,single,42.97,completed,attended
+TK-001011,Pilar,Iglesias,Móstoles,pilar.iglesias487@example.net,682 51 73 21,false,true,2024-10-26,Madrid Tigers vs Vigo Herons,2024-11-03,single,27.07,completed,attended
+TK-001012,PILAR,IGLESIAS,Móstoles,PILAR.IGLESIAS487@EXAMPLE.NET,,false,true,2024-08-11,Madrid Tigers vs Bilbao Wolves,2024-08-25,single,70.91,completed,attended
+TK-001013,Álvaro,Álvarez,Madrid,alvaro.alvarez488@example.com,+34 694 806 042,true,true,2024-09-16,Madrid Tigers vs Valencia Bulls,2024-09-22,single,71.71,completed,attended
+TK-001014,Álvaro,Álvarez,Madrid,alvaro.alvarez488@example.com,694-806-042,true,true,2024-09-28,Madrid Tigers vs Málaga Sharks,2024-10-06,single,68.95,completed,attended
+TK-001015,Teresa,Medina,Madrid,teresa.medina489@example.net,,false,false,2024-09-11,Madrid Tigers vs Valencia Bulls,2024-09-22,season,21.84,completed,attended
+TK-001016,Teresa,Medina,Madrid,teresa.medina489@example.net,665-986-779,false,false,2024-10-10,Madrid Tigers vs Zaragoza Lynx,2024-10-20,single,52.17,completed,attended
+TK-001017,Teresa,Medina,Madrid,teresa.medina489@example.net,+34 665 986 779,false,false,2024-08-28,Madrid Tigers vs Sevilla Falcons,2024-09-08,single,46.35,completed,attended
+TK-001018,Alejandro,Molina,Madrid,alejandro.molina490@example.org,+34676090746,false,true,2024-10-17,Madrid Tigers vs Zaragoza Lynx,2024-10-20,single,35.75,completed,attended
+TK-001019,Pablo,Medina,Leganés,pablo.medina491@example.org,+34 611 674 001,false,true,2024-11-01,Madrid Tigers vs Vigo Herons,2024-11-03,single,48.67,completed,attended
+TK-001020,Carmen,Cortés,Getafe,carmen.cortes492@example.org,,false,true,2024-08-13,Madrid Tigers vs Bilbao Wolves,2024-08-25,single,63.91,completed,attended
+TK-001021,Carmen,Cortés,Getafe,carmen.cortes492@example.org,+34683620752,false,true,2024-11-04,Madrid Tigers vs Granada Foxes,2024-11-17,single,45.59,completed,attended
+TK-001022,Marta,Díaz,,marta.diaz493@example.com,0034605983262,false,false,2024-08-28,Madrid Tigers vs Sevilla Falcons,2024-09-08,single,27.62,completed,attended
+TK-001023,Lucía,Sánchez,Madrid,lucia.sanchez494@example.net,687 43 64 90,true,true,2024-09-27,Madrid Tigers vs Málaga Sharks,2024-10-06,single,71.5,completed,attended
+TK-001024,Adrián,Gil,Madrid,adrian.gil495@example.org,646-549-330,true,false,2024-08-25,Madrid Tigers vs Sevilla Falcons,2024-09-08,single,22.05,completed,attended
+TK-001025,Adrián,Gil,Madrid,adrian.gil495@example.org,646-549-330,true,false,2024-11-14,Madrid Tigers vs Granada Foxes,2024-11-17,season,16.73,completed,attended
+TK-001026,Adrián,Gil,Madrid,adrian.gil495@example.org,646 54 93 30,true,false,2024-09-29,Madrid Tigers vs Málaga Sharks,2024-10-06,single,29.6,completed,attended
+TK-001027,Sergio,Romero,Barcelona,Sergio.romero496@example.com,+34617541597,,true,2024-08-25,Madrid Tigers vs Sevilla Falcons,2024-09-08,single,74.43,completed,attended
+TK-001028,Sergio,Romero,,sergio.romero496@example.com,+34 617 541 597,true,true,2024-10-09,Madrid Tigers vs Zaragoza Lynx,2024-10-20,single,42.69,completed,attended
+TK-001029,Sergio,Romero,,sergio.romero496@example.com,+34617541597,true,true,2024-09-30,Madrid Tigers vs Málaga Sharks,2024-10-06,single,53,completed,attended
+TK-001030,Rubén,Muñoz,Madrid,ruben.munoz497@example.org,+34 606 948 414,true,false,2024-11-05,Madrid Tigers vs Granada Foxes,2024-11-17,season,20.86,completed,attended
+TK-001031,Rubén,Muñoz,Madrid,Ruben.munoz497@example.org,+34 606 948 414,true,false,2024-10-18,Madrid Tigers vs Zaragoza Lynx,2024-10-20,single,30.6,completed,attended
+TK-001032,Lucia,Martin,,lucia.martin498@example.org,+34692312626,false,false,2024-09-28,Madrid Tigers vs Málaga Sharks,2024-10-06,season,14.89,completed,attended
+TK-001033,Lucía,Martín,Madrid,lucia.martin498@example.org,692312626,,false,2024-09-15,Madrid Tigers vs Valencia Bulls,2024-09-22,season,19.9,completed,attended
+TK-001034,Rubén,Sanz,Madrid,ruben.sanz499@example.org,+34604314352,true,false,2024-11-21,Madrid Tigers vs Gijón Bears,2024-12-01,single,23.16,completed,attended
+TK-001035,Rubén,Sanz,Madrid,ruben.sanz499@example.org,0034604314352,true,false,2024-09-04,Madrid Tigers vs Sevilla Falcons,2024-09-08,single,49.95,completed,attended
+TK-001036,Iván,Iglesias,Madrid,ivan.iglesias500@example.com,+34 600 626 162,true,false,2024-10-22,Madrid Tigers vs Vigo Herons,2024-11-03,single,26.58,completed,attended
+TK-001037,Iván,Iglesias,Madrid,Ivan.iglesias500@example.com,600 62 61 62,true,false,2024-09-08,Madrid Tigers vs Valencia Bulls,2024-09-22,single,50.85,completed,attended
+TK-001038,Andrés,López,Valencia,andres.lopez501@example.net,680073818,true,true,2026-02-05,Madrid Tigers vs Málaga Sharks,2026-02-08,single,72.7,completed,attended
+TK-001039,Andrés,López,Valencia,andres.lopez501@example.net,680-073-818,true,true,2026-03-04,Madrid Tigers vs Vigo Herons,2026-03-08,single,63.77,completed,attended
+TK-001040,Andrés,López,Valencia,andres.lopez501@example.net,0034680073818,true,true,2026-10-27,Madrid Tigers vs Murcia Hawks,2026-11-01,single,29.04,completed,attended
+TK-001041,Cristina,Martín,,Cristina.martin502@example.org,0034697223123,true,true,2025-12-09,Madrid Tigers vs Cádiz Dolphins,2025-12-14,single,47.25,completed,attended
+TK-001042,Cristina,Martín,Madrid,cristina.martin502@example.org,697223123,true,true,2026-02-19,Madrid Tigers vs Zaragoza Lynx,2026-02-22,single,34.87,completed,attended
+TK-001043,Cristina,Martín,Madrid,cristina.martin502@example.org,+34 697 223 123,true,true,2026-01-26,Madrid Tigers vs Málaga Sharks,2026-02-08,single,35.81,completed,attended
+TK-001044,Laura,Ramos,Madrid,laura.ramos503@example.org,645 33 23 43,true,false,2026-01-27,Madrid Tigers vs Málaga Sharks,2026-02-08,season,20.68,completed,attended
+TK-001045,Rocío,Suárez,,rocio.suarez504@example.org,+34697103921,false,false,2026-03-29,Madrid Tigers vs Gijón Bears,2026-04-05,single,33.97,completed,attended
+TK-001046,Adrián,Guerrero,Madrid,adrian.guerrero505@example.net,,true,true,2026-02-25,Madrid Tigers vs Vigo Herons,2026-03-08,single,49.45,completed,attended
+TK-001047,Adrián,Guerrero,Madrid,adrian.guerrero505@example.net,+34 695 983 860,true,true,2026-02-17,Madrid Tigers vs Zaragoza Lynx,2026-02-22,single,47.94,completed,attended
+TK-001048,DAVID,JIMÉNEZ,Getafe,david.jimenez506@example.org,+34663225719,false,false,2026-11-02,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,44.53,completed,attended
+TK-001049,Andrés,Rubio,Madrid,andres.rubio507@example.org,619646552,true,false,2026-09-15,Madrid Tigers vs Vigo Herons,2026-09-20,single,41.59,completed,attended
+TK-001050, Andrés ,rubio,Madrid,andres.rubio507@example.org,+34619646552,true,false,2026-10-15,Madrid Tigers vs Gijón Bears,2026-10-18,single,28.68,completed,attended
+TK-001051,Andrés,Rubio,Madrid,andres.rubio507@example.org,0034619646552,true,false,2026-04-26,Madrid Tigers vs Cádiz Dolphins,2026-05-03,single,72.51,completed,attended
+TK-001052,Carlos,Molina,Móstoles,carlos.molina508@example.org,608 66 11 20,true,true,2026-05-19,Madrid Tigers vs Sevilla Falcons,2026-05-31,single,56.88,completed,attended
+TK-001053,Carlos,Molina,Móstoles,carlos.molina508@example.org,608661120,true,true,2026-04-02,Madrid Tigers vs Gijón Bears,2026-04-05,single,46.28,completed,attended
+TK-001054,Carlos,Molina,Móstoles,carlos.molina508@example.org,+34608661120,true,true,2026-01-29,Madrid Tigers vs Málaga Sharks,2026-02-08,single,53.16,completed,attended
+TK-001055,Cristina,Sánchez,Leganés,cristina.sanchez509@example.com,0034677976678,true,false,2026-11-10,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,46.26,completed,attended
+TK-001056,Cristina,Sánchez,Leganés,cristina.sanchez509@example.com,677-976-678,true,false,2026-03-05,Madrid Tigers vs Vigo Herons,2026-03-08,single,53.29,completed,attended
+TK-001057,Pablo,Castro,Madrid,pablo.castro510@example.org,651 41 91 56,false,false,2026-03-30,Madrid Tigers vs Gijón Bears,2026-04-05,single,31.21,completed,attended
+TK-001058,Pablo,Castro,Madrid,pablo.castro510@example.org,651 41 91 56,false,false,2026-05-26,Madrid Tigers vs Sevilla Falcons,2026-05-31,single,61.71,completed,attended
+TK-001059,Pablo,Castro,Madrid,pablo.castro510@example.org,651419156,false,false,2026-02-01,Madrid Tigers vs Málaga Sharks,2026-02-08,single,43.25,completed,attended
+TK-001060,Daniel,Garrido,Madrid,daniel.garrido511@example.net,601-643-038,true,false,2026-11-06,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,58.05,completed,attended
+TK-001061,Carmen,Lozano,Madrid,carmen.lozano512@example.net,608-360-081,true,true,2026-09-22,Madrid Tigers vs Granada Foxes,2026-10-04,single,64,completed,attended
+TK-001062,Raquel,Morales,Madrid,raquel.morales513@example.org,+34618858556,true,true,2026-04-20,Madrid Tigers vs Cádiz Dolphins,2026-05-03,season,17.12,completed,attended
+TK-001063,Raquel,Morales,Madrid,raquel.morales513@example.org,618 85 85 56,true,true,2026-08-23,Madrid Tigers vs Zaragoza Lynx,2026-09-06,season,21.68,completed,attended
+TK-001064,Raquel,Morales,Madrid,raquel.morales513@example.org,618-858-556,true,true,2026-05-10,Madrid Tigers vs Bilbao Wolves,2026-05-17,single,51.21,completed,attended
+TK-001065,Laura,Díaz,Madrid,Laura.diaz514@example.com,0034682239459,true,false,2025-12-12,Madrid Tigers vs Cádiz Dolphins,2025-12-14,season,21.84,completed,attended
+TK-001066,Laura,Díaz,Madrid,LAURA.DIAZ514@EXAMPLE.COM,682 23 94 59,true,false,2026-10-12,Madrid Tigers vs Gijón Bears,2026-10-18,single,47.54,completed,attended
+TK-001067,María,Molina,,,0034666518274,true,false,2026-01-23,Madrid Tigers vs Valencia Bulls,2026-01-25,single,53.06,completed,attended
+TK-001068,Elena,Núñez,,elena.nunez516@example.org,634 87 01 79,true,false,2026-09-21,Madrid Tigers vs Granada Foxes,2026-10-04,single,45.77,completed,attended
+TK-001069,Elena,Núñez,Alcorcón,elena.nunez516@example.org,634-870-179,true,false,2026-01-05,Madrid Tigers vs Sevilla Falcons,2026-01-11,season,18.05,completed,attended
+TK-001070,Elena,Núñez,Alcorcón, elena.nunez516@example.org ,+34 634 870 179,true,false,2026-02-15,Madrid Tigers vs Zaragoza Lynx,2026-02-22,single,72.14,completed,attended
+TK-001071,Teresa,Garrido,Alcalá de Henares,TERESA.GARRIDO517@EXAMPLE.COM,655 97 57 89,true,false,2026-02-03,Madrid Tigers vs Málaga Sharks,2026-02-08,single,37.08,completed,attended
+TK-001072,SARA,FERNÁNDEZ,Alcorcón,sara.fernandez518@example.com,666-380-341,true,false,2026-01-28,Madrid Tigers vs Málaga Sharks,2026-02-08,season,21.46,completed,attended
+TK-001073,Sara,Fernández,Alcorcón,sara.fernandez518@example.com,+34666380341,true,false,2026-09-22,Madrid Tigers vs Granada Foxes,2026-10-04,single,22.67,completed,attended
+TK-001074,Oscar,Ruiz,Madrid,oscar.ruiz519@example.org,658189955,true,false,2026-05-05,Madrid Tigers vs Bilbao Wolves,2026-05-17,single,38.66,completed,attended
+TK-001075,Miguel,Jiménez,Madrid,miguel.jimenez520@example.com,613002015,false,false,2026-10-06,Madrid Tigers vs Gijón Bears,2026-10-18,single,68.81,completed,attended
+TK-001076,Miguel,Jiménez,Madrid,miguel.jimenez520@example.com,613 00 20 15,false,false,2026-01-01,Madrid Tigers vs Sevilla Falcons,2026-01-11,single,30.14,completed,attended
+TK-001077,Paula,Cortés,Alcalá de Henares,PAULA.CORTES521@EXAMPLE.NET,659230330,true,,2026-03-02,Madrid Tigers vs Vigo Herons,2026-03-08,single,63.35,completed,attended
+TK-001078,Paula,Cortés,,PAULA.CORTES521@EXAMPLE.NET,,true,true,2026-10-05,Madrid Tigers vs Gijón Bears,2026-10-18,single,70.93,completed,attended
+TK-001079,Hugo,Ramírez,Barcelona, hugo.ramirez522@example.com ,603202683,true,true,2026-05-12,Madrid Tigers vs Bilbao Wolves,2026-05-17,single,49.87,completed,attended
+TK-001080,Hugo,Ramírez,Barcelona,HUGO.RAMIREZ522@EXAMPLE.COM,603-202-683,true,true,2026-05-22,Madrid Tigers vs Sevilla Falcons,2026-05-31,single,30.24,completed,attended
+TK-001081,David,González,Madrid,david.gonzalez523@example.net,+34661989488,true,true,2026-11-26,Madrid Tigers vs Bilbao Wolves,2026-11-29,single,60.14,completed,attended
+TK-001082,David,González,Madrid,David.gonzalez523@example.net,0034661989488,true,true,2026-04-11,Madrid Tigers vs Murcia Hawks,2026-04-19,single,67.09,completed,attended
+TK-001083,Sergio,Ortiz,Madrid,sergio.ortiz524@example.org,621749582,true,true,2025-12-30,Madrid Tigers vs Sevilla Falcons,2026-01-11,single,52.4,completed,attended
+TK-001084,Sergio,Ortiz,Madrid,sergio.ortiz524@example.org,,true,true,2026-11-05,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,65.95,completed,attended
+TK-001085,Rubén,Molina,Barcelona, ruben.molina525@example.net ,0034674623652,true,false,2026-04-25,Madrid Tigers vs Cádiz Dolphins,2026-05-03,single,71.59,completed,attended
+TK-001086,Rubén,Molina,Barcelona,ruben.molina525@example.net,674623652,,false,2026-08-16,Madrid Tigers vs Málaga Sharks,2026-08-23,single,71.14,completed,attended
+TK-001087,Paula,Romero,Madrid,paula.romero526@example.org,634-234-624,true,false,2026-04-07,Madrid Tigers vs Murcia Hawks,2026-04-19,single,37.97,completed,attended
+TK-001088,Paula,Romero,Madrid,paula.romero526@example.org,634234624,true,false,2026-02-04,Madrid Tigers vs Málaga Sharks,2026-02-08,single,26,completed,attended
+TK-001089,Claudia,Alonso,Leganés,claudia.alonso527@example.org,663-788-613,true,false,2026-02-20,Madrid Tigers vs Zaragoza Lynx,2026-02-22,season,19.2,completed,attended
+TK-001090,Claudia,Alonso,Leganés,claudia.alonso527@example.org,,true,false,2026-08-23,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,73.18,completed,attended
+TK-001091,Rubén,Rubio,Madrid,ruben.rubio528@example.net,612-735-538,true,false,2026-05-25,Madrid Tigers vs Sevilla Falcons,2026-05-31,single,33.07,completed,attended
+TK-001092,Rubén,Rubio,Madrid,ruben.rubio528@example.net,612 73 55 38,true,,2026-09-01,Madrid Tigers vs Zaragoza Lynx,2026-09-06,single,70.34,completed,attended
+TK-001093,SERGIO,NÚÑEZ,Madrid, sergio.nunez529@example.com ,684439030,true,,2026-03-22,Madrid Tigers vs Gijón Bears,2026-04-05,single,38.84,completed,attended
+TK-001094,Sergio,Núñez,,sergio.nunez529@example.com,0034684439030,true,true,2026-10-04,Madrid Tigers vs Gijón Bears,2026-10-18,single,62.72,completed,attended
+TK-001095,Pablo,Jiménez,Madrid,pablo.jimenez530@example.org,647 40 44 86,false,false,2026-02-24,Madrid Tigers vs Vigo Herons,2026-03-08,single,50.74,completed,attended
+TK-001096,Pablo,Jiménez,Madrid,pablo.jimenez530@example.org,0034647404486,false,false,2026-04-03,Madrid Tigers vs Gijón Bears,2026-04-05,single,22.28,completed,attended
+TK-001097,Carlos,Rubio,Fuenlabrada,CARLOS.RUBIO531@EXAMPLE.ORG,645 61 82 66,false,false,2026-07-30,Madrid Tigers vs Valencia Bulls,2026-08-09,season,17.26,completed,attended
+TK-001098,Carlos,Rubio,Fuenlabrada,carlos.rubio531@example.org,+34645618266,false,false,2026-03-04,Madrid Tigers vs Vigo Herons,2026-03-08,season,16.06,completed,attended
+TK-001099,Javier,Gutiérrez,Leganés,javier.gutierrez532@example.com,675 19 68 42,,true,2026-07-31,Madrid Tigers vs Valencia Bulls,2026-08-09,single,54.63,completed,attended
+TK-001100,Javier,Gutiérrez,Leganés,javier.gutierrez532@example.com,+34 675 196 842,true,true,2026-10-30,Madrid Tigers vs Murcia Hawks,2026-11-01,single,28.37,completed,attended
+TK-001101,Víctor,Suárez,Alcalá de Henares,victor.suarez533@example.com,0034697681919,true,false,2026-08-01,Madrid Tigers vs Valencia Bulls,2026-08-09,season,16.03,completed,attended
+TK-001102,Diego,Sánchez,Madrid,diego.sanchez534@example.net,0034647535407,true,false,2026-09-30,Madrid Tigers vs Granada Foxes,2026-10-04,single,28.14,completed,attended
+TK-001103,Rubén,García,,ruben.garcia535@example.com,0034608383788,true,false,2026-03-28,Madrid Tigers vs Gijón Bears,2026-04-05,single,24.68,completed,attended
+TK-001104,Óscar,Domínguez,Madrid,oscar.dominguez536@example.org,697 77 40 98,true,false,2025-12-09,Madrid Tigers vs Cádiz Dolphins,2025-12-14,single,69.1,completed,attended
+TK-001105,Ana,Pérez,Alcorcón,ana.perez537@example.com,650723015,true,true,2026-08-19,Madrid Tigers vs Málaga Sharks,2026-08-23,single,59.51,completed,attended
+TK-001106,MARCOS,MOLINA,Fuenlabrada,marcos.molina538@example.org,+34 601 259 199,true,,2026-09-14,Madrid Tigers vs Vigo Herons,2026-09-20,season,17.29,completed,attended
+TK-001107,Marcos,Molina,Fuenlabrada,marcos.molina538@example.org,601 25 91 99,,true,2026-09-30,Madrid Tigers vs Granada Foxes,2026-10-04,single,30.41,completed,attended
+TK-001108,Hugo,Domínguez,Madrid,hugo.dominguez539@example.com,697224532,true,,2026-03-17,Madrid Tigers vs Granada Foxes,2026-03-22,single,68.96,completed,attended
+TK-001109,Hugo,Domínguez,Madrid,hugo.dominguez539@example.com,697224532,true,true,2026-08-14,Madrid Tigers vs Málaga Sharks,2026-08-23,single,32.5,completed,attended
+TK-001110,Laura,Jiménez,Madrid,laura.jimenez540@example.org,645-068-433,false,false,2026-09-24,Madrid Tigers vs Granada Foxes,2026-10-04,single,54.23,completed,attended
+TK-001111,Laura,Jiménez,Madrid,laura.jimenez540@example.org,0034645068433,false,false,2025-12-10,Madrid Tigers vs Cádiz Dolphins,2025-12-14,single,40.28,completed,attended
+TK-001112,Miguel,Alonso,Leganés,miguel.alonso541@example.org,605-120-979,true,true,2026-05-19,Madrid Tigers vs Sevilla Falcons,2026-05-31,single,29.86,completed,attended
+TK-001113,Miguel,Alonso,Leganés,miguel.alonso541@example.org,+34605120979,true,true,2026-07-31,Madrid Tigers vs Valencia Bulls,2026-08-09,single,43.02,completed,attended
+TK-001114,MARÍA,RUIZ,Madrid,maria.ruiz542@example.com,0034672503277,true,true,2026-10-14,Madrid Tigers vs Gijón Bears,2026-10-18,single,42.4,completed,attended
+TK-001115,María,Ruiz,Madrid,maria.ruiz542@example.com,672 50 32 77,,,2026-02-18,Madrid Tigers vs Zaragoza Lynx,2026-02-22,single,45.92,completed,attended
+TK-001116,Carmen,Morales,Madrid,carmen.morales543@example.com,606492734,false,true,2026-10-05,Madrid Tigers vs Gijón Bears,2026-10-18,single,69.73,completed,attended
+TK-001117,Carmen,Morales,Madrid,carmen.morales543@example.com,0034606492734,false,true,2026-01-29,Madrid Tigers vs Málaga Sharks,2026-02-08,single,24.74,completed,attended
+TK-001118,Laura,Ramírez,Madrid,laura.ramirez544@example.org,644895349,true,false,2026-05-13,Madrid Tigers vs Bilbao Wolves,2026-05-17,single,25.38,completed,attended
+TK-001119,Laura,Ramírez,Madrid,laura.ramirez544@example.org,0034644895349,,false,2026-01-21,Madrid Tigers vs Valencia Bulls,2026-01-25,single,62.28,completed,attended
+TK-001120,Cristina,Alonso,Alcalá de Henares,cristina.alonso545@example.org,619 56 28 62,true,false,2026-04-24,Madrid Tigers vs Cádiz Dolphins,2026-05-03,single,63.66,completed,attended
+TK-001121,Cristina,Alonso,Alcalá de Henares,cristina.alonso545@example.org,619562862,true,false,2025-12-23,Madrid Tigers vs Bilbao Wolves,2025-12-28,single,22.6,completed,attended
+TK-001122,Paula,Gómez,Madrid,paula.gomez546@example.net,0034697227417,true,false,2025-12-01,Madrid Tigers vs Cádiz Dolphins,2025-12-14,single,27.69,completed,attended
+TK-001123,Lucía,Marín,Alcorcón,lucia.marin548@example.com,+34636439268,true,false,2026-11-13,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,26.89,completed,attended
+TK-001124,Óscar,Núñez,Getafe,oscar.nunez550@example.com,662236960,true,false,2026-09-07,Madrid Tigers vs Vigo Herons,2026-09-20,single,66.81,completed,attended
+TK-001125,Ana,González,Madrid,ana.gonzalez552@example.net,642-132-849,true,,2026-10-29,Madrid Tigers vs Murcia Hawks,2026-11-01,single,39.48,completed,attended
+TK-001126,Javier,Vázquez,Alcorcón,javier.vazquez554@example.org,680 17 90 94,true,false,2026-11-03,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,35.62,completed,attended
+TK-001127,Silvia,Ortiz,Alcalá de Henares,silvia.ortiz556@example.com,683 17 46 81,true,false,2026-02-12,Madrid Tigers vs Zaragoza Lynx,2026-02-22,single,24.06,completed,attended
+TK-001128,Irene,Santos,Madrid,irene.santos558@example.org,+34625714098,true,false,2025-12-05,Madrid Tigers vs Cádiz Dolphins,2025-12-14,single,40.09,completed,attended
+TK-001129,Irene,Santos,Madrid,irene.santos558@example.org,0034625714098,true,false,2026-04-05,Madrid Tigers vs Murcia Hawks,2026-04-19,single,40.21,completed,attended
+TK-001130,Víctor,Fernández,,victor.fernandez559@example.com,681 74 84 66,true,true,2026-07-29,Madrid Tigers vs Valencia Bulls,2026-08-09,single,23.26,completed,attended
+TK-001131,Víctor,Fernández,,victor.fernandez559@example.com,0034681748466,true,true,2026-04-06,Madrid Tigers vs Murcia Hawks,2026-04-19,single,29.02,completed,attended
+TK-001132,Elena,Medina,Getafe,elena.medina560@example.org,+34 657 166 298,true,false,2026-04-22,Madrid Tigers vs Cádiz Dolphins,2026-05-03,single,34.42,completed,attended
+TK-001133,Elena,Medina,Getafe,elena.medina560@example.org,657166298,true,false,2026-05-10,Madrid Tigers vs Bilbao Wolves,2026-05-17,single,67.7,completed,attended
+TK-001134,David,Martín,Madrid,david.martin561@example.org,640 51 08 80,true,false,2026-02-17,Madrid Tigers vs Zaragoza Lynx,2026-02-22,single,63.16,completed,attended
+TK-001135,David,Martín,Madrid,david.martin561@example.org,640 51 08 80,true,false,2026-01-31,Madrid Tigers vs Málaga Sharks,2026-02-08,single,39.61,completed,attended
+TK-001136,Beatriz,Garrido,Madrid,beatriz.garrido562@example.com,628495513,true,false,2026-09-29,Madrid Tigers vs Granada Foxes,2026-10-04,single,38.76,completed,attended
+TK-001137,Beatriz,Garrido,Madrid,beatriz.garrido562@example.com,+34 628 495 513,true,false,2026-09-11,Madrid Tigers vs Vigo Herons,2026-09-20,single,28.79,completed,attended
+TK-001138,Irene,Martín,Barcelona,irene.martin563@example.org,676-189-905,true,false,2026-01-29,Madrid Tigers vs Málaga Sharks,2026-02-08,single,48.39,completed,attended
+TK-001139,Irene,Martín,Barcelona,irene.martin563@example.org,676-189-905,true,false,2026-02-22,Madrid Tigers vs Vigo Herons,2026-03-08,single,31.43,completed,attended
+TK-001140,Sergio,Martínez,Barcelona,sergio.martinez564@example.com,+34 691 484 367,true,true,2026-04-06,Madrid Tigers vs Murcia Hawks,2026-04-19,single,58.07,completed,attended
+TK-001141,Sergio,Martínez,Barcelona,sergio.martinez564@example.com,691-484-367,true,true,2026-08-10,Madrid Tigers vs Málaga Sharks,2026-08-23,single,65.39,completed,attended
+TK-001142,Silvia,Cano,Alcalá de Henares,silvia.cano565@example.org,663 70 94 26,true,true,2026-05-26,Madrid Tigers vs Sevilla Falcons,2026-05-31,single,28.75,completed,attended
+TK-001143,Silvia,Cano,Alcalá de Henares,silvia.cano565@example.org,+34 663 709 426,true,true,2026-11-09,Madrid Tigers vs Cádiz Dolphins,2026-11-15,single,63.8,completed,attended
+TK-001144,Óscar,Suárez,Alcalá de Henares,oscar.suarez566@example.net,645 69 34 17,true,false,2026-01-16,Madrid Tigers vs Valencia Bulls,2026-01-25,single,31.37,completed,attended
+TK-001145,Óscar,Suárez,Alcalá de Henares,oscar.suarez566@example.net,+34645693417,true,false,2026-07-28,Madrid Tigers vs Valencia Bulls,2026-08-09,single,39.94,completed,attended
+TK-001146,Daniel,Vázquez,Alcalá de Henares,daniel.vazquez567@example.com,+34683235891,true,true,2026-01-19,Madrid Tigers vs Valencia Bulls,2026-01-25,single,30.26,completed,attended
+TK-001147,Daniel,Vázquez,Alcalá de Henares,daniel.vazquez567@example.com,683-235-891,true,true,2026-02-02,Madrid Tigers vs Málaga Sharks,2026-02-08,season,21.52,completed,attended
+TK-001148,Hugo,Rodríguez,Alcalá de Henares,hugo.rodriguez568@example.org,+34647475291,true,true,2025-12-03,Madrid Tigers vs Cádiz Dolphins,2025-12-14,single,51.46,completed,attended
+TK-001149,Hugo,Rodríguez,Alcalá de Henares,hugo.rodriguez568@example.org,+34 647 475 291,true,,2026-09-09,Madrid Tigers vs Vigo Herons,2026-09-20,single,27.44,completed,attended
+TK-001150,David,Moreno,,david.moreno569@example.net,699-336-037,true,true,2026-01-13,Madrid Tigers vs Valencia Bulls,2026-01-25,single,56.26,completed,attended
+TK-001151,David,Moreno,Fuenlabrada,david.moreno569@example.net,699-336-037,true,,2026-01-30,Madrid Tigers vs Málaga Sharks,2026-02-08,single,50.8,completed,attended
+TK-001152,Alba,Morales,Valencia,alba.morales570@example.com,622495846,true,false,2026-02-26,Madrid Tigers vs Vigo Herons,2026-03-08,single,57.11,completed,attended
+TK-001153,Alba,Morales,Valencia,alba.morales570@example.com,622-495-846,true,false,2026-02-18,Madrid Tigers vs Zaragoza Lynx,2026-02-22,single,42.55,completed,attended
+TK-001154,Rubén,Martínez,,ruben.martinez571@example.net,+34682195433,true,,2026-05-29,Madrid Tigers vs Sevilla Falcons,2026-05-31,single,39.44,completed,attended
+TK-001155,Rubén,Martínez,Madrid,ruben.martinez571@example.net,+34682195433,true,true,2026-10-07,Madrid Tigers vs Gijón Bears,2026-10-18,single,65.75,completed,attended
+TK-001156,Beatriz,Domínguez,Madrid,beatriz.dominguez572@example.net,647-202-878,true,false,2025-12-19,Madrid Tigers vs Bilbao Wolves,2025-12-28,single,47.87,completed,attended
+TK-001157,Beatriz,Domínguez,Madrid,beatriz.dominguez572@example.net,0034647202878,true,false,2026-05-07,Madrid Tigers vs Bilbao Wolves,2026-05-17,single,54.79,completed,attended

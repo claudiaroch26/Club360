@@ -1,0 +1,352 @@
+transaction_id,first_name,last_name,city,email,phone,email_consent,sms_consent,purchase_date,product,amount,channel,status
+TX-000001,Teresa,Gutiérrez,,teresa.gutierrez1@example.net,,true,true,13/09/2025,Cap,22,online,completed
+TX-000002,Ana,Ramírez,Móstoles,ana.ramirez3@example.org,617-547-248,true,,20/09/2025,Kids shirt,49,online,completed
+TX-000003,Sara,Vázquez,Móstoles, sara.vazquez8@example.org ,,true,false,13/03/2025,Backpack,35,online,completed
+TX-000004,Paula,Martínez,,paula.martinez11@example.net,,true,true,05/11/2025,Cap,22,online,completed
+TX-000005,Daniel,Hernández,Barcelona,daniel.hernandez16@example.org,,true,true,23/02/2025,Mug,9,online,completed
+TX-000006,Ana,Pérez,Alcalá de Henares,ana.perez17@example.org,,,false,09/08/2025,Home shirt 26/27,89,online,completed
+TX-000007,Paula,Ortiz,Madrid,paula.ortiz20@example.org,+34 613 885 252,true,true,16/01/2025,Home shirt 26/27,89,online,completed
+TX-000008,Carlos,García,Madrid,carlos.garcia22@example.org,,false,false,03/08/2025,Backpack,35,online,completed
+TX-000009,Marcos,Ruiz,,marcos.ruiz26@example.org,,true,false,23/01/2025,Scarf,18,online,completed
+TX-000010,Hugo,Navarro,Getafe,Hugo.navarro28@example.org,,true,true,29/10/2025,Kids shirt,49,online,completed
+TX-000011,Teresa,Blanco,Madrid,teresa.blanco29@example.com,,false,false,25/01/2025,Cap,22,online,completed
+TX-000012,Daniel,Suárez,Fuenlabrada,daniel.suarez32@example.com,,true,false,28/02/2025,Training jacket,65,online,completed
+TX-000013,Víctor,Sanz,,Victor.sanz36@example.com,644038776,true,true,17/06/2025,Away shirt 26/27,85,online,completed
+TX-000014,Óscar,Castro,Alcalá de Henares,oscar.castro42@example.com,613-509-652,,,10/08/2025,Keyring,6,online,completed
+TX-000015,Hugo,Gil,Madrid,HUGO.GIL44@EXAMPLE.ORG,,true,,26/05/2025,Home shirt 26/27,89,online,completed
+TX-000016,Andrés,Martínez,,andres.martinez45@example.net,653-959-036,true,,12/09/2025,Mug,9,online,completed
+TX-000017,Adrián,Molina,,,,,,13/04/2026,Mug,9,store,completed
+TX-000018,Raquel,Molina,,,,,,27/09/2026,Away shirt 26/27,85,store,completed
+TX-000019,Raquel,Vázquez,,,,,,23/09/2026,Kids shirt,49,store,completed
+TX-000020,Rocío,Iglesias,,rocio.iglesias49@example.net,664892505,false,true,23/01/2026,Home shirt 26/27,89,online,completed
+TX-000021,María,Iglesias,Madrid,maria.iglesias50@example.org,+34 695 872 788,false,true,01/10/2026,Kids shirt,49,online,completed
+TX-000022,Alvaro,Suarez,Alcalá de Henares, alvaro.suarez51@example.com ,,true,false,09/08/2026,Backpack,35,online,completed
+TX-000023,Raúl,Ortiz,,,,,,25/11/2026,Kids shirt,49,store,completed
+TX-000024,Raúl,Ortiz,,raul.ortiz52@example.org,686 54 83 58,true,true,12/09/2026,Scarf,18,online,completed
+TX-000025,Beatriz,Vázquez,,,,,,22/06/2026,Mug,9,store,completed
+TX-000026,Beatriz,Vázquez,Leganés,,686-466-534,false,,09/08/2026,Home shirt 26/27,89,online,completed
+TX-000027,Beatriz,Sanz,,beatriz.sanz54@example.net,,true,true,08/09/2026,Training jacket,65,online,completed
+TX-000028,Javier,Gómez,Madrid,javier.gomez55@example.net,,true,true,25/01/2026,Scarf,18,online,completed
+TX-000029,Javier,Gómez,,JAVIER.GOMEZ55@EXAMPLE.NET,653989997,,true,02/07/2026,Keyring,6,online,completed
+TX-000030,Noelia,Rubio,,,,,,07/10/2026,Training jacket,65,store,completed
+TX-000031,Noelia,Rubio,,,,,,22/12/2025,Away shirt 26/27,85,store,completed
+TX-000032,Víctor,Morales,,,,,,26/08/2026,Scarf,18,store,completed
+TX-000033,Noelia,López,,,,,,12/12/2025,Home shirt 26/27,89,store,completed
+TX-000034,Noelia,López,,,,,,16/08/2026,Mug,9,store,completed
+TX-000035,Silvia,Muñoz,Getafe,silvia.munoz59@example.com,,true,true,02/07/2026,Keyring,6,online,completed
+TX-000036,Silvia,Muñoz,Getafe,silvia.munoz59@example.com,696 42 89 14,true,true,02/09/2026,Keyring,6,online,completed
+TX-000037,Claudia,Torres,Madrid,claudia.torres60@example.org,0034681204555,,false,25/09/2026,Scarf,18,online,completed
+TX-000038,Pablo,Navarro,Alcalá de Henares,pablo.navarro61@example.com,630-035-063,true,true,15/07/2026,Cap,22,online,completed
+TX-000039,Pablo,Navarro,,pablo.navarro61@example.com,,true,,14/01/2026,Kids shirt,49,online,completed
+TX-000040,Cristina,Hernández,Madrid,cristina.hernandez62@example.com,,true,true,14/03/2026,Kids shirt,49,online,completed
+TX-000041,Rocío,Pérez,,ROCIO.PEREZ63@EXAMPLE.COM,,true,true,12/05/2026,Away shirt 26/27,85,online,completed
+TX-000042,Noelia,Santos,,,,,,20/09/2026,Backpack,35,store,completed
+TX-000043, Noelia ,santos,Madrid,NOELIA.SANTOS64@EXAMPLE.COM,,true,true,19/10/2026,Keyring,6,online,completed
+TX-000044, Beatriz ,torres,Alcorcón,beatriz.torres65@example.com,,true,true,25/01/2026,Training jacket,65,online,completed
+TX-000045,Beatriz,Torres,,,,,,08/11/2026,Training jacket,65,store,completed
+TX-000046,BEATRIZ,TORRES,,beatriz.torres65@example.com,,true,true,10/06/2026,Cap,22,online,completed
+TX-000047,Marta,Cano,Getafe,marta.cano66@example.org,669944903,true,false,20/02/2026,Mug,9,online,completed
+TX-000048,Marta,Cano,,,,,,10/09/2026,Backpack,35,store,completed
+TX-000049,Claudia,Martínez,,,,,,18/09/2026,Training jacket,65,store,completed
+TX-000050,Claudia,Martínez,Madrid,claudia.martinez67@example.net,646-140-857,true,,17/11/2026,Scarf,18,online,completed
+TX-000051,Sara,Molina,,,,,,23/07/2026,Keyring,6,store,completed
+TX-000052,LAURA,GARRIDO,Getafe,laura.garrido69@example.net,698727783,true,false,22/03/2026,Kids shirt,49,online,completed
+TX-000053,Adrián,Guerrero,Getafe,adrian.guerrero70@example.org,,,false,25/01/2026,Scarf,18,online,completed
+TX-000054,Alba,Ramos,Madrid,alba.ramos71@example.net,,false,true,14/06/2026,Scarf,18,online,completed
+TX-000055,Alba,Ramos,,alba.ramos71@example.net,+34663272374,false,true,12/06/2026,Scarf,18,online,completed
+TX-000056,Alba,Ramos,,alba.ramos71@example.net,,false,,09/11/2026,Away shirt 26/27,85,online,completed
+TX-000057,Alejandro,Alonso,,alejandro.alonso72@example.com,+34694945923,true,true,14/03/2026,Away shirt 26/27,85,online,completed
+TX-000058,Alejandro,Alonso,,alejandro.alonso72@example.com,+34 694 945 923,true,true,09/08/2026,Cap,22,online,completed
+TX-000059,Cristina,Vázquez,,,,,,20/07/2026,Kids shirt,49,store,completed
+TX-000060,Cristina,Vázquez,,cristina.vazquez73@example.org,676 58 59 39,true,false,26/06/2026,Training jacket,65,online,completed
+TX-000061,SILVIA,ORTEGA,Madrid,silvia.ortega74@example.org,,false,true,31/03/2026,Training jacket,65,online,completed
+TX-000062,Álvaro,González,,Alvaro.gonzalez75@example.org,,false,true,17/04/2026,Kids shirt,49,online,completed
+TX-000063,Alvaro,Gonzalez,,alvaro.gonzalez75@example.org,,false,true,11/05/2026,Cap,22,online,completed
+TX-000064,Carlos,Rodríguez,,,,,,28/01/2026,Keyring,6,store,completed
+TX-000065,IRENE,MOLINA,Madrid,irene.molina77@example.org,,true,true,30/07/2026,Keyring,6,online,completed
+TX-000066,Jorge,Hernández,,,,,,08/03/2026,Home shirt 26/27,89,store,completed
+TX-000067,Raúl,Vázquez,,raul.vazquez79@example.net,,true,false,26/01/2026,Mug,9,online,completed
+TX-000068,Raúl,Vázquez,Madrid,raul.vazquez79@example.net,,true,false,28/05/2026,Training jacket,65,online,completed
+TX-000069,Raúl,Vázquez,Madrid,raul.vazquez79@example.net,,true,false,09/08/2026,Training jacket,65,online,completed
+TX-000070,Noelia,Martínez,Madrid,noelia.martinez80@example.net,670-789-852,true,true,09/06/2026,Home shirt 26/27,89,online,completed
+TX-000071,Noelia,Martínez,,noelia.martinez80@example.net,,true,,24/08/2026,Kids shirt,49,online,completed
+TX-000072,Alba,Romero,,,,,,09/11/2026,Mug,9,store,completed
+TX-000073,Alba,Romero,,alba.romero81@example.net,,true,true,21/04/2026,Home shirt 26/27,89,online,completed
+TX-000074,Elena,Vázquez,Madrid, elena.vazquez82@example.org ,,false,false,11/08/2026,Kids shirt,49,online,completed
+TX-000075,Elena,Vázquez,,elena.vazquez82@example.org,668-593-198,,false,10/09/2026,Scarf,18,online,completed
+TX-000076,Elena,Vázquez,,Elena.vazquez82@example.org,,false,false,25/09/2026,Scarf,18,online,completed
+TX-000077,Óscar,Molina,,oscar.molina83@example.net,+34 641 989 917,true,false,20/03/2026,Kids shirt,49,online,completed
+TX-000078,Óscar,Molina,Fuenlabrada,oscar.molina83@example.net,,true,false,19/08/2026,Keyring,6,online,completed
+TX-000079,Óscar,Molina,,oscar.molina83@example.net,,true,false,29/11/2026,Backpack,35,online,completed
+TX-000080,Hugo,Gómez,,,,,,28/10/2026,Scarf,18,store,completed
+TX-000081,Raquel,Diaz,,raquel.diaz85@example.com,+34 640 392 411,false,false,13/12/2025,Scarf,18,online,completed
+TX-000082,Raquel,Díaz,Alcalá de Henares,raquel.diaz85@example.com,+34 640 392 411,false,false,26/12/2025,Cap,22,online,completed
+TX-000083, Miguel ,lozano,,,+34 665 294 055,false,true,06/05/2025,Cap,22,online,completed
+TX-000084,IVÁN,GIL,,ivan.gil107@example.org,,true,false,15/02/2025,Cap,22,online,completed
+TX-000085,David,Alonso,,david.alonso112@example.org,,true,true,04/08/2025,Kids shirt,49,online,completed
+TX-000086,Elena,Lozano,,elena.lozano116@example.net,,true,true,26/06/2025,Cap,22,online,completed
+TX-000087,Lucía,Domínguez,Madrid,lucia.dominguez117@example.com,656 52 42 69,true,false,18/01/2026,Training jacket,65,online,completed
+TX-000088,Rocío,Castro,,rocio.castro121@example.org,,true,true,13/12/2025,Away shirt 26/27,85,online,completed
+TX-000089,Óscar,Núñez,Alcorcón,oscar.nunez124@example.org,0034699113088,true,,19/11/2025,Backpack,35,online,completed
+TX-000090,Marta,Rodríguez,Leganés,marta.rodriguez127@example.com,606-472-659,true,false,20/05/2025,Kids shirt,49,online,completed
+TX-000091,Álvaro,Romero,,alvaro.romero128@example.com,,true,true,10/10/2025,Scarf,18,online,completed
+TX-000092,Elena,Marín,,elena.marin135@example.com,657 76 53 91,false,,21/05/2025,Training jacket,65,online,completed
+TX-000093,Miguel,García,,miguel.garcia138@example.com,+34672614939,true,false,17/07/2025,Mug,9,online,completed
+TX-000094,Alba,Serrano,,alba.serrano157@example.com,,true,false,19/02/2025,Kids shirt,49,online,completed
+TX-000095,Noelia,Martín,,noelia.martin172@example.com,623 36 01 67,true,true,03/09/2025,Mug,9,online,completed
+TX-000096,ÓSCAR,MOLINA,Madrid,oscar.molina175@example.org,,false,false,22/10/2025,Keyring,6,online,completed
+TX-000097,Marcos,García,,marcos.garcia176@example.org,,,true,25/11/2025,Scarf,18,online,completed
+TX-000098,Andrés,Marín,,andres.marin177@example.com,,false,true,01/02/2026,Scarf,18,online,completed
+TX-000099,Ana,Garrido,,ana.garrido178@example.com,,true,false,15/03/2026,Cap,22,online,completed
+TX-000100,Diego,Ortega,Madrid,diego.ortega181@example.com,,true,false,25/01/2026,Mug,9,online,completed
+TX-000101,Silvia,Martínez,Móstoles,silvia.martinez183@example.net,,true,true,09/11/2025,Cap,22,online,completed
+TX-000102,Raquel,Guerrero,Alcalá de Henares,raquel.guerrero184@example.org,,true,,08/12/2025,Home shirt 26/27,89,online,completed
+TX-000103,Miguel,Gil,,miguel.gil188@example.org,,true,false,31/07/2026,Mug,9,online,completed
+TX-000104,Marcos,Ramos,Móstoles,marcos.ramos191@example.org,+34643806263,true,true,09/07/2025,Home shirt 26/27,89,online,completed
+TX-000105,David,Pérez,Leganés,david.perez192@example.net,,true,true,26/11/2025,Cap,22,online,completed
+TX-000106,ADRIÁN,MEDINA,,adrian.medina193@example.net,,true,true,20/04/2026,Away shirt 26/27,85,online,completed
+TX-000107,Javier,Guerrero,,javier.guerrero196@example.org,,true,false,07/07/2025,Cap,22,online,completed
+TX-000108,Carmen,Castro,Madrid,carmen.castro201@example.com,,true,false,28/10/2025,Away shirt 26/27,85,online,completed
+TX-000109,María,Prieto,Alcalá de Henares,Maria.prieto205@example.net,,true,false,18/07/2026,Kids shirt,49,online,completed
+TX-000110,Pablo,Ruiz,Madrid,pablo.ruiz206@example.org,,false,false,21/02/2026,Cap,22,online,completed
+TX-000111,ANDRÉS,RODRÍGUEZ,Madrid,andres.rodriguez207@example.net,+34655950418,true,true,13/06/2025,Keyring,6,online,completed
+TX-000112,Víctor,Garrido,Madrid,victor.garrido210@example.org,+34 674 117 480,,true,22/06/2026,Training jacket,65,online,completed
+TX-000113,Miguel,Sanz,,miguel.sanz215@example.org,,true,false,18/08/2025,Backpack,35,online,completed
+TX-000114,Laura,Ortiz,Madrid,laura.ortiz216@example.org,696-886-768,true,false,08/02/2026,Away shirt 26/27,85,online,completed
+TX-000115, Rocío ,vázquez,Alcalá de Henares, rocio.vazquez220@example.com ,633-719-386,true,false,10/09/2025,Training jacket,65,online,completed
+TX-000116,Miguel,Blanco,Fuenlabrada,miguel.blanco222@example.org,,false,true,02/07/2026,Kids shirt,49,online,completed
+TX-000117,Alba,Molina,,ALBA.MOLINA223@EXAMPLE.COM,673-429-107,true,false,02/09/2026,Training jacket,65,online,completed
+TX-000118,Silvia,Álvarez,,ana@@example.com,,true,false,04/01/2026,Training jacket,65,online,completed
+TX-000119,Silvia,Álvarez,,maria.lopez example.com,,true,false,07/08/2026,Mug,9,online,completed
+TX-000120,Silvia,Álvarez,,carlos@example,641-034-237,true,false,05/07/2026,Backpack,35,online,completed
+TX-000121,Silvia,Álvarez,Madrid,no-email,641 03 42 37,true,false,26/09/2025,Keyring,6,online,completed
+TX-000122,Cristina,Moreno,Madrid,@example.org,,,false,13/04/2026,Cap,22,online,completed
+TX-000123,Cristina,Moreno,,pablo..@,,true,false,28/04/2026,Cap,22,online,completed
+TX-000124,Sergio,Navarro,Madrid,"lucia@example,com",+34 662 727 098,true,false,07/09/2026,Home shirt 26/27,89,online,completed
+TX-000125,Sergio,Navarro,Madrid,n/a,,true,false,07/08/2026,Keyring,6,online,completed
+TX-000126,Diego,López,,sergio.example.com,+34 639 895 128,true,false,08/01/2026,Keyring,6,online,completed
+TX-000127,Rocío,Gil,Valencia,hugo@@@,689-692-245,false,true,19/08/2026,Training jacket,65,online,completed
+TX-000128,Rocío,Gil,Valencia,rocio.gil245@example.com,,false,true,20/07/2026,Away shirt 26/27,85,online,completed
+TX-000129,Rocío,Gil,,rocio.gil245@example.com,,false,true,28/09/2025,Kids shirt,49,online,completed
+TX-000130,Rocío,Gil,Valencia,rocio.gil245@example.com,689 69 22 45,false,true,21/06/2026,Kids shirt,49,online,completed
+TX-000131,Alejandro,Suarez,,alejandro.suarez246@example.com,,true,false,24/05/2025,Kids shirt,49,online,completed
+TX-000132,Rubén,López,Madrid,ruben.lopez247@example.net,+34 617 328 971,,false,26/06/2025,Kids shirt,49,online,completed
+TX-000133,Ruben,Lopez,Madrid,ruben.lopez247@example.net,,true,false,21/09/2025,Keyring,6,online,completed
+TX-000134,Alejandro,Ortiz,Madrid,alejandro.ortiz248@example.org,+34 608 221 985,true,true,08/02/2025,Kids shirt,49,online,completed
+TX-000135,Alejandro,Ortiz,Madrid,alejandro.ortiz248@example.org,,true,true,04/07/2025,Backpack,35,online,completed
+TX-000136, Alejandro ,ortiz,Madrid,alejandro.ortiz248@example.org,0034608221985,,true,30/05/2025,Training jacket,65,online,completed
+TX-000137,Daniel,Santos,Madrid, daniel.santos249@example.org ,683 90 32 60,true,false,21/05/2026,Cap,22,online,completed
+TX-000138,Raquel,Guerrero,Leganés,raquel.guerrero250@example.org,,true,true,08/07/2026,Kids shirt,49,online,completed
+TX-000139,Raquel,Guerrero,,raquel.guerrero250@example.org,,true,true,05/02/2026,Cap,22,online,completed
+TX-000140,Raquel,Guerrero,Leganés,raquel.guerrero250@example.org,+34606025040,true,true,28/03/2025,Kids shirt,49,online,completed
+TX-000141,Raquel,Guerrero,Leganés,raquel.guerrero250@example.org,+34606025040,true,true,21/10/2024,Scarf,18,online,completed
+TX-000142,LUCÍA,CORTÉS,Getafe,lucia.cortes251@example.com,,true,true,31/10/2025,Keyring,6,online,completed
+TX-000143,Sara,Suárez,Fuenlabrada,sara.suarez252@example.org,,true,false,14/04/2026,Home shirt 26/27,89,online,completed
+TX-000144,Raquel,Delgado,Móstoles,raquel.delgado253@example.net,,true,true,03/07/2025,Cap,22,online,completed
+TX-000145,Raquel,Delgado,Móstoles,raquel.delgado253@example.net,,true,true,08/09/2025,Cap,22,online,completed
+TX-000146,Raquel,Delgado,Móstoles,raquel.delgado253@example.net,,true,true,26/11/2024,Scarf,18,online,completed
+TX-000147,Rubén,González,,ruben.gonzalez254@example.net,,true,false,15/01/2025,Mug,9,online,completed
+TX-000148,Rubén,González,Madrid,Ruben.gonzalez254@example.net,,true,false,01/04/2025,Home shirt 26/27,89,online,completed
+TX-000149,Rubén,González,Madrid,ruben.gonzalez254@example.net,,true,false,01/06/2026,Keyring,6,online,completed
+TX-000150,Daniel,Ramírez,Madrid,daniel.ramirez255@example.org,675-002-441,true,true,22/09/2025,Scarf,18,online,completed
+TX-000151, Daniel ,ramírez,Madrid,daniel.ramirez255@example.org,,true,true,27/09/2024,Kids shirt,49,online,completed
+TX-000152,Daniel,Ramírez,Madrid,,675 00 24 41,true,true,16/03/2026,Mug,9,online,completed
+TX-000153,Víctor,Alonso,Leganés,victor.alonso256@example.org,,false,true,12/07/2026,Home shirt 26/27,89,online,completed
+TX-000154,Miguel,Cano,Madrid, miguel.cano257@example.net ,,true,false,06/08/2026,Cap,22,online,completed
+TX-000155,Teresa,Serrano,Valencia,teresa.serrano258@example.net,,,false,17/09/2025,Backpack,35,online,completed
+TX-000156,Teresa,Serrano,Valencia,teresa.serrano258@example.net,0034698652587,true,false,20/11/2024,Away shirt 26/27,85,online,completed
+TX-000157,Teresa,Serrano,,teresa.serrano258@example.net,,true,false,17/09/2024,Training jacket,65,online,completed
+TX-000158,Teresa,Serrano,Valencia,teresa.serrano258@example.net,698-652-587,true,false,25/10/2025,Keyring,6,online,completed
+TX-000159,Laura,Romero,Madrid,laura.romero259@example.com,,true,true,25/06/2025,Away shirt 26/27,85,online,completed
+TX-000160,Carmen,Martínez,,carmen.martinez260@example.org,,true,true,19/08/2025,Kids shirt,49,online,completed
+TX-000161,Carmen,Martínez,Madrid,,0034694176089,true,true,20/10/2024,Keyring,6,online,completed
+TX-000162,Adrián,Pérez,,adrian.perez261@example.net,+34650704517,,true,12/04/2025,Mug,9,online,completed
+TX-000163,Andrés,Moreno,Madrid,andres.moreno262@example.net,,true,false,03/02/2025,Mug,9,online,completed
+TX-000164,Javier,Martín,Madrid,javier.martin263@example.org,682-783-372,true,true,15/08/2026,Training jacket,65,online,completed
+TX-000165,Javier,Martín,Madrid,javier.martin263@example.org,,true,,12/05/2025,Mug,9,online,completed
+TX-000166,Javier,Martín,,javier.martin263@example.org,,true,true,19/09/2026,Mug,9,online,completed
+TX-000167,Laura,Medina,,laura.medina264@example.net,0034639660516,false,true,29/08/2026,Mug,9,online,completed
+TX-000168,Laura,Medina,,laura.medina264@example.net,639-660-516,false,true,28/02/2026,Keyring,6,online,completed
+TX-000169,Laura,Medina,Barcelona,LAURA.MEDINA264@EXAMPLE.NET,,false,true,19/12/2024,Keyring,6,online,completed
+TX-000170,Raquel,González,Madrid,raquel.gonzalez265@example.net,,true,,18/10/2024,Cap,22,online,completed
+TX-000171,Raquel,González,Madrid,raquel.gonzalez265@example.net,,true,false,11/06/2025,Scarf,18,online,completed
+TX-000172,Ana,González,Leganés,ana.gonzalez266@example.com,,true,true,12/07/2025,Mug,9,online,completed
+TX-000173,Ana,González,Leganés,ana.gonzalez266@example.com,608955257,true,true,24/09/2025,Away shirt 26/27,85,online,completed
+TX-000174,Pilar,Morales,Barcelona,pilar.morales267@example.net,636636872,,true,06/05/2025,Keyring,6,online,completed
+TX-000175,Pilar,Morales,Barcelona,pilar.morales267@example.net,,true,true,11/06/2025,Backpack,35,online,completed
+TX-000176,Pilar,Morales,Barcelona,pilar.morales267@example.net,,true,true,03/08/2025,Away shirt 26/27,85,online,completed
+TX-000177,Alba,Domínguez,Alcalá de Henares,alba.dominguez268@example.org,,true,true,23/05/2026,Cap,22,online,completed
+TX-000178,Alba,Domínguez,Alcalá de Henares,alba.dominguez268@example.org,,true,true,20/11/2026,Away shirt 26/27,85,online,completed
+TX-000179,Alba,Domínguez,,alba.dominguez268@example.org,+34650889405,true,true,10/08/2025,Scarf,18,online,completed
+TX-000180,Raúl,Ramos,,raul.ramos269@example.org,654 52 16 48,true,false,09/07/2026,Keyring,6,online,completed
+TX-000181,Raúl,Ramos,,raul.ramos269@example.org,,true,false,20/06/2026,Scarf,18,online,completed
+TX-000182,Sara,Ortiz,,,0034679818769,false,,21/11/2026,Scarf,18,online,completed
+TX-000183,Javier,Ramos,,javier.ramos271@example.org,+34 692 398 684,true,true,15/03/2026,Home shirt 26/27,89,online,completed
+TX-000184,Iván,Gil,Madrid,ivan.gil272@example.net,,true,true,21/02/2026,Cap,22,online,completed
+TX-000185,Laura,Martínez,,LAURA.MARTINEZ273@EXAMPLE.COM,,true,,16/04/2025,Keyring,6,online,completed
+TX-000186,Rocío,González,Getafe,Rocio.gonzalez274@example.com,622-981-307,,true,20/12/2025,Training jacket,65,online,completed
+TX-000187,Rocio,Gonzalez,,rocio.gonzalez274@example.com,622981307,true,true,14/09/2026,Keyring,6,online,completed
+TX-000188,Rocío,González,Getafe,rocio.gonzalez274@example.com,,true,true,03/10/2026,Away shirt 26/27,85,online,completed
+TX-000189,Rocío,González,,rocio.gonzalez274@example.com,+34 622 981 307,true,true,05/07/2026,Home shirt 26/27,89,online,completed
+TX-000190, Andrés ,gonzález,Madrid,andres.gonzalez275@example.net,,true,false,09/10/2026,Mug,9,online,completed
+TX-000191,Andrés,González,,andres.gonzalez275@example.net,671 04 28 78,true,false,13/12/2025,Kids shirt,49,online,completed
+TX-000192,Andrés,González,Madrid,andres.gonzalez275@example.net,,true,false,03/08/2025,Cap,22,online,completed
+TX-000193,Andrés,González,,andres.gonzalez275@example.net,,true,false,09/03/2025,Backpack,35,online,completed
+TX-000194,Sara,Ramirez,,sara.ramirez276@example.org,,true,false,03/01/2026,Cap,22,online,completed
+TX-000195,Sara,Ramírez,,sara.ramirez276@example.org,,true,false,13/12/2024,Away shirt 26/27,85,online,completed
+TX-000196,Sara,Ramírez,Madrid,sara.ramirez276@example.org,,true,false,14/10/2025,Kids shirt,49,online,completed
+TX-000197,Sara,Ramírez,Madrid,sara.ramirez276@example.org,692326814,true,false,11/11/2025,Kids shirt,49,online,completed
+TX-000198,Irene,Ortiz,,irene.ortiz277@example.org,,true,true,14/05/2026,Training jacket,65,online,completed
+TX-000199,Irene,Ortiz,Barcelona,,636708648,true,true,05/11/2025,Cap,22,online,completed
+TX-000200,Irene,Ortiz,,Irene.ortiz277@example.org,636-708-648,true,true,18/02/2025,Backpack,35,online,completed
+TX-000201,Daniel,Martínez,Madrid,daniel.martinez278@example.net,,true,true,20/05/2026,Mug,9,online,completed
+TX-000202,Daniel,Martínez,,daniel.martinez278@example.net,,true,true,23/06/2025,Training jacket,65,online,completed
+TX-000203,Daniel,Martínez,Madrid,daniel.martinez278@example.net,,true,true,13/11/2025,Kids shirt,49,online,completed
+TX-000204,Claudia,Marín,Madrid,claudia.marin279@example.net,,true,true,15/10/2024,Away shirt 26/27,85,online,completed
+TX-000205,Claudia,Marín,,claudia.marin279@example.net,,true,true,08/08/2025,Mug,9,online,completed
+TX-000206,Claudia,Marín,,claudia.marin279@example.net,,true,true,19/04/2025,Kids shirt,49,online,completed
+TX-000207,Claudia,Marín,Madrid,claudia.marin279@example.net,,true,true,08/02/2026,Training jacket,65,online,completed
+TX-000208,Sergio,Sanz,,,+34 643 431 997,true,true,19/05/2026,Backpack,35,online,completed
+TX-000209,SERGIO,SANZ,,sergio.sanz280@example.org,,true,true,11/11/2026,Mug,9,online,completed
+TX-000210,Sergio,Sanz,,sergio.sanz280@example.org,,true,true,25/07/2026,Away shirt 26/27,85,online,completed
+TX-000211,Sergio,Sanz,,sergio.sanz280@example.org,,true,true,13/05/2025,Keyring,6,online,completed
+TX-000212,María,Delgado,,,691-622-723,,,18/07/2026,Mug,9,store,completed
+TX-000213,María,Delgado,,,691622723,,,29/08/2025,Keyring,6,store,completed
+TX-000214,María,Delgado,,,0034691622723,,,15/08/2025,Backpack,35,store,completed
+TX-000215,Hugo,Fernández,,,602 59 50 05,,,06/02/2025,Cap,22,store,completed
+TX-000216,Hugo,Fernández,,,602595005,,,24/10/2026,Scarf,18,store,completed
+TX-000217,Hugo,Fernández,,,+34602595005,,,27/10/2025,Keyring,6,store,completed
+TX-000218,Hugo,Fernández,,,602 59 50 05,,,04/10/2026,Home shirt 26/27,89,store,completed
+TX-000219,Ana,Ramos,,,698-874-444,,,25/09/2024,Mug,9,store,completed
+TX-000220,Ana,Ramos,,,+34 698 874 444,,,20/08/2026,Away shirt 26/27,85,store,completed
+TX-000221,Ana,Ramos,,,+34698874444,,,22/03/2026,Home shirt 26/27,89,store,completed
+TX-000222,Noelia,Prieto,,,0034637391632,,,23/05/2026,Away shirt 26/27,85,store,completed
+TX-000223,Noelia,Prieto,,,637391632,,,05/08/2026,Training jacket,65,store,completed
+TX-000224,Noelia,Prieto,,,+34637391632,,,27/11/2026,Scarf,18,store,completed
+TX-000225,Noelia,Prieto,,,+34 637 391 632,,,18/03/2025,Keyring,6,store,completed
+TX-000226,María,Pérez,,,632615192,,,21/02/2026,Training jacket,65,store,completed
+TX-000227,María,Pérez,,,+34632615192,,,01/08/2025,Cap,22,store,completed
+TX-000228,María,Pérez,,,0034632615192,,,19/10/2026,Away shirt 26/27,85,store,completed
+TX-000229,Elena,Ramírez,,,+34 643 676 850,,,22/06/2025,Kids shirt,49,store,completed
+TX-000230,Claudia,Navarro,,,619-058-684,,,24/08/2026,Mug,9,store,completed
+TX-000231,Marcos,Jiménez,,,+34 635 416 381,,,18/08/2026,Mug,9,store,completed
+TX-000232,Marcos,Jiménez,,,0034635416381,,,22/03/2026,Training jacket,65,store,completed
+TX-000233,Marcos,Jiménez,,,0034635416381,,,11/10/2024,Training jacket,65,store,completed
+TX-000234,CRISTINA,JIMÉNEZ,,,675 88 43 18,,,27/04/2026,Backpack,35,store,completed
+TX-000235,Rocío,Delgado,,,+34 663 421 730,,,16/01/2025,Kids shirt,49,store,completed
+TX-000236,Rocío,Delgado,,,+34 663 421 730,,,19/03/2026,Scarf,18,store,completed
+TX-000237,Cristina,Ortega,,,+34616191944,,,02/12/2026,Keyring,6,store,completed
+TX-000238,Cristina,Ortega,,,616 19 19 44,,,23/01/2025,Cap,22,store,completed
+TX-000239,Cristina,Ortega,,,+34 616 191 944,,,05/11/2025,Away shirt 26/27,85,store,completed
+TX-000240,Iván,Alonso,,,616703389,,,30/05/2025,Away shirt 26/27,85,store,completed
+TX-000241,Iván,Alonso,,,+34 616 703 389,,,03/11/2025,Training jacket,65,store,completed
+TX-000242,Iván,Alonso,,,0034616703389,,,23/11/2025,Training jacket,65,store,completed
+TX-000243,Iván,Alonso,,,0034616703389,,,08/08/2026,Kids shirt,49,store,completed
+TX-000244,Marta,Pérez,,,623 71 90 45,,,15/03/2025,Keyring,6,store,completed
+TX-000245,Marta,Pérez,,,623 71 90 45,,,16/10/2026,Home shirt 26/27,89,store,completed
+TX-000246,Jorge,Gil,,,640-720-087,,,26/06/2026,Scarf,18,store,completed
+TX-000247, Jorge ,gil,,,640-720-087,,,21/11/2026,Training jacket,65,store,completed
+TX-000248,María,Castillo,,,660-918-113,,,25/11/2024,Away shirt 26/27,85,store,completed
+TX-000249,Teresa,Fernández,,,+34622847794,,,16/09/2026,Training jacket,65,store,completed
+TX-000250,Teresa,Fernández,,,622847794,,,27/09/2024,Kids shirt,49,store,completed
+TX-000251,Teresa,Fernández,,,0034622847794,,,07/09/2026,Kids shirt,49,store,completed
+TX-000252,Teresa,Fernández,,,622847794,,,18/08/2026,Mug,9,store,completed
+TX-000253,Ana,Molina,,,+34 651 903 745,,,24/02/2026,Mug,9,store,completed
+TX-000254,Ana,Molina,,,651-903-745,,,09/04/2025,Cap,22,store,completed
+TX-000255,Ana,Molina,,,651903745,,,25/09/2026,Keyring,6,store,completed
+TX-000256,Pablo,Muñoz,,,645789634,,,29/01/2026,Mug,9,store,completed
+TX-000257,Pablo,Muñoz,,,0034645789634,,,16/10/2025,Mug,9,store,completed
+TX-000258,Pablo,Muñoz,,,645789634,,,12/02/2025,Backpack,35,store,completed
+TX-000259,TERESA,MORALES,,,,,,06/11/2024,Away shirt 26/27,85,store,completed
+TX-000260,Carmen,Torres,,,,,,23/09/2024,Kids shirt,49,store,completed
+TX-000261,Silvia,Molina,,,,,,14/01/2025,Cap,22,store,completed
+TX-000262,Ana,Martín,,,,,,01/01/2026,Keyring,6,store,completed
+TX-000263,Ana,Martín,,,,,,23/07/2025,Cap,22,store,completed
+TX-000264,Ana,Martín,,,,,,31/10/2026,Mug,9,store,completed
+TX-000265,ANA,MARTÍN,,,,,,26/10/2025,Training jacket,65,store,completed
+TX-000266,Paula,Martínez,,,,,,27/08/2026,Backpack,35,store,completed
+TX-000267,Paula,Martínez,,,,,,28/01/2025,Mug,9,store,completed
+TX-000268,Paula,Martínez,,,,,,20/01/2025,Home shirt 26/27,89,store,completed
+TX-000269,Raúl,Pérez,,,,,,27/08/2026,Mug,9,store,completed
+TX-000270,Raúl,Pérez,,,,,,23/10/2026,Keyring,6,store,completed
+TX-000271,Alba,Ruiz,,,,,,15/02/2025,Mug,9,store,completed
+TX-000272,Alba,Ruiz,,,,,,15/04/2026,Kids shirt,49,store,completed
+TX-000273,Alejandro,Ramírez,,,,,,23/09/2025,Home shirt 26/27,89,store,completed
+TX-000274,Alejandro,Ramírez,,,,,,06/02/2025,Backpack,35,store,completed
+TX-000275,Alejandro,Ramírez,,,,,,20/11/2024,Cap,22,store,completed
+TX-000276,Pablo,Jiménez,,,,,,16/09/2026,Scarf,18,store,completed
+TX-000277,Pablo,Jiménez,,,,,,08/10/2025,Backpack,35,store,completed
+TX-000278,Carmen,Ortega,,,,,,26/09/2026,Scarf,18,store,completed
+TX-000279,Carmen,Ortega,,,,,,07/09/2025,Training jacket,65,store,completed
+TX-000280,Carmen,Ortega,,,,,,08/06/2026,Backpack,35,store,completed
+TX-000281,Pablo,Sanz,,,,,,21/10/2025,Keyring,6,store,completed
+TX-000282,Pablo,Sanz,,,,,,03/01/2026,Mug,9,store,completed
+TX-000283,Alejandro,Domínguez,,,,,,18/03/2026,Mug,9,store,completed
+TX-000284,Alejandro,Domínguez,,,,,,15/09/2024,Keyring,6,store,completed
+TX-000285,Alejandro,Domínguez,,,,,,05/02/2026,Kids shirt,49,store,completed
+TX-000286,Andrés,López,,,0034680073818,,,10/04/2026,Mug,9,store,completed
+TX-000287,CRISTINA,MARTÍN,,,697223123,,,16/01/2026,Scarf,18,store,completed
+TX-000288,Laura,Ramos,,,+34 645 332 343,,,01/03/2026,Scarf,18,store,completed
+TX-000289,Rocío,Suárez,,,697 10 39 21,,,16/09/2026,Away shirt 26/27,85,store,completed
+TX-000290,ADRIÁN,GUERRERO,,,+34 695 983 860,,,09/01/2026,Away shirt 26/27,85,store,completed
+TX-000291,David,Jiménez,,,663-225-719,,,22/06/2026,Kids shirt,49,store,completed
+TX-000292,Andrés,Rubio,,,0034619646552,,,02/02/2026,Cap,22,store,completed
+TX-000293,Carlos,Molina,,,608 66 11 20,,,27/10/2026,Training jacket,65,store,completed
+TX-000294,Cristina,Sánchez,,,+34677976678,,,07/01/2026,Backpack,35,store,completed
+TX-000295,Pablo,Castro,,,0034651419156,,,12/08/2026,Keyring,6,store,completed
+TX-000296,Daniel,Garrido,,,601 64 30 38,,,03/06/2026,Mug,9,store,completed
+TX-000297,Carmen,Lozano,,,608-360-081,,,05/02/2026,Training jacket,65,store,completed
+TX-000298,Raquel,Morales,,,+34 618 858 556,,,15/04/2026,Training jacket,65,store,completed
+TX-000299,Laura,Díaz,,,+34682239459,,,29/03/2026,Scarf,18,store,completed
+TX-000300,María,Molina,,,0034666518274,,,09/09/2026,Training jacket,65,store,completed
+TX-000301,Elena,Núñez,,,0034634870179,,,15/01/2026,Home shirt 26/27,89,store,completed
+TX-000302,Teresa,Garrido,,,655-975-789,,,05/08/2026,Cap,22,store,completed
+TX-000303,SARA,FERNÁNDEZ,,,666 38 03 41,,,16/05/2026,Mug,9,store,completed
+TX-000304,Óscar,Ruiz,,,658-189-955,,,02/06/2026,Kids shirt,49,store,completed
+TX-000305,Miguel,Jimenez,,,+34 613 002 015,,,11/05/2026,Cap,22,store,completed
+TX-000306,Paula,Cortés,Alcalá de Henares,pcortes521@example.net,659-230-330,true,true,28/04/2026,Away shirt 26/27,85,online,completed
+TX-000307,Hugo,Ramírez,Barcelona,hramirez522@example.org,+34 603 202 683,true,true,14/05/2026,Home shirt 26/27,89,online,completed
+TX-000308, David ,gonzález,Madrid,dgonzalez523@example.org,0034661989488,true,true,15/11/2026,Scarf,18,online,completed
+TX-000309,Sergio,Ortiz,Madrid,sortiz524@example.net,621-749-582,true,true,24/03/2026,Training jacket,65,online,completed
+TX-000310,Rubén,Molina,Barcelona,rmolina525@example.org,674623652,true,false,22/10/2026,Home shirt 26/27,89,online,completed
+TX-000311,Paula,Romero,Madrid,promero526@example.net,634-234-624,true,false,01/02/2026,Training jacket,65,online,completed
+TX-000312,Claudia,Alonso,Leganés,calonso527@example.net,+34 663 788 613,true,false,01/12/2026,Away shirt 26/27,85,online,completed
+TX-000313,Rubén,Rubio,Madrid,rrubio528@example.org,+34 612 735 538,true,false,05/10/2026,Scarf,18,online,completed
+TX-000314,Sergio,Núñez,Madrid,snunez529@example.net,684-439-030,true,true,27/01/2026,Kids shirt,49,online,completed
+TX-000315,Pablo,Jiménez,Madrid,pjimenez530@example.net,+34 647 404 486,false,false,19/05/2026,Mug,9,online,completed
+TX-000316,Carlos,Rubio,Fuenlabrada,crubio531@example.net,+34 645 618 266,false,false,11/08/2026,Backpack,35,online,completed
+TX-000317,Javier,Gutiérrez,Leganés,jgutierrez532@example.net,675-196-842,true,true,27/05/2026,Backpack,35,online,completed
+TX-000318,Víctor,Suárez,Alcalá de Henares,victor.suarez533@example.com,662-252-363,true,false,28/12/2025,Kids shirt,49,online,completed
+TX-000319,Diego,Sánchez,Madrid,diego.sanchez534@example.net,673619531,,,03/03/2026,Kids shirt,49,online,completed
+TX-000320,Rubén,García,Madrid,ruben.garcia535@example.com,+34 687 737 816,true,false,30/04/2026,Cap,22,online,completed
+TX-000321,Óscar,Domínguez,Madrid,oscar.dominguez536@example.org,614 13 23 39,true,false,11/06/2026,Backpack,35,online,completed
+TX-000322,Ana,Pérez,Alcorcón,ana.perez537@example.com,+34 644 207 125,true,true,11/06/2026,Training jacket,65,online,completed
+TX-000323,Marcos,Molina,Fuenlabrada,mmolina538@example.net,691 98 26 68,true,true,06/03/2026,Scarf,18,online,completed
+TX-000324,Hugo,Domínguez,Madrid,hdominguez539@example.org,653-189-637,true,true,28/04/2026,Kids shirt,49,online,completed
+TX-000325,Laura,Jiménez,Madrid,ljimenez540@example.org,+34 647 383 662,false,false,28/08/2026,Kids shirt,49,online,completed
+TX-000326,Miguel,Alonso,Leganés,malonso541@example.org,0034665449856,true,true,11/02/2026,Away shirt 26/27,85,online,completed
+TX-000327,María,Ruiz,Madrid,mruiz542@example.org,625 64 99 73,true,true,20/10/2026,Training jacket,65,online,completed
+TX-000328,Carmen,Morales,Madrid,cmorales543@example.org,600714606,false,true,30/10/2026,Away shirt 26/27,85,online,completed
+TX-000329,Laura,Ramírez,Madrid,lramirez544@example.net,+34 678 423 250,true,false,07/05/2026,Training jacket,65,online,completed
+TX-000330,Cristina,Alonso,Alcalá de Henares,calonso545@example.net,0034681247052,true,false,28/09/2026,Keyring,6,online,completed
+TX-000331,Paula,Gómez,Madrid,paula.gomez547@example.org,,true,false,15/02/2026,Away shirt 26/27,85,online,completed
+TX-000332,Lucía,Marín,Alcorcón,lucia.marin549@example.net,,true,true,23/04/2026,Cap,22,online,completed
+TX-000333,Óscar,Núñez,Getafe,oscar.nunez551@example.org,,true,true,12/07/2026,Away shirt 26/27,85,online,completed
+TX-000334,Ana,González,Madrid,ana.gonzalez553@example.org,,true,true,10/09/2026,Kids shirt,49,online,completed
+TX-000335,Javier,Vázquez,Alcorcón,javier.vazquez555@example.net,+34 651 550 531,false,true,16/03/2026,Home shirt 26/27,89,online,completed
+TX-000336,Silvia,Ortiz,Alcalá de Henares,silvia.ortiz557@example.net,,true,false,06/04/2026,Cap,22,online,completed
+TX-000337,Irene,Santos,,irene.santos558@example.org,,false,false,16/12/2025,Backpack,35,online,completed
+TX-000338,Víctor,Fernández,,victor.fernandez559@example.com,,false,true,18/03/2026,Keyring,6,online,completed
+TX-000339,ELENA,MEDINA,Getafe,elena.medina560@example.org,,false,false,26/01/2026,Mug,9,online,completed
+TX-000340,David,Martín,Madrid,david.martin561@example.org,,false,false,28/09/2026,Scarf,18,online,completed
+TX-000341,Beatriz,Garrido,,beatriz.garrido562@example.com,,false,false,25/02/2026,Backpack,35,online,completed
+TX-000342,Irene,Martín,Barcelona,irene.martin563@example.org,,false,false,29/09/2026,Cap,22,online,completed
+TX-000343,Sergio,Martínez,,sergio.martinez564@example.com,,false,true,28/11/2026,Training jacket,65,online,completed
+TX-000344,Silvia,Cano,Alcalá de Henares,silvia.cano565@example.org,,false,true,07/04/2026,Away shirt 26/27,85,online,completed
+TX-000345,Óscar,Suárez,,oscar.suarez566@example.net,,false,false,04/09/2026,Mug,9,online,completed
+TX-000346,Daniel,Vázquez,Alcalá de Henares,daniel.vazquez567@example.com,,false,,11/09/2026,Keyring,6,online,completed
+TX-000347,Hugo,Rodríguez,Alcalá de Henares,hugo.rodriguez568@example.org,,false,true,15/12/2025,Kids shirt,49,online,completed
+TX-000348,David,Moreno,Fuenlabrada,david.moreno569@example.net,,false,true,03/08/2026,Home shirt 26/27,89,online,completed
+TX-000349,Alba,Morales,,alba.morales570@example.com,,false,false,04/01/2026,Home shirt 26/27,89,online,completed
+TX-000350,Rubén,Martínez,Madrid,ruben.martinez571@example.net,,false,true,06/09/2026,Backpack,35,online,completed
+TX-000351,Beatriz,Domínguez,Madrid,beatriz.dominguez572@example.net,,false,false,13/06/2026,Backpack,35,online,completed

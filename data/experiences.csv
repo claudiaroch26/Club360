@@ -1,0 +1,85 @@
+booking_id,ticket_id,first_name,last_name,city,phone,booking_date,experience_type,amount
+BK-000001,,Diego,Moreno,Leganés,+34618807291,15/06/2025,Stadium Tour,18
+BK-000002,,María,Muñoz,Madrid,+34631480967,01/01/2026,Stadium Tour,18
+BK-000003,,Hugo,Molina,,+34 699 251 633,31/08/2025,Stadium Tour,18
+BK-000004,,Hugo,Molina,,+34699251633,14/11/2025,Museum Visit,12
+BK-000005,,Marcos,Gómez,,+34 693 761 501,05/11/2025,Stadium Tour,18
+BK-000006,,Marcos,Gómez,,+34693761501,22/04/2025,Stadium Tour,18
+BK-000007,,Beatriz,Ramírez,,+34 601 258 864,02/07/2025,Stadium Tour,18
+BK-000008,,Jorge,Cortes,,0034695335791,02/09/2025,VIP Experience,176.34
+BK-000009,,Jorge,Cortés,Leganés,695-335-791,19/05/2025,Stadium Tour,18
+BK-000010,,Diego,Suárez,,699292337,25/06/2025,Stadium Tour,18
+BK-000011,,Diego,Suárez,,0034699292337,24/08/2026,Stadium Tour,18
+BK-000012,,Lucía,Castro,,678-460-812,20/07/2025,Museum Visit,12
+BK-000013,,Rubén,Sánchez,Valencia,0034616617888,19/03/2025,Museum Visit,12
+BK-000014,,Rubén,Sánchez,,616-617-888,12/02/2026,Stadium Tour,18
+BK-000015,,Laura,Guerrero,,645856509,30/10/2026,Museum Visit,12
+BK-000016,,Laura,Guerrero,,645-856-509,14/10/2026,Stadium Tour,18
+BK-000017,,Iván,Álvarez,,+34 676 561 159,27/06/2026,Museum Visit,12
+BK-000018,,Sara,Romero,,0034650115845,26/02/2025,Stadium Tour,18
+BK-000019,,David,Gil,Alcorcón,0034640859896,10/12/2025,Museum Visit,12
+BK-000020,,Sergio,Castro,,+34656712937,29/07/2025,Museum Visit,12
+BK-000021,,Laura,Hernández,Fuenlabrada,666000051,09/06/2026,Stadium Tour,18
+BK-000022,,Laura,Hernández,,+34 666 000 051,28/03/2025,Stadium Tour,18
+BK-000023,,Daniel,Torres,,+34680281854,18/05/2025,VIP Experience,174.51
+BK-000024,,Pilar,Gómez,Móstoles,+34 680 192 698,17/03/2025,Museum Visit,12
+BK-000025,,Elena,González,,+34 632 289 987,12/12/2025,Museum Visit,12
+BK-000026,,Elena,González,,+34632289987,12/03/2025,Stadium Tour,18
+BK-000027,,Óscar,Rodríguez,,694808992,25/02/2026,Stadium Tour,18
+BK-000028,,Álvaro,Delgado,Madrid,+34606908033,01/09/2025,VIP Experience,137.26
+BK-000029,, Cristina ,martín,Leganés,0034644641084,17/06/2025,Stadium Tour,18
+BK-000030,,Pilar,Ruiz,Madrid,0034632966401,02/09/2025,Stadium Tour,18
+BK-000031,,Pilar,Ruiz,,632 96 64 01,09/03/2026,Museum Visit,12
+BK-000032,,Alba,Gómez,Madrid,+34621260516,20/01/2026,Museum Visit,12
+BK-000033,,Alba,Gómez,Madrid,+34621260516,21/03/2026,Museum Visit,12
+BK-000034,,Raúl,Lozano,Leganés,641-377-581,02/01/2026,Museum Visit,12
+BK-000035,,Álvaro,Marín,,+34654894957,31/08/2026,Museum Visit,12
+BK-000036,,Álvaro,Marín,Madrid,654894957,22/07/2025,Stadium Tour,18
+BK-000037,,Andrés,Gómez,Madrid,+34668827734,21/05/2025,VIP Experience,155.95
+BK-000038,,Laura,Castillo,,+34694744430,17/11/2026,VIP Experience,155.3
+BK-000039,,Teresa,Alonso,Móstoles,607-061-136,09/08/2026,VIP Experience,176.84
+BK-000040,,Teresa,Alonso,,+34607061136,31/05/2025,Museum Visit,12
+BK-000041,,Marcos,Suárez,,647193599,12/10/2025,Stadium Tour,18
+BK-000042,,Diego,Delgado,,622-859-648,05/03/2025,VIP Experience,190.38
+BK-000043,,Diego,Delgado,Madrid,622-859-648,09/12/2025,Stadium Tour,18
+BK-000044,, Teresa ,hernández,Madrid,,27/03/2026,Stadium Tour,18
+BK-000045,,Teresa,Hernández,,,13/11/2025,Museum Visit,12
+BK-000046,,Miguel,Ramírez,,,07/09/2026,Stadium Tour,18
+BK-000047,,Adrián,Álvarez,,,03/02/2025,Museum Visit,12
+BK-000048,,Raquel,Ortiz,,,12/12/2025,Stadium Tour,18
+BK-000049,,Raquel,Ortiz,Madrid,,15/06/2026,Stadium Tour,18
+BK-000050,,Carlos,Martínez,Getafe,,28/05/2025,VIP Experience,162.15
+BK-000051,,Carlos,Martínez,,,12/04/2026,Museum Visit,12
+BK-000052,,Miguel,Guerrero,,,07/01/2026,Stadium Tour,18
+BK-000053,,Miguel,Guerrero,,,05/07/2025,Museum Visit,12
+BK-000054,,CARMEN,ORTIZ,,,29/10/2025,Museum Visit,12
+BK-000055,,Carmen,Ortiz,Leganés,,16/02/2025,Museum Visit,12
+BK-000056,,Pablo,Álvarez,,,02/05/2026,VIP Experience,127.28
+BK-000057,,María,Romero,Getafe,,07/08/2026,VIP Experience,171.52
+BK-000058,,María,Romero,,,03/12/2026,Stadium Tour,18
+BK-000059,,Silvia,Rodríguez,Madrid,,20/07/2025,Stadium Tour,18
+BK-000060,TK-000749,Alba,Castro,,,25/01/2026,Stadium Tour,18
+BK-000061,TK-000750,Cristina,Blanco,Madrid,,31/05/2026,Museum Visit,12
+BK-000062,TK-000751,Ana,Alonso,,,04/10/2026,Stadium Tour,18
+BK-000063,TK-000752,Teresa,Alonso,Alcorcón,,11/01/2026,VIP Experience,120.48
+BK-000064,TK-000753,Raquel,Cano,,,28/12/2025,Stadium Tour,18
+BK-000065,TK-000754,Óscar,García,,,22/03/2026,Stadium Tour,18
+BK-000066,TK-000755,Óscar,Serrano,,,05/04/2026,Stadium Tour,18
+BK-000067,TK-000756,NOELIA,NAVARRO,,,22/03/2026,Stadium Tour,18
+BK-000068,TK-000757,Lucía,Ramírez,Madrid,,20/09/2026,VIP Experience,141.8
+BK-000069,TK-000758,Rubén,Delgado,,,22/03/2026,Stadium Tour,18
+BK-000070,TK-000759,Noelia,García,Madrid,,23/08/2026,Museum Visit,12
+BK-000071,TK-000760,Hugo,Martínez,,,05/10/2025,Stadium Tour,18
+BK-000072,TK-000761,Diego,Guerrero,,,29/11/2026,Stadium Tour,18
+BK-000073,TK-000762,Pablo,Hernández,,,10/08/2025,Museum Visit,12
+BK-000074,TK-000763,Teresa,Delgado,Getafe,,11/01/2026,VIP Experience,205.89
+BK-000075,TK-000764,Pilar,Prieto,Valencia,699-740-823,30/11/2025,Stadium Tour,18
+BK-000076,TK-000765,Iván,Fernández,,678-098-312,02/11/2025,Stadium Tour,18
+BK-000077,TK-000766,Laura,Romero,Valencia,+34 622 494 362,04/10/2026,VIP Experience,206.45
+BK-000078,TK-000767,Víctor,Castillo,,667-262-222,02/11/2025,Stadium Tour,18
+BK-000079,TK-000768, Cristina ,torres,,697029596,04/10/2026,Stadium Tour,18
+BK-000080,TK-000769,Javier,Medina,Alcalá de Henares,0034644153134,04/10/2026,Stadium Tour,18
+BK-000081,TK-000770,María,Cano,Alcalá de Henares,+34 685 551 054,28/12/2025,Stadium Tour,18
+BK-000082,TK-000771,Laura,Sanz,,645-152-700,19/10/2025,Museum Visit,12
+BK-000083,TK-000772,Claudia,Molina,Fuenlabrada,+34639984546,30/11/2025,Museum Visit,12
+BK-000084,TK-000773,Diego,Navarro,,+34624349724,17/05/2026,Stadium Tour,18
