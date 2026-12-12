@@ -7,11 +7,15 @@ export default function AdminPage() {
   const [busy, setBusy] = useState(false);
   const [output, setOutput] = useState("");
 
-  async function run(path: string) {
+  async function run(path: string, body?: object) {
     setBusy(true);
     setOutput("Working...");
     try {
-      const res = await fetch(path, { method: "POST", headers: { "x-admin-token": token } });
+      const res = await fetch(path, {
+        method: "POST",
+        headers: { "x-admin-token": token, "content-type": "application/json" },
+        body: JSON.stringify(body ?? {}),
+      });
       const data = await res.json();
       setOutput(JSON.stringify(data, null, 2));
     } catch (e) {
@@ -43,15 +47,33 @@ export default function AdminPage() {
         autoComplete="off"
       />
 
-      <div className="mt-6 flex gap-3">
+      <div className="mt-6 flex flex-wrap gap-3">
         <button
           onClick={() => run("/api/admin/seed")}
           disabled={busy || !token}
           className="rounded bg-tiger px-5 py-2 font-bold text-ink disabled:opacity-40"
         >
-          Load synthetic data
+          1. Load synthetic data
+        </button>
+        <button
+          onClick={() => run("/api/admin/match", { reset: true })}
+          disabled={busy || !token}
+          className="rounded bg-tiger px-5 py-2 font-bold text-ink disabled:opacity-40"
+        >
+          2. Rebuild fan profiles
+        </button>
+        <button
+          onClick={() => run("/api/admin/match")}
+          disabled={busy || !token}
+          className="rounded border border-tiger px-5 py-2 font-bold text-tiger disabled:opacity-40"
+        >
+          Match new records only
         </button>
       </div>
+      <p className="mt-3 text-xs text-steel">
+        &quot;Rebuild&quot; clears every matching decision and starts again from the source records
+        (which are never changed). &quot;Match new records only&quot; keeps existing decisions.
+      </p>
 
       {output && (
         <pre className="mt-8 max-h-[28rem] overflow-auto rounded border border-steel p-4 text-xs text-white">

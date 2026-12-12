@@ -207,3 +207,15 @@ alter table fan_source_link    enable row level security;
 alter table identity_review    enable row level security;
 alter table segment            enable row level security;
 alter table journey_enrolment  enable row level security;
+
+-- ---------------------------------------------------------------------
+-- 8. PERMISSIONS: only the server-side role may use these tables.
+--    (Row level security above blocks the public key; this lets the
+--    server key through. Tables created with SQL do not get this
+--    automatically.)
+-- ---------------------------------------------------------------------
+grant usage on schema public to service_role;
+grant all privileges on all tables in schema public to service_role;
+grant all privileges on all sequences in schema public to service_role;
+alter default privileges in schema public grant all on tables to service_role;
+alter default privileges in schema public grant all on sequences to service_role;

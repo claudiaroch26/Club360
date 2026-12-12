@@ -120,3 +120,19 @@ export function parseDate(input: Input): string | null {
 
   return `${String(y).padStart(4, "0")}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
 }
+
+/**
+ * Display name for the unified fan profile (NOT for matching).
+ * Trims, collapses spaces, and fixes names written ALL CAPS or all lowercase.
+ * Mixed-case names are left as typed. "  MARÍA   LÓPEZ " -> "María López".
+ */
+export function tidyName(input: Input): string | null {
+  if (input == null) return null;
+  const value = input.replace(/\s+/g, " ").trim();
+  if (value === "") return null;
+  const isUniform = value === value.toUpperCase() || value === value.toLowerCase();
+  if (!isUniform) return value;
+  return value
+    .toLowerCase()
+    .replace(/(^|[\s'-])(\p{L})/gu, (_m, sep: string, ch: string) => sep + ch.toUpperCase());
+}

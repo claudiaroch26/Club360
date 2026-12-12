@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { normaliseEmail, normalisePhone, normaliseText, nameKey, parseDate } from "./normalise";
+import { normaliseEmail, normalisePhone, normaliseText, nameKey, parseDate, tidyName } from "./normalise";
 
 describe("normaliseEmail", () => {
   it("trims spaces and lowercases", () => {
@@ -79,5 +79,20 @@ describe("parseDate", () => {
     expect(parseDate("2025/03/09")).toBeNull();
     expect(parseDate("")).toBeNull();
     expect(parseDate(null)).toBeNull();
+  });
+});
+
+describe("tidyName", () => {
+  it("fixes ALL CAPS, lowercase and padding but keeps accents", () => {
+    expect(tidyName("  MARÍA   LÓPEZ ")).toBe("María López");
+    expect(tidyName("ana de la cruz")).toBe("Ana De La Cruz");
+  });
+  it("leaves normally written names alone", () => {
+    expect(tidyName("María López")).toBe("María López");
+    expect(tidyName("Íñigo McBride")).toBe("Íñigo McBride");
+  });
+  it("returns null for empty values", () => {
+    expect(tidyName("  ")).toBeNull();
+    expect(tidyName(null)).toBeNull();
   });
 });

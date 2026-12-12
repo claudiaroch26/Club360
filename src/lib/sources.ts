@@ -1,4 +1,5 @@
 import { normaliseEmail, normalisePhone, parseDate } from "./normalise";
+import type { SourceName, SourceRecord } from "./matcher";
 
 /**
  * How each source CSV maps to its database table.
@@ -121,3 +122,35 @@ export function nullReport(rows: DbRow[]): Record<string, number> {
   }
   return out;
 }
+
+const ID_COLUMN: Record<SourceName, string> = {
+  ticketing: "ticket_id",
+  membership: "membership_id",
+  merchandise: "transaction_id",
+  experiences: "booking_id",
+};
+
+/** Turn a database row (or a mapped CSV row) into what the matcher needs. */
+export function toSourceRecord(source: SourceName, row: Record<string, unknown>): SourceRecord {
+  const str = (v: unknown) => (typeof v === "string" ? v : null);
+  const bool = (v: unknown) => (typeof v === "boolean" ? v : null);
+  return {
+    source,
+    id: String(row[ID_COLUMN[source]]),
+    first: str(row.first_name),
+    last: str(row.last_name),
+    city: str(row.city),
+    email: str(row.email_norm),
+    phone: str(row.phone_norm),
+    ticketId: source === "experiences" ? str(row.ticket_id) : null,
+    emailConsent: bool(row.email_consent),
+    smsConsent: bool(row.sms_consent),
+  };
+}
+
+export const TABLE_SOURCE: Record<string, SourceName> = {
+  source_ticketing: "ticketing",
+  source_membership: "membership",
+  source_merchandise: "merchandise",
+  source_experiences: "experiences",
+};
