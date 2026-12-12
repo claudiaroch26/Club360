@@ -65,4 +65,9 @@ begin
        - (select count(*) from fan_source_link) into n;
   if n <> 0 then raise exception 'FAIL 8: % source records without a link', n; end if;
   raise notice 'PASS 8: every source record is linked to a CRM person';
+
+  -- 9. Dashboard revenue equals the sum of its parts (every number traces back to the data)
+  select round(abs((select total_revenue from v_dashboard_summary) - (select sum(revenue) from v_revenue_by_source)), 2) into n;
+  if n <> 0 then raise exception 'FAIL 9: dashboard revenue does not equal revenue by source'; end if;
+  raise notice 'PASS 9: total revenue equals revenue by source';
 end $$;

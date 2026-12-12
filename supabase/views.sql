@@ -318,21 +318,64 @@ on conflict (name) do update set
   marketing_action = excluded.marketing_action;
 
 -- ---------------------------------------------------------------------
--- 6. PERMISSIONS (server role only; the public key sees nothing)
+-- 6. SUMMARY VIEWS FOR THE SCREENS (every number on screen comes from here)
+-- ---------------------------------------------------------------------
+create or replace view v_dashboard_summary with (security_invoker = true) as
+select count(*)                                                                       as total_fans,
+       count(*) filter (where lifecycle_stage in ('customer', 'repeat_customer', 'member')) as active_customers,
+       count(*) filter (where lifecycle_stage = 'member')                             as members,
+       coalesce(sum(monetary), 0)                                                     as total_revenue,
+       coalesce(round(avg(monetary) filter (where frequency > 0), 2), 0)              as avg_spend_per_customer,
+       coalesce(round(avg(frequency) filter (where frequency > 0), 1), 0)             as avg_purchases_per_customer,
+       coalesce(round(avg(recency_days) filter (where last_activity is not null)), 0) as avg_recency_days,
+       count(*) filter (where reachable_by_email)                                     as reachable_by_email
+from v_fan_profile;
+
+create or replace view v_lifecycle_counts with (security_invoker = true) as
+select lifecycle_stage, count(*) as fans
+from v_fan_profile
+group by lifecycle_stage;
+
+create or replace view v_revenue_by_source with (security_invoker = true) as
+select i.source_name, round(sum(i.amount), 2) as revenue, count(*) as purchases
+from interaction i
+where i.is_completed and i.interaction_type <> 'match_attendance'
+group by i.source_name;
+
+create or replace view v_recent_activity with (security_invoker = true) as
+select i.interaction_date, i.interaction_type, i.detail, i.amount, i.source_name,
+       f.crm_person_id, f.first_name, f.last_name
+from interaction i
+join fan f on f.crm_person_id = i.crm_person_id
+where i.is_completed
+order by i.interaction_date desc, i.interaction_id
+limit 12;
+
+-- How the matcher resolved things (feeds the Identity Resolution panel)
+create or replace view v_identity_summary with (security_invoker = true) as
+select 'link_method'::text as kind, match_method as key, count(*) as n
+from fan_source_link group by match_method
+union all
+select 'review_reason', match_reason || ' (' || status || ')', count(*)
+from identity_review group by match_reason, status;
+
+-- ---------------------------------------------------------------------
+-- 7. PERMISSIONS (server role only; the public key sees nothing)
 -- ---------------------------------------------------------------------
 -- The public (anon / logged-in) roles must see nothing.
 do $$
 begin
   if exists (select 1 from pg_roles where rolname = 'anon') then
-    revoke all on interaction, v_fan_profile, v_data_quality from anon;
+    revoke all on interaction, v_fan_profile, v_data_quality, v_dashboard_summary, v_lifecycle_counts, v_revenue_by_source, v_recent_activity, v_identity_summary from anon;
     revoke execute on function segment_audience(jsonb, text), segment_count(bigint) from anon;
   end if;
   if exists (select 1 from pg_roles where rolname = 'authenticated') then
-    revoke all on interaction, v_fan_profile, v_data_quality from authenticated;
+    revoke all on interaction, v_fan_profile, v_data_quality, v_dashboard_summary, v_lifecycle_counts, v_revenue_by_source, v_recent_activity, v_identity_summary from authenticated;
     revoke execute on function segment_audience(jsonb, text), segment_count(bigint) from authenticated;
   end if;
 end $$;
 
-grant select on interaction, v_fan_profile, v_data_quality to service_role;
+grant select on interaction, v_fan_profile, v_data_quality, v_dashboard_summary, v_lifecycle_counts,
+  v_revenue_by_source, v_recent_activity, v_identity_summary to service_role;
 grant execute on function segment_audience(jsonb, text) to service_role;
 grant execute on function segment_count(bigint) to service_role;
