@@ -35,6 +35,13 @@ Any opt-out wins: a fan has email consent only if every source that recorded a v
 ## What the matcher deliberately cannot do
 A record with no email, no phone and no ticket ID (a till receipt without a loyalty card, a booking with only a name) cannot be linked safely. It becomes its own profile and is counted as **unresolved**. The business cost: that person's purchase is invisible to every segment.
 
-## Definitions for the Data Quality page
-- **Unresolved source records** = review rows with status `pending`.
-- **Duplicates found** = review rows; **merged** = fans with `merged_into` set.
+## Definitions for the Data Quality page (see supabase/views.sql)
+- **Unresolved source records** = records with a pending review for `name_only`, `name_city` or `bridge`: the matcher could not place them with confidence. Provisional `phone_diff_email` links are counted as matched, but flagged.
+- **Duplicates found** = reviews that point at a possible duplicate profile; **merged** = fans with `merged_into` set (only after a reviewer approves).
+
+## Lifecycle rules (first match wins)
+1. **Member**: an active membership (status active, renewal date not passed)
+2. **Lapsed**: at least 1 completed transaction but no activity in the last 12 months
+3. **Repeat customer**: 2 or more completed transactions
+4. **Customer**: exactly 1 completed transaction
+5. **Prospect**: no completed transaction
