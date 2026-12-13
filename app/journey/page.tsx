@@ -89,7 +89,7 @@ export default async function JourneyPage() {
                 <li><b>Entry:</b> exactly one completed ticket purchase ever, bought in the 60 days before the as-of date.</li>
                 <li><b>Exclusion:</b> active members are removed. They already have a stronger relationship with the club.</li>
                 <li><b>Exclusion:</b> no email consent or no usable email. Consent is enforced in the query, never in the message.</li>
-                <li><b>Control:</b> about 10% of the rest are held back. The choice uses a fixed code made from the CRM ID, so the same fan always lands in the same group.</li>
+                <li><b>Control:</b> the remaining fans are put in a fixed order using a code made from the CRM ID, and the first 10% (rounded up, so never zero) are held back. The same fans always end up in the same group.</li>
                 <li><b>Everyone else</b> receives the journey.</li>
               </ol>
               <p className="mt-3 text-xs text-steel">
