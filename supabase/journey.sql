@@ -1,4 +1,3 @@
-
 -- =====================================================================
 -- CLUB360 | journey.sql : the First-Time Ticket Buyer journey
 -- Run AFTER schema.sql and views.sql. Safe to run again at any time.
@@ -14,12 +13,15 @@
 --                  last 60 days before the as-of date.
 --   2. Exclusion:  active member      -> 'excluded_member'
 --   3. Exclusion:  no email consent or no usable email -> 'excluded_no_consent'
---   4. Control:    10% of the rest, picked by a fixed hash of the CRM ID
---                  (the same fan always lands in the same group) -> 'control'
+--   4. Control:    the eligible fans are put in a fixed order (md5 code of the
+--                  CRM ID) and the first 10%, rounded up, are held back, so the
+--                  control group is never empty -> 'control'
 --   5. Everyone else                  -> 'sent'
 -- =====================================================================
- 
-create or replace view v_journey_first_ticket with (security_invoker = true) as
+
+drop view if exists v_journey_first_ticket;
+
+create view v_journey_first_ticket with (security_invoker = true) as
 with asof as (
   select value::date as d from app_config where key = 'as_of_date'
 ),
@@ -30,28 +32,48 @@ first_ticket as (
   from interaction i
   where i.interaction_type = 'ticket_purchase' and i.is_completed
   group by i.crm_person_id
+),
+entered as (
+  select f.crm_person_id,
+         f.first_name,
+         f.email,
+         f.lifecycle_stage,
+         ft.trigger_ticket_id,
+         ft.purchase_date,
+         ((select d from asof) - ft.purchase_date) as days_since_purchase,
+         case
+           when f.lifecycle_stage = 'member' then 'excluded_member'
+           when not f.reachable_by_email     then 'excluded_no_consent'
+           else 'eligible'
+         end as gate
+  from v_fan_profile f
+  join first_ticket ft on ft.crm_person_id = f.crm_person_id
+  where f.ticket_purchases = 1
+    and ft.purchase_date <= (select d from asof)
+    and ft.purchase_date >= (select d from asof) - 60
+),
+ranked as (
+  select e.*,
+         -- eligible fans in a fixed order: the md5 code of the CRM ID (same order every time)
+         case when e.gate = 'eligible'
+              then row_number() over (partition by e.gate order by md5(e.crm_person_id)) end as control_rank,
+         count(*) filter (where e.gate = 'eligible') over () as eligible_count
+  from entered e
 )
-select f.crm_person_id,
-       f.first_name,
-       f.email,
-       f.lifecycle_stage,
-       ft.trigger_ticket_id,
-       ft.purchase_date,
-       ((select d from asof) - ft.purchase_date) as days_since_purchase,
-       -- 10% control group: first 8 hex characters of md5(CRM ID), as a number, modulo 10
-       (abs(('x' || substr(md5(f.crm_person_id), 1, 8))::bit(32)::bigint) % 10 = 0) as in_control_bucket,
+select r.crm_person_id,
+       r.first_name,
+       r.email,
+       r.lifecycle_stage,
+       r.trigger_ticket_id,
+       r.purchase_date,
+       r.days_since_purchase,
        case
-         when f.lifecycle_stage = 'member'                 then 'excluded_member'
-         when not f.reachable_by_email                     then 'excluded_no_consent'
-         when abs(('x' || substr(md5(f.crm_person_id), 1, 8))::bit(32)::bigint) % 10 = 0 then 'control'
+         when r.gate <> 'eligible'                          then r.gate
+         when r.control_rank <= ceil(0.10 * r.eligible_count) then 'control'
          else 'sent'
        end as planned_status
-from v_fan_profile f
-join first_ticket ft on ft.crm_person_id = f.crm_person_id
-where f.ticket_purchases = 1
-  and ft.purchase_date <= (select d from asof)
-  and ft.purchase_date >= (select d from asof) - 60;
- 
+from ranked r;
+
 -- Writes the decisions. A fan can enter only once (unique constraint), so
 -- running it again never creates duplicates.
 create or replace function enrol_first_ticket_buyers()
@@ -63,7 +85,7 @@ begin
   select 'first_time_ticket_buyer', v.crm_person_id, v.trigger_ticket_id, v.planned_status
   from v_journey_first_ticket v
   on conflict (journey_key, crm_person_id) do nothing;
- 
+
   return query
   select e.status, count(*)
   from journey_enrolment e
@@ -72,7 +94,7 @@ begin
   order by e.status;
 end;
 $$;
- 
+
 -- Same security model as the rest of the CRM: server only, never the public key.
 do $$
 begin
