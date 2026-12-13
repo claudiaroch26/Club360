@@ -77,7 +77,7 @@ export default async function JourneyPage() {
       {d && (
         <>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            <Kpi label="Entered" value={num(d.entered)} hint="First and only ticket bought in the last 30 days" />
+            <Kpi label="Entered" value={num(d.entered)} hint="First and only ticket bought in the last 60 days" />
             <Kpi label="Excluded" value={num(d.member + d.noConsent)} hint={`${num(d.member)} members · ${num(d.noConsent)} without email consent`} />
             <Kpi label="Control group" value={num(d.control)} hint="Held back to measure the real effect (about 10%)" />
             <Kpi label="Receives journey" value={num(d.sent)} hint="Consented, not a member, not in control" />
@@ -86,7 +86,7 @@ export default async function JourneyPage() {
           <div className="mt-6 grid gap-4 lg:grid-cols-2">
             <Card title="The rules (checked in this order)">
               <ol className="list-decimal space-y-2 pl-5 text-sm">
-                <li><b>Entry:</b> exactly one completed ticket purchase ever, bought in the 30 days before the as-of date.</li>
+                <li><b>Entry:</b> exactly one completed ticket purchase ever, bought in the 60 days before the as-of date.</li>
                 <li><b>Exclusion:</b> active members are removed. They already have a stronger relationship with the club.</li>
                 <li><b>Exclusion:</b> no email consent or no usable email. Consent is enforced in the query, never in the message.</li>
                 <li><b>Control:</b> about 10% of the rest are held back. The choice uses a fixed code made from the CRM ID, so the same fan always lands in the same group.</li>
